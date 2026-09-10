@@ -1,0 +1,52 @@
+# LoRA SFT — HY-MT2-7B 医学翻译（med-full 配方）
+# 训练集: 95,089 条 = ParaMed 54,445 + NEJM 块级 12,481 + 100 篇文献 gold 1,796 + PMC 摘要 8,977 + UN 8,682 + News 8,708
+# 用法:
+#   python sft_medfull/train/sft_train.py --config sft_medfull/configs/lora_medfull.yaml --gpu 0
+#   bash sft_medfull/run.sh 0          # 训练完自动评估
+
+model:
+  model_dir: /workspace/Ranxd/model/HY-MT2-7B
+  trust_remote_code: true
+  attn_implementation: sdpa
+  torch_dtype: bfloat16
+
+data:
+  train_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_train.jsonl
+  dev_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_dev.jsonl
+  max_len: 2048
+
+lora:
+  r: 64
+  alpha: 128
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+training:
+  output_dir: /workspace/Ranxd/sft_medfull/checkpoints/hy-mt2-7b-lora-medfull
+  num_epochs: 5
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-5
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  bf16: true
+  gradient_checkpointing: true
+  logging_steps: 10
+  eval_steps: 1000
+  save_steps: 1000
+  save_total_limit: 2
+  dataloader_num_workers: 4
+  resume_from_checkpoint: null
+  # 早停: 连续 early_stopping_patience 次评估 dev loss 无改善 (改善 < threshold) 即停止,
+  # 并回载最优 checkpoint 保存 adapter; 设为 0 关闭早停
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.005
+  # dev 评估抽样条数 (降低评估开销, 全量则删除此行)
+  dev_eval_samples: 2000
+
+eval:
+  testset_file: /workspace/Ranxd/sft_medfull/data/gold_testset_60papers.jsonl
+  results_dir: /workspace/Ranxd/sft_medfull/results_60papers
+  batch_size: 8
+  max_new_tokens: 1024

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>医学云译 · 专业医学翻译平台</title>
+  <link rel="stylesheet" href="static/css/style.css?v=20260903c">
+  <link rel="stylesheet" href="static/fonts/lxgwwenkailite-regular.css">
+  <link rel="stylesheet" href="static/fonts/lxgwwenkailite-bold.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 遮罩层 -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- 左侧边栏 -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <button class="sidebar-hamburger" id="hamburgerBtn" title="菜单">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="sidebar-header-spacer"></div>
+        <button class="sidebar-search-btn" id="searchBtn" title="搜索对话">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="sidebar-new-chat-row">
+        <button class="new-chat-pill" id="newChatBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 4v16m8-8H4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="sidebar-text">新对话</span>
+        </button>
+      </div>
+      <div class="sidebar-search hidden" id="sidebarSearch">
+        <input type="text" id="searchInput" placeholder="搜索对话..." class="search-input">
+      </div>
+      <div class="chat-history" id="chatHistory">
+        <div class="history-item active" data-id="current">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>当前对话</span>
+        </div>
+      </div>
+      <div class="translate-history-wrap">
+        <div class="history-group-label">翻译记录</div>
+        <div class="translate-history" id="translateHistory"></div>
+      </div>
+      <div class="sidebar-footer">
+        <div class="sidebar-footer-item" id="settingsBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 002.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          <span class="sidebar-text">设置</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main id="mainContent">
+      <!-- 顶部栏 -->
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <span class="top-bar-title" id="topBarTitle">医学云译</span>
+        </div>
+        <div class="top-bar-right">
+          <button class="top-bar-icon-btn" id="topThemeBtn" title="切换主题">
+            <svg id="themeIconSun" width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg id="themeIconMoon" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="top-bar-icon-btn" id="topFullscreenBtn" title="全屏">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <button class="avatar-btn" id="avatarBtn">
+            <span>S</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 初始页 -->
+      <div id="landingPage" class="landing-page">
+        <div class="landing-header">
+          <div class="logo-area">
+            <h1 id="landingTitle">医学云译 · 专业医学翻译平台</h1>
+          </div>
+          <p class="landing-subtitle" id="landingSubtitle">PDF 全文翻译与对话翻译，均基于 InfoMed 医学翻译大模型</p>
+        </div>
+
+        <div class="suggestion-grid">
+          <button class="suggestion-card" data-prompt="informed consent 翻译成中文是什么？">
+            <div class="suggestion-icon">💬</div>
+            <div class="suggestion-text">
+              <strong>对话翻译</strong>
+              <span>输入术语、句子或段落，在对话中即时翻译</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="tools-section">
+          <h3 class="tools-section-title">全文翻译</h3>
+          <div class="tools-grid">
+            <button class="suggestion-card tool-card" id="landingPdfTool">
+              <div class="suggestion-icon">📄</div>
+              <div class="suggestion-text">
+                <strong>PDF 翻译</strong>
+                <span>上传 PDF 文档，保留排版翻译为目标语言</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 对话消息区 -->
+      <div id="chatArea" class="chat-area hidden">
+        <div class="messages-container" id="messagesContainer"></div>
+      </div>
+
+      <!-- PDF翻译工具页 -->
+      <div id="pdfToolPage" class="tool-page hidden">
+        <div class="tool-page-container">
+          <div class="tool-page-header">
+            <button class="tool-back-btn" id="pdfToolBackBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>返回</span>
+            </button>
+            <h2>PDF 文档翻译</h2>
+          </div>
+          <p class="tool-page-desc">上传 PDF 文档，AI 将保留原始排版、公式和图表，翻译为目标语言。</p>
+
+          <div class="pdf-upload-zone" id="pdfUploadZone">
+            <div class="upload-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="1.5"/><path d="M12 18v-6M9 14l3-3 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="upload-text">拖拽 PDF 文件到此处，或点击选择文件</p>
+            <p class="upload-hint">支持 .pdf 格式，单个最大 500MB，最多 10 个文件</p>
+            <input type="file" id="pdfFileInput" accept=".pdf" multiple hidden>
+          </div>
+
+          <div class="pdf-file-list" id="pdfFileList"></div>
+
+          <button class="pdf-translate-btn" id="pdfTranslateBtn" disabled>开始翻译</button>
+          <button class="pdf-download-all-btn hidden" id="pdfDownloadAllBtn">一键下载全部译文</button>
+
+          <div class="pdf-tasks-container" id="pdfTasksContainer"></div>
+
+          <div class="pdf-error hidden" id="pdfError">
+            <p id="pdfErrorText"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 语音转文字工具页 -->
+      <div id="sttToolPage" class="tool-page hidden">
+        <div class="tool-page-container">
+          <div class="tool-page-header">
+            <button class="tool-back-btn" id="sttToolBackBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>返回</span>
+            </button>
+            <h2>语音转文字</h2>
+          </div>
+          <p class="tool-page-desc">上传音频或视频文件，AI 将自动识别语音内容并生成文字和字幕文件。</p>
+
+          <div class="stt-upload-zone" id="sttUploadZone">
+            <div class="upload-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z" stroke="currentColor" stroke-width="1.5"/><path d="M19 10v2a7 7 0 01-14 0v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 19v4M8 23h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <p class="upload-text">拖拽音频/视频文件到此处，或点击选择文件</p>
+            <p class="upload-hint">支持 mp3, wav, flac, m4a, mp4, avi, mkv, webm 格式，最大 50MB</p>
+            <input type="file" id="sttFileInput" accept=".mp3,.wav,.flac,.m4a,.mp4,.avi,.mkv,.webm,.ogg,.wma" hidden>
+          </div>
+
+          <div class="pdf-file-info hidden" id="sttFileInfo">
+            <div class="pdf-file-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="2"/></svg>
+              <span id="sttFileName"></span>
+            </div>
+            <button class="pdf-file-remove" id="sttFileRemove">移除</button>
+          </div>
+
+          <div class="stt-lang-row">
+            <div class="pdf-lang-select">
+              <label>识别语言</label>
+              <select id="sttLanguage">
+                <option value="auto" selected>自动检测</option>
+                <option value="zh">中文</option>
+                <option value="en">English</option>
+                <option value="ja">日本語</option>
+                <option value="ko">한국어</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+                <option value="ru">Русский</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="pdf-translate-btn" id="sttStartBtn" disabled>开始转写</button>
+
+          <div class="pdf-progress hidden" id="sttProgress">
+            <div class="pdf-progress-bar">
+              <div class="pdf-progress-fill" id="sttProgressFill"></div>
+            </div>
+            <p class="pdf-progress-text" id="sttProgressText">正在转写，请稍候...</p>
+          </div>
+
+          <div class="stt-results hidden" id="sttResults">
+            <div class="stt-results-meta" id="sttResultsMeta"></div>
+            <div class="stt-results-text" id="sttResultsText"></div>
+            <div class="pdf-download-btns">
+              <button class="pdf-download-btn" id="sttDownloadTxt">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                下载文本 TXT
+              </button>
+              <button class="pdf-download-btn secondary" id="sttDownloadSrt">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                下载字幕 SRT
+              </button>
+            </div>
+          </div>
+
+          <div class="pdf-error hidden" id="sttError">
+            <p id="sttErrorText"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 底部输入区 -->
+      <div class="input-area" id="inputArea">
+        <div class="input-container">
+          <textarea id="chatInput" placeholder="输入要翻译的术语、句子或段落..." rows="1"></textarea>
+          <div class="input-actions">
+            <button class="input-btn attach-btn" title="上传附件">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="input-btn send-btn" id="sendBtn" title="发送">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="input-hint">AI 助手可能产生不准确的信息，请核查重要信息。</p>
+      </div>
+    </main>
+
+    <!-- 设置弹窗 -->
+    <div class="modal-overlay hidden" id="settingsOverlay">
+      <div class="modal settings-modal">
+        <div class="modal-header">
+          <h2>设置</h2>
+          <button class="modal-close" id="settingsCloseBtn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="settings-section">
+            <h3>外观</h3>
+            <div class="setting-item">
+              <div class="setting-label">
+                <span>显示侧边栏</span>
+                <span class="setting-desc">在对话时显示历史聊天栏</span>
+              </div>
+              <label class="toggle-switch">
+                <input type="checkbox" id="sidebarToggle" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="setting-item">
+              <div class="setting-label">
+                <span>深色模式</span>
+                <span class="setting-desc">切换深色/浅色主题</span>
+              </div>
+              <label class="toggle-switch">
+                <input type="checkbox" id="darkModeToggle">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+          <div class="settings-section">
+            <h3>主题</h3>
+            <div class="theme-selector">
+              <button class="theme-option" data-theme="standard" id="themeStandard">
+                <div class="theme-preview theme-preview-standard"></div>
+                <span>标准</span>
+              </button>
+              <button class="theme-option active" data-theme="zijin" id="themeZijin">
+                <div class="theme-preview theme-preview-zijin"></div>
+                <span>医学</span>
+              </button>
+            </div>
+          </div>
+          <div class="settings-section">
+            <h3>账户</h3>
+            <div class="setting-item clickable" id="loginBtn">
+              <div class="setting-label">
+                <span id="accountActionText">登录 / 注册</span>
+                <span class="setting-desc" id="loginStatusText">当前未登录</span>
+              </div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="setting-item clickable hidden" id="logoutBtn">
+              <div class="setting-label">
+                <span>退出登录</span>
+                <span class="setting-desc">清除当前登录状态</span>
+              </div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="settings-section">
+            <h3>数据管理</h3>
+            <div class="setting-item clickable" id="clearAllBtn">
+              <div class="setting-label">
+                <span>清除所有对话</span>
+                <span class="setting-desc">删除本地保存的所有对话记录</span>
+              </div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 登录/注册弹窗 -->
+    <div class="modal-overlay hidden" id="loginOverlay">
+      <div class="modal login-modal">
+        <div class="modal-header">
+          <h2 id="loginTitle">账户</h2>
+          <button class="modal-close" id="loginCloseBtn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="login-tabs">
+            <button class="login-tab active" data-tab="login">登录</button>
+            <button class="login-tab" data-tab="register">注册</button>
+          </div>
+          <div class="auth-error hidden" id="authError"></div>
+
+          <!-- 登录表单 -->
+          <div class="login-form auth-form" id="loginForm">
+            <div class="form-group">
+              <label>邮箱</label>
+              <input type="email" id="loginEmail" placeholder="请输入邮箱地址" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>密码</label>
+              <input type="password" id="loginPassword" placeholder="请输入密码" class="form-input">
+            </div>
+            <button class="login-submit-btn" id="loginSubmitBtn">登录</button>
+          </div>
+
+          <!-- 注册表单 -->
+          <div class="register-form auth-form hidden" id="registerForm">
+            <div class="form-group">
+              <label>昵称</label>
+              <input type="text" id="regNickname" placeholder="请输入昵称" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>邮箱</label>
+              <input type="email" id="regEmail" placeholder="请输入邮箱地址" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>密码</label>
+              <input type="password" id="regPassword" placeholder="至少6位密码" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>确认密码</label>
+              <input type="password" id="regPasswordConfirm" placeholder="再次输入密码" class="form-input">
+            </div>
+            <button class="login-submit-btn" id="registerSubmitBtn">注册</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="static/js/app.js?v=20260903c"></script>
+</body>
+</html>

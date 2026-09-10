@@ -1,0 +1,10 @@
+{
+  "metric": "COMET (Unbabel/wmt22-comet-da)",
+  "testset": "gold_testset_20papers.jsonl (20 papers, 339 chunks)",
+  "reference": "gold translation",
+  "scores": {
+    "lora-literature": 0.8864240881967685,
+    "lora-medfull": 0.882620780693043,
+    "base": 0.8663653412223917
+  }
+}

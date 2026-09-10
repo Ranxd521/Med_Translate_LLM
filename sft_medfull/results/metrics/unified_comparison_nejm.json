@@ -1,0 +1,55 @@
+{
+  "testset": "gold_testset_20papers.jsonl subset=nejm (57 chunks)",
+  "reference": "LOO consensus gold (10 papers) + human gold (10 NEJM papers)",
+  "metrics": {
+    "base": {
+      "bleu": 31.88,
+      "chrf": 32.7,
+      "exact_match": 0.0,
+      "length_ratio": 1.127,
+      "comet": 0.8915
+    },
+    "lora-medfull": {
+      "bleu": 50.64,
+      "chrf": 46.35,
+      "exact_match": 0.0,
+      "length_ratio": 0.988,
+      "comet": 0.8913
+    },
+    "lora-literature": {
+      "bleu": 45.56,
+      "chrf": 42.99,
+      "exact_match": 0.0,
+      "length_ratio": 1.049,
+      "comet": 0.8909
+    },
+    "kimi": {
+      "bleu": 42.95,
+      "chrf": 40.7,
+      "exact_match": 0.0,
+      "length_ratio": 1.117,
+      "comet": 0.8845
+    },
+    "qwen": {
+      "bleu": 41.52,
+      "chrf": 40.45,
+      "exact_match": 0.0,
+      "length_ratio": 1.182,
+      "comet": 0.8841
+    },
+    "zhipu": {
+      "bleu": 43.34,
+      "chrf": 41.84,
+      "exact_match": 0.0,
+      "length_ratio": 1.182,
+      "comet": 0.8813
+    },
+    "deepseek": {
+      "bleu": 42.03,
+      "chrf": 40.46,
+      "exact_match": 0.0,
+      "length_ratio": 1.222,
+      "comet": 0.8794
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "base-glossary-top20",
+  "adapter": null,
+  "glossary": true,
+  "top_k": 20,
+  "n": 641,
+  "bleu": 55.93156649904982,
+  "chrf": 54.06839857310217,
+  "exact_match": 0.028081123244929798,
+  "length_ratio": 0.9914316639553047,
+  "term_stats": {
+    "with_terms": 625,
+    "without_terms": 16,
+    "total_terms": 10292
+  }
+}

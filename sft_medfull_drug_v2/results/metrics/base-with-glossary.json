@@ -1,0 +1,15 @@
+{
+  "tag": "base-with-glossary",
+  "adapter": null,
+  "glossary": true,
+  "n": 641,
+  "bleu": 56.53062572662427,
+  "chrf": 54.66284302938459,
+  "exact_match": 0.029641185647425898,
+  "length_ratio": 1.0019616866184022,
+  "term_stats": {
+    "with_terms": 625,
+    "without_terms": 16,
+    "total_terms": 12542
+  }
+}

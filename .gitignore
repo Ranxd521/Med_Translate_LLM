@@ -1,0 +1,44 @@
+# ===== 模型权重 (不上传) =====
+merged_model/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+adapter_model.*
+
+# ===== 数据集 (不上传) =====
+data/
+*.jsonl
+!configs/**/*.jsonl
+
+# ===== 密钥/凭证 (严禁上传) =====
+.env
+.env.*
+users.json
+*.pem
+id_rsa*
+key.txt
+*credential*
+*secret*
+
+# ===== 运行时/缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.pid
+.last_restart_ts
+tmp_uploads/
+logs/
+translations/
+transcriptions/
+translate_history/
+.ms_upload_cache
+wandb/
+
+# ===== 大体积评估产物 (可选保留) =====
+results/predictions/*.jsonl
+results_60papers/predictions/*.jsonl

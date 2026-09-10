@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# venv
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & runtime
+logs/
+*.log
+
+# Project specific
+transcriptions/*
+!transcriptions/.gitkeep
+translations/*
+!translations/.gitkeep
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Models & media (避免大文件进仓库)
+*.bin
+*.pt
+*.onnx
+*.mp3
+*.mp4
+*.wav
+*.m4a

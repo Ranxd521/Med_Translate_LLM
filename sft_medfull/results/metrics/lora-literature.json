@@ -1,0 +1,111 @@
+{
+  "tag": "lora-literature",
+  "adapter": "sft_literature/checkpoints/hy-mt2-7b-lora-literature/adapter",
+  "n": 339,
+  "bleu": 64.1,
+  "chrf": 63.1,
+  "exact_match": 0.0501,
+  "length_ratio": 0.928,
+  "per_paper": {
+    "10.1056/NEJMcp2009575": {
+      "chunks": 4,
+      "bleu": 25.9,
+      "chrf": 31.54
+    },
+    "10.1056/NEJMoa1112088": {
+      "chunks": 6,
+      "bleu": 43.0,
+      "chrf": 40.89
+    },
+    "10.1056/NEJMoa1404710": {
+      "chunks": 8,
+      "bleu": 51.36,
+      "chrf": 46.07
+    },
+    "10.1056/NEJMoa1709919": {
+      "chunks": 7,
+      "bleu": 58.63,
+      "chrf": 58.08
+    },
+    "10.1056/NEJMoa1802264": {
+      "chunks": 5,
+      "bleu": 39.71,
+      "chrf": 42.61
+    },
+    "10.1056/NEJMoa1803484": {
+      "chunks": 6,
+      "bleu": 43.08,
+      "chrf": 39.18
+    },
+    "10.1056/NEJMoa1816654": {
+      "chunks": 5,
+      "bleu": 40.97,
+      "chrf": 38.76
+    },
+    "10.1056/NEJMoa2209041": {
+      "chunks": 6,
+      "bleu": 51.29,
+      "chrf": 46.57
+    },
+    "10.1056/NEJMp2500491": {
+      "chunks": 3,
+      "bleu": 38.57,
+      "chrf": 36.42
+    },
+    "10.1056/NEJMra2208860": {
+      "chunks": 7,
+      "bleu": 44.5,
+      "chrf": 39.1
+    },
+    "27321906": {
+      "chunks": 34,
+      "bleu": 66.84,
+      "chrf": 65.82
+    },
+    "29157464": {
+      "chunks": 34,
+      "bleu": 68.28,
+      "chrf": 64.7
+    },
+    "31899346": {
+      "chunks": 33,
+      "bleu": 70.85,
+      "chrf": 67.39
+    },
+    "32949785": {
+      "chunks": 16,
+      "bleu": 67.63,
+      "chrf": 65.21
+    },
+    "33224568": {
+      "chunks": 26,
+      "bleu": 68.32,
+      "chrf": 69.5
+    },
+    "33255989": {
+      "chunks": 33,
+      "bleu": 76.48,
+      "chrf": 76.79
+    },
+    "33257902": {
+      "chunks": 21,
+      "bleu": 73.29,
+      "chrf": 73.31
+    },
+    "33264519": {
+      "chunks": 39,
+      "bleu": 63.92,
+      "chrf": 62.84
+    },
+    "33264614": {
+      "chunks": 22,
+      "bleu": 67.41,
+      "chrf": 67.51
+    },
+    "33278476": {
+      "chunks": 24,
+      "bleu": 65.32,
+      "chrf": 64.27
+    }
+  }
+}

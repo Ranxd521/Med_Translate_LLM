@@ -1,0 +1,16 @@
+{
+  "tag": "nejm50-glossary-149k",
+  "adapter": null,
+  "glossary": true,
+  "top_k": 40,
+  "n": 359,
+  "bleu": 51.218367466917776,
+  "chrf": 48.200740899775994,
+  "exact_match": 0.0,
+  "length_ratio": 1.001079941280481,
+  "term_stats": {
+    "with_terms": 359,
+    "without_terms": 0,
+    "total_terms": 5950
+  }
+}

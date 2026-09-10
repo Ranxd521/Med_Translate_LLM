@@ -1,0 +1,14 @@
+{
+  "metric": "COMET (Unbabel/wmt22-comet-da)",
+  "testset": "gold_testset_20papers.jsonl LOO5 subset (10 papers, 282 chunks)",
+  "reference": "LOO consensus gold",
+  "scores": {
+    "deepseek": 0.9001706673743877,
+    "qwen": 0.8921441237131754,
+    "lora-literature": 0.8855149369713262,
+    "lora-medfull": 0.8808727361631732,
+    "kimi": 0.8806635213236437,
+    "base": 0.8612818095489596,
+    "zhipu": 0.8546417766640372
+  }
+}

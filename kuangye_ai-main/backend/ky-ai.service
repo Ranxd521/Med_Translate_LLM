@@ -1,0 +1,24 @@
+[Unit]
+Description=矿业AI网站服务
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/ky-ai/backend
+ExecStart=/usr/bin/python3 /opt/ky-ai/backend/server.py
+Restart=always
+RestartSec=15
+StartLimitBurst=5
+StartLimitIntervalSec=180
+
+# 日志输出到 journalctl
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ky-ai
+
+# 环境变量
+Environment="PYTHONDONTWRITEBYTECODE=1"
+
+[Install]
+WantedBy=multi-user.target

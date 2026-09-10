@@ -1,0 +1,26 @@
+# ===== Web 框架 =====
+flask>=3.0
+werkzeug>=3.0
+
+# ===== AI 调用 =====
+# 混元客户端（hunyuan_client.py）使用
+requests>=2.31
+# PDF 翻译（pdf2zh / PDFMathTranslate 1.9.x，需 Python 3.11+）
+# 翻译微服务 translate_service.py 使用
+pdf2zh>=1.9.11
+# 表格重建（table_rebuild.py）使用
+pdfplumber>=0.11
+# 注意：pdf2zh 要求 pdfminer-six==20250416，勿被 pdfplumber 升级覆盖
+
+# ===== 翻译 LLM 推理（本地微调模型，vLLM OpenAI Server） =====
+vllm>=0.8.5
+
+# ===== 语音转文字（本地 faster_whisper 依赖） =====
+ctranslate2>=4.0,<5
+tokenizers>=0.13,<1
+onnxruntime>=1.14,<2
+av>=11
+numpy>=1.24
+huggingface_hub>=0.23
+tqdm
+

@@ -1,0 +1,26 @@
+# LoRA SFT — 历史模型（MT 初代 / MT2）在 60 篇测试集上的补评配置
+model:
+  model_dir: /workspace/Ranxd/model/HY-MT2-7B
+  trust_remote_code: true
+  attn_implementation: sdpa
+  torch_dtype: bfloat16
+
+data:
+  train_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_train.jsonl
+  dev_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_dev.jsonl
+  max_len: 2048
+
+lora:
+  r: 64
+  alpha: 128
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+training:
+  output_dir: /tmp/eval_legacy_unused
+
+eval:
+  testset_file: /workspace/Ranxd/sft_medfull/data/gold_testset_60papers.jsonl
+  results_dir: /workspace/Ranxd/sft_medfull/results_60papers_legacy
+  batch_size: 8
+  max_new_tokens: 1024

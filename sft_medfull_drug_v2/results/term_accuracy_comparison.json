@@ -1,0 +1,254 @@
+[
+  {
+    "label": "base",
+    "chunks_with_terms": 620,
+    "chunks_all_correct": 9,
+    "total_terms": 10071,
+    "correct_terms": 4974,
+    "wrong_terms": 467,
+    "missing_terms": 4630,
+    "recall": 0.4938933571641346,
+    "precision": 0.9141701893034369,
+    "f1": 0.6413099535843219,
+    "drug_stats": {
+      "rituximab": {
+        "total": 1,
+        "correct": 1
+      },
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 10
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 2
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 3
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 1
+      }
+    },
+    "category_stats": {
+      "other": {
+        "total": 8702,
+        "correct": 4195
+      },
+      "disease": {
+        "total": 1186,
+        "correct": 693
+      },
+      "procedure": {
+        "total": 107,
+        "correct": 42
+      },
+      "drug": {
+        "total": 76,
+        "correct": 44
+      }
+    },
+    "key_drug_mappings": {
+      "pembrolizumab": "帕博利珠单抗注射液",
+      "bevacizumab": "贝伐珠单抗注射液",
+      "ibrutinib": "伊布替尼胶囊",
+      "nivolumab": "纳武利尤单抗注射液",
+      "crizotinib": "克唑替尼胶囊",
+      "zanubrutinib": "泽布替尼胶囊",
+      "enoxaparin": "依诺肝素",
+      "propranolol": "普萘洛尔",
+      "rituximab": "利妥昔单抗注射液",
+      "tocilizumab": "托珠单抗注射液"
+    }
+  },
+  {
+    "label": "glossary60k",
+    "chunks_with_terms": 620,
+    "chunks_all_correct": 31,
+    "total_terms": 10071,
+    "correct_terms": 5508,
+    "wrong_terms": 391,
+    "missing_terms": 4172,
+    "recall": 0.546916890080429,
+    "precision": 0.9337175792507204,
+    "f1": 0.6897933625547904,
+    "drug_stats": {
+      "rituximab": {
+        "total": 1,
+        "correct": 1
+      },
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 11
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 4
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 11
+      }
+    },
+    "category_stats": {
+      "other": {
+        "total": 8702,
+        "correct": 4610
+      },
+      "disease": {
+        "total": 1186,
+        "correct": 775
+      },
+      "procedure": {
+        "total": 107,
+        "correct": 55
+      },
+      "drug": {
+        "total": 76,
+        "correct": 68
+      }
+    },
+    "key_drug_mappings": {
+      "pembrolizumab": "帕博利珠单抗注射液",
+      "bevacizumab": "贝伐珠单抗注射液",
+      "ibrutinib": "伊布替尼胶囊",
+      "nivolumab": "纳武利尤单抗注射液",
+      "crizotinib": "克唑替尼胶囊",
+      "zanubrutinib": "泽布替尼胶囊",
+      "enoxaparin": "依诺肝素",
+      "propranolol": "普萘洛尔",
+      "rituximab": "利妥昔单抗注射液",
+      "tocilizumab": "托珠单抗注射液"
+    }
+  },
+  {
+    "label": "glossary149k",
+    "chunks_with_terms": 620,
+    "chunks_all_correct": 33,
+    "total_terms": 10071,
+    "correct_terms": 5506,
+    "wrong_terms": 411,
+    "missing_terms": 4154,
+    "recall": 0.5467183000695065,
+    "precision": 0.930539124556363,
+    "f1": 0.6887665749311985,
+    "drug_stats": {
+      "rituximab": {
+        "total": 1,
+        "correct": 1
+      },
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 11
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 4
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 13
+      }
+    },
+    "category_stats": {
+      "other": {
+        "total": 8702,
+        "correct": 4606
+      },
+      "disease": {
+        "total": 1186,
+        "correct": 776
+      },
+      "procedure": {
+        "total": 107,
+        "correct": 54
+      },
+      "drug": {
+        "total": 76,
+        "correct": 70
+      }
+    },
+    "key_drug_mappings": {
+      "pembrolizumab": "帕博利珠单抗注射液",
+      "bevacizumab": "贝伐珠单抗注射液",
+      "ibrutinib": "伊布替尼胶囊",
+      "nivolumab": "纳武利尤单抗注射液",
+      "crizotinib": "克唑替尼胶囊",
+      "zanubrutinib": "泽布替尼胶囊",
+      "enoxaparin": "依诺肝素",
+      "propranolol": "普萘洛尔",
+      "rituximab": "利妥昔单抗注射液",
+      "tocilizumab": "托珠单抗注射液"
+    }
+  }
+]

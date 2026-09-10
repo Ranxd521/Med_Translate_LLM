@@ -1,0 +1,18 @@
+The tokenizer you are loading from '/workspace/Ranxd/model/HY-MT2-7B' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+`torch_dtype` is deprecated! Use `dtype` instead!
+[data] testset=641 chunks
+[load] model (adapter=sft_medfull/checkpoints/hy-mt2-7b-lora-medfull/adapter)...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 143.05it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [gen] 8/641 (23s)
+  [gen] 88/641 (298s)
+  [gen] 168/641 (510s)
+  [gen] 248/641 (809s)
+  [gen] 328/641 (1055s)
+  [gen] 408/641 (1273s)
+  [gen] 488/641 (1515s)
+  [gen] 568/641 (1735s)
+  [gen] 641/641 (1940s)
+[done] lora-medfull: BLEU=56.41 chrF=55.07 EM=0.030 len_ratio=0.947
+[save] /workspace/Ranxd/sft_medfull/results_60papers/metrics/lora-medfull.json
+[save] /workspace/Ranxd/sft_medfull/results_60papers/predictions/lora-medfull.jsonl

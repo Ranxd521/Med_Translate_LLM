@@ -1,0 +1,33 @@
+== [1/3] LoRA SFT 训练 (GPU=0) ==
+--skip-train: 跳过训练
+== [2/3] base 模型评估 (20 篇 gold testset) ==
+The tokenizer you are loading from '/workspace/Ranxd/model/HY-MT2-7B' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+`torch_dtype` is deprecated! Use `dtype` instead!
+[data] testset=339 chunks
+[load] model (base)...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 139.36it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [gen] 8/339 (20s)
+  [gen] 88/339 (296s)
+  [gen] 168/339 (510s)
+  [gen] 248/339 (808s)
+  [gen] 328/339 (1061s)
+[done] base: BLEU=45.91 chrF=46.27 EM=0.000 len_ratio=0.905
+[save] /workspace/Ranxd/sft_medfull/results/metrics/base.json
+[save] /workspace/Ranxd/sft_medfull/results/predictions/base.jsonl
+== [3/3] LoRA 模型评估 ==
+The tokenizer you are loading from '/workspace/Ranxd/model/HY-MT2-7B' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+`torch_dtype` is deprecated! Use `dtype` instead!
+[data] testset=339 chunks
+[load] model (adapter=/workspace/Ranxd/sft_medfull/checkpoints/hy-mt2-7b-lora-medfull/adapter)...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 141.56it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [gen] 8/339 (22s)
+  [gen] 88/339 (297s)
+  [gen] 168/339 (508s)
+  [gen] 248/339 (806s)
+  [gen] 328/339 (1050s)
+[done] lora-medfull: BLEU=63.29 chrF=62.40 EM=0.056 len_ratio=0.910
+[save] /workspace/Ranxd/sft_medfull/results/metrics/lora-medfull.json
+[save] /workspace/Ranxd/sft_medfull/results/predictions/lora-medfull.jsonl
+== 完成: 指标见 /workspace/Ranxd/sft_medfull/results/metrics/{base,lora-medfull}.json ==

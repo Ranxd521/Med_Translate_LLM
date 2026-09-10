@@ -1,0 +1,10 @@
+{
+  "total_chunks": 641,
+  "worse_chunks": 61,
+  "drug_errors": 4,
+  "low_bleu_both": 19,
+  "improved_chunks": 48,
+  "drug_error_breakdown": {
+    "bevacizumab": 4
+  }
+}

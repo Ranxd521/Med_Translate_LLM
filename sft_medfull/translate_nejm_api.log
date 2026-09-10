@@ -1,0 +1,46 @@
+[providers] ['deepseek', 'qwen', 'zhipu', 'kimi']
+[data] NEJM chunks to translate: 57
+[deepseek] 6/6 chunks to translate
+[deepseek] 8/8 chunks to translate
+[deepseek] 7/7 chunks to translate
+[deepseek] 5/5 chunks to translate
+[deepseek] 6/6 chunks to translate
+[deepseek] 5/5 chunks to translate
+[deepseek] 6/6 chunks to translate
+[deepseek] 4/4 chunks to translate
+[deepseek] 3/3 chunks to translate
+[deepseek] 7/7 chunks to translate
+[done] deepseek
+[qwen] 6/6 chunks to translate
+[qwen] 8/8 chunks to translate
+[qwen] 7/7 chunks to translate
+[qwen] 5/5 chunks to translate
+[qwen] 6/6 chunks to translate
+[qwen] 5/5 chunks to translate
+[qwen] 6/6 chunks to translate
+[qwen] 4/4 chunks to translate
+[qwen] 3/3 chunks to translate
+[qwen] 7/7 chunks to translate
+[done] qwen
+[zhipu] 6/6 chunks to translate
+[zhipu] 8/8 chunks to translate
+[zhipu] 7/7 chunks to translate
+[zhipu] 5/5 chunks to translate
+[zhipu] 6/6 chunks to translate
+[zhipu] 5/5 chunks to translate
+[zhipu] 6/6 chunks to translate
+[zhipu] 4/4 chunks to translate
+[zhipu] 3/3 chunks to translate
+[zhipu] 7/7 chunks to translate
+[done] zhipu
+[kimi] 6/6 chunks to translate
+[kimi] 8/8 chunks to translate
+[kimi] 7/7 chunks to translate
+[kimi] 5/5 chunks to translate
+[kimi] 6/6 chunks to translate
+[kimi] 5/5 chunks to translate
+[kimi] 6/6 chunks to translate
+[kimi] 4/4 chunks to translate
+[kimi] 3/3 chunks to translate
+[kimi] 7/7 chunks to translate
+[done] kimi
