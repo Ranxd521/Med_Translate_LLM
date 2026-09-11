@@ -6,8 +6,8 @@ model:
   torch_dtype: bfloat16
 
 data:
-  train_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_train.jsonl
-  dev_file: /workspace/Ranxd/sft_medfull/data/sft_med_full_dev.jsonl
+  train_file: /workspace/Ranxd/datasets/training/sft_med_full_train.jsonl
+  dev_file: /workspace/Ranxd/datasets/training/sft_med_full_dev.jsonl
   max_len: 2048
 
 lora:

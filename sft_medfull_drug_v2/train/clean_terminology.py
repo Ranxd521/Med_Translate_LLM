@@ -17,8 +17,8 @@ import json
 import re
 from pathlib import Path
 
-TERM_DIR = Path("/workspace/Ranxd/data/processed/terminologies")
-OUTPUT = TERM_DIR / "terms_all_cleaned.jsonl"
+TERM_DIR = Path("/workspace/Ranxd/data/processed/terminologies")  # 源文件目录(保持不变)
+OUTPUT = Path("/workspace/Ranxd/datasets/terminologies/terms_all_cleaned.jsonl")  # 输出到统一 datasets/
 
 # Source files in priority order (earlier = higher priority for dedup)
 SOURCE_FILES = [

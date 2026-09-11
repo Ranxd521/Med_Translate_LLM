@@ -22,7 +22,7 @@ from collections import Counter
 # ── paths ──
 TERMS_CLEAN = Path("/workspace/Ranxd/data/processed/terminologies/terms_global_clean.jsonl")
 TERMS_LLM = Path("/workspace/Ranxd/data/processed/terminologies/terms_llm_aligned.jsonl")
-OLD_TRAIN = Path("/workspace/Ranxd/sft_medfull/data/sft_med_full_train.jsonl")
+OLD_TRAIN = Path("/workspace/Ranxd/datasets/training/sft_med_full_train.jsonl")
 
 # ── filters ──
 PLACEHOLDER = re.compile(r'^[-\s]*$|^(N/A|NA|null|None|nil|unknown)$', re.I)

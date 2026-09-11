@@ -43,7 +43,7 @@ training:
   dev_eval_samples: null   # PoC dev 只有 235 条，全量评估
 
 eval:
-  testset_file: /workspace/Ranxd/sft_medfull/data/gold_testset_nejm50.jsonl
+  testset_file: /workspace/Ranxd/datasets/eval/gold_testset_nejm50.jsonl
   results_dir: /workspace/Ranxd/sft_medfull_drug_v2/results
   batch_size: 8
   max_new_tokens: 1024

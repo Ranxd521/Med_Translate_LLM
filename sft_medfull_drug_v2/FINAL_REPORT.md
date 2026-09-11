@@ -105,23 +105,40 @@
 - **清洗后更好: 63 块** vs 149k 更好: 60 块 vs 相当: 136 块
 - **结论**: 清洗后在更多块上获胜，BLEU 差异 (0.16) 在噪音范围内
 
-### 术语准确度 (修复评估 BUG 后)
+### 术语准确度 — 两个口径（务必区分）
+
+#### A. 生产版真实口径 ✅ (NEJM-50 359块 + 清洗版术语库) — **部署后实际效果**
+
+| 指标 | Base | cleaned生产版 | 提升 |
+|---|---|---|---|
+| 术语召回率 | 71.0% | **72.6%** | +1.6% |
+| 术语精确率 | 97.9% | **98.3%** | +0.4% |
+| 术语 F1 | 0.823 | **0.835** | **+0.012** |
+| **药品类准确度** | 77.4% (182/235) | **88.9% (209/235)** | **+11.5%** |
+| 疾病类 | 70.3% | 70.3% | 0 |
+| 检查类 | 46.4% | 51.8% | +5.4% |
+
+> 数据源: `results/term_accuracy_nejm50_cleaned.json`，脚本 `eval/eval_term_accuracy_nejm50.py`
+
+#### B. 历史口径 (641块 + 149k未清洗) — 仅参考，非生产版
 
 | 指标 | Base | Glossary | 提升 |
 |---|---|---|---|
-| 术语召回率 | 49.4% | 54.7% | **+5.3%** |
-| 术语精确率 | 91.4% | 93.1% | +1.7% |
-| 术语 F1 | 0.641 | 0.689 | **+0.048** |
-| 药品类准确度 | 57.9% | **92.1%** | **+34.2%** |
+| 术语召回率 | 49.4% | 54.7% | +5.3% |
+| 术语 F1 | 0.641 | 0.689 | +0.048 |
+| 药品类准确度 | 57.9% | 92.1% | +34.2% |
 
-### 关键药名修复效果
+> **为什么两个口径数字不同**: ① 测试集不同 (NEJM-50专业人工金译 vs 641块含loo5) ② 术语库版本不同 (清洗版 vs 149k未清洗) ③ NEJM-50 的 base 基线本来就高 (药品77.4% vs 57.9%)，提升空间小。**生产真实效果以 A 口径为准。**
 
-| 药名 | Base | Glossary |
+### 关键药名修复效果 (生产版 NEJM-50)
+
+| 药名 | Base | cleaned生产版 |
 |---|---|---|
-| bevacizumab | 7% (1/15) | **87% (13/15)** |
-| zanubrutinib | 20% (2/10) | **100% (10/10)** |
-| nivolumab | 75% (3/4) | **100% (4/4)** |
-| enoxaparin | 91% (10/11) | **100% (11/11)** |
+| bevacizumab 贝伐珠单抗 | 7% (1/15) | **87% (13/15)** |
+| zanubrutinib 泽布替尼 | 20% (2/10) | **100% (10/10)** |
+| nivolumab 纳武利尤单抗 | 75% (3/4) | **100% (4/4)** |
+| enoxaparin 依诺肝素 | 91% (10/11) | **100% (11/11)** |
+| pembrolizumab/ibrutinib/crizotinib/propranolol | 100% | 100% |
 
 ---
 
@@ -154,34 +171,101 @@
 
 ```python
 CURATED_FILES = [
-    Path("/workspace/Ranxd/data/processed/terminologies/terms_all_cleaned.jsonl"),
+    Path("/workspace/Ranxd/datasets/terminologies/terms_all_cleaned.jsonl"),
 ]
-EXTRACTED = Path(__file__).resolve().parent / "work" / "terms_literature_extracted.merged.jsonl"
+EXTRACTED = Path("/workspace/Ranxd/datasets/terminologies/terms_literature_extracted.merged.jsonl")
 # top_k=40 (match_terms 默认参数)
 # 算法: 倒排索引 + 字符串包含预过滤 + 正则验证
 ```
 
 ### 评测标准 (以后统一使用)
 
-- **测试集**: `sft_medfull/data/gold_testset_nejm50.jsonl` (359 块, 50 篇 NEJM, 人工金译)
-- **指标**: BLEU + chrF + 术语准确度 (eval_term_accuracy.py)
+- **测试集**: `datasets/eval/gold_testset_nejm50.jsonl` (359 块, 50 篇 NEJM, 人工金译)
+- **指标**: BLEU + chrF + 术语准确度 (eval_term_accuracy_nejm50.py)
 - **基线**: Base BLEU 50.85 / 当前配置 BLEU 51.06
 
 ### 文件清单
 
 | 文件 | 说明 |
 |---|---|
-| `translate/pipeline/glossary.py` | 术语注入模块 (已修复+优化) |
-| `data/processed/terminologies/terms_all_cleaned.jsonl` | 清洗后统一术语库 (60,487 条) |
-| `data/processed/terminologies/terms_infoxmed_pi_drug.jsonl` | PI 基础药名 (5,613 条) |
-| `sft_medfull/data/gold_testset_nejm50.jsonl` | NEJM-50 评测集 (359 块) |
+| `translate/pipeline/glossary.py` | 术语注入模块 (已修复+优化, 指向 datasets/) |
+| `kuangye_ai-main/table_rebuild.py` | 生产PDF翻译+方案1术语注入 (自包含) |
+| `datasets/terminologies/terms_all_cleaned.jsonl` | 清洗后统一术语库 (60,487 条) ← 生产用 |
+| `datasets/terminologies/terms_infoxmed_pi_drug.jsonl` | PI 基础药名 (5,613 条) |
+| `datasets/terminologies/terms_literature_extracted.merged.jsonl` | 文献术语 (2,438 条) |
+| `datasets/eval/gold_testset_nejm50.jsonl` | NEJM-50 评测集 (359 块) |
+| `datasets/training/sft_med_full_{train,dev}.jsonl` | 训练/验证集 |
 | `sft_medfull_drug_v2/train/clean_terminology.py` | 术语清洗脚本 |
 | `sft_medfull_drug_v2/train/extract_pi_drug_terms.py` | PI 药名提取脚本 |
 | `sft_medfull_drug_v2/eval/eval_with_glossary.py` | 术语注入评估 (支持 --top-k) |
-| `sft_medfull_drug_v2/eval/eval_term_accuracy.py` | 术语准确度评估 |
+| `sft_medfull_drug_v2/eval/eval_term_accuracy_nejm50.py` | 生产版术语准确度评估 (NEJM-50) |
 | `sft_medfull_drug_v2/eval/collect_errors.py` | 错误案例收集 |
 | `sft_medfull_drug_v2/FINAL_RESULTS_NEJM50.md` | NEJM-50 对比结果 |
 | `sft_medfull_drug_v2/KNOWN_ISSUES.md` | 已知问题文档 |
+
+---
+
+## 七B、数据集整合 (datasets/ 统一目录)
+
+实际用到的处理后数据已统一归拢到 `/workspace/Ranxd/datasets/`：
+
+```
+datasets/
+├── terminologies/
+│   ├── terms_all_cleaned.jsonl              60,487条 ← 运行时核心术语库(含药品)
+│   ├── terms_infoxmed_pi_drug.jsonl          5,613条 ← 药物数据集(副本)
+│   └── terms_literature_extracted.merged.jsonl 2,438条 ← 文献术语
+├── eval/
+│   └── gold_testset_nejm50.jsonl              359块 ← 评估集
+└── training/
+    ├── sft_med_full_train.jsonl            95,089条 ← 训练集
+    └── sft_med_full_dev.jsonl              10,565条 ← 验证集
+```
+
+- 8 个代码/配置文件的引用已同步更新到新路径
+- 术语源文件(5个)、原始InfoXmed数据、legacy测试集按约定未移动
+- 全部验证通过: 6文件可读、生产模块加载正常、14/14配置路径有效
+
+---
+
+## 七C、生产部署 (cpod 服务器)
+
+方案1 已部署到目标服务器 `cpod-1uputsfq1yna.podtcp.compshare.cn` 并验证生效。
+
+### 部署内容
+
+| 项 | cpod 路径 | 状态 |
+|---|---|---|
+| table_rebuild.py (含方案1) | `/root/Med_translate/kuangye_ai-main/` | ✅ md5一致 |
+| terms_all_cleaned.jsonl | `/root/Med_translate/terminologies/` | ✅ 60,487条 |
+| merged_model (模型) | `/root/Med_translate/merged_model/` | ✅ 原本就有 |
+
+### 关键修复: start_vllm.sh 模型路径
+
+cpod 服务原先起不来的根因: `start_vllm.sh` 的 `WORKSPACE="/workspace/Ranxd"` (本地路径)，
+mt4 指向 `/workspace/Ranxd/sft_medfull/merged_model` (cpod 上不存在)。
+已修复 mt4 → `/root/Med_translate/merged_model` (备份 `start_vllm.sh.bak.20260911_053224`)。
+
+### 运行服务 (cpod, py312 环境)
+
+| 服务 | 端口 | 状态 |
+|---|---|---|
+| vLLM 模型推理 | 8000 | ✅ hunyuan-mt-7b |
+| 翻译微服务 | 11009 | ✅ |
+| Flask 主服务 | 5000 | ✅ HTTP 200 |
+
+### 生产端到端验证
+
+真实PDF + 在线vLLM: `build_doc_glossary` 从静态库提取药名 (pembrolizumab/bevacizumab/ibrutinib 3/3)，
+注入prompt后模型输出 "患者接受帕博利珠单抗和贝伐珠单抗治疗" — 药名按术语库正确翻译 ✅
+
+### 回滚
+
+```
+cp /root/Med_translate/kuangye_ai-main/table_rebuild.py.bak.20260911_052637 → table_rebuild.py
+cp /root/Med_translate/kuangye_ai-main/backend/start_vllm.sh.bak.20260911_053224 → start_vllm.sh
+bash start_all.sh restart
+```
 
 ---
 
@@ -201,5 +285,5 @@ EXTRACTED = Path(__file__).resolve().parent / "work" / "terms_literature_extract
 2. 跨文档术语一致性检查
 
 ---
-**报告生成**: 2026-09-10  
-**状态**: ✅ 生产就绪
+**报告生成**: 2026-09-10 | **最后更新**: 2026-09-11 (补生产版NEJM-50真实指标 + datasets整合 + cpod部署)  
+**状态**: ✅ 已生产部署 (cpod 服务器运行中)

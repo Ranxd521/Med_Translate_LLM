@@ -1148,7 +1148,7 @@ def _terms_glossary_path():
     candidates = [
         os.getenv('TERMS_GLOSSARY_PATH'),
         os.path.join(os.path.dirname(os.path.abspath(__file__)), 'terminologies', 'terms_all_cleaned.jsonl'),
-        '/workspace/Ranxd/data/processed/terminologies/terms_all_cleaned.jsonl',
+        '/workspace/Ranxd/datasets/terminologies/terms_all_cleaned.jsonl',
         '/root/Med_translate/terminologies/terms_all_cleaned.jsonl',
     ]
     for p in candidates:
