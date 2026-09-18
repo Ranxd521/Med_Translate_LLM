@@ -1,0 +1,825 @@
+{
+  "tumumab": {
+    "zh_suffix": "单抗",
+    "count": 9,
+    "confidence": 0.556,
+    "examples": [
+      [
+        "ofatumumab",
+        "奥法妥木单抗"
+      ],
+      [
+        "daratumumab",
+        "达雷妥尤单抗"
+      ],
+      [
+        "daratumumab",
+        "达雷妥尤单抗"
+      ]
+    ]
+  },
+  "cizumab": {
+    "zh_suffix": "珠单抗",
+    "count": 7,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "bevacizumab",
+        "贝伐珠单抗"
+      ],
+      [
+        "emicizumab",
+        "艾美赛珠单抗"
+      ],
+      [
+        "emicizumab",
+        "艾美赛珠单抗"
+      ]
+    ]
+  },
+  "lizumab": {
+    "zh_suffix": "珠单抗",
+    "count": 37,
+    "confidence": 0.892,
+    "examples": [
+      [
+        "eculizumab",
+        "依库珠单抗"
+      ],
+      [
+        "vedolizumab",
+        "注射用维得利珠单抗"
+      ],
+      [
+        "tocilizumab",
+        "托珠单抗"
+      ]
+    ]
+  },
+  "tuximab": {
+    "zh_suffix": "昔单抗",
+    "count": 17,
+    "confidence": 0.647,
+    "examples": [
+      [
+        "cetuximab",
+        "西妥昔单抗β"
+      ],
+      [
+        "rituximab",
+        "利妥昔单抗"
+      ],
+      [
+        "rituximab",
+        "利妥昔单抗"
+      ]
+    ]
+  },
+  "zumab": {
+    "zh_suffix": "珠单抗",
+    "count": 79,
+    "confidence": 0.911,
+    "examples": [
+      [
+        "eculizumab",
+        "依库珠单抗"
+      ],
+      [
+        "vedolizumab",
+        "注射用维得利珠单抗"
+      ],
+      [
+        "bevacizumab",
+        "贝伐珠单抗"
+      ]
+    ]
+  },
+  "lumab": {
+    "zh_suffix": "尤单抗",
+    "count": 13,
+    "confidence": 0.923,
+    "examples": [
+      [
+        "durvalumab",
+        "度伐利尤单抗"
+      ],
+      [
+        "lanadelumab",
+        "拉那利尤单抗"
+      ],
+      [
+        "dupilumab",
+        "度普利尤单抗"
+      ]
+    ]
+  },
+  "omab": {
+    "zh_suffix": "欧单抗",
+    "count": 2,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "blinatumomab",
+        "注射用贝林妥欧单抗"
+      ],
+      [
+        "blinatumomab",
+        "注射用贝林妥欧单抗"
+      ]
+    ]
+  },
+  "iximab": {
+    "zh_suffix": "昔单抗",
+    "count": 5,
+    "confidence": 0.8,
+    "examples": [
+      [
+        "infliximab",
+        "英夫利昔单抗"
+      ],
+      [
+        "infliximab",
+        "注射用英夫利西单抗"
+      ],
+      [
+        "basiliximab",
+        "注射用巴利昔单抗"
+      ]
+    ]
+  },
+  "mumab": {
+    "zh_suffix": "木单抗",
+    "count": 19,
+    "confidence": 0.579,
+    "examples": [
+      [
+        "ofatumumab",
+        "奥法妥木单抗"
+      ],
+      [
+        "ipilimumab",
+        "伊匹木单抗"
+      ],
+      [
+        "golimumab",
+        "戈利木单抗"
+      ]
+    ]
+  },
+  "sumab": {
+    "zh_suffix": "舒单抗",
+    "count": 4,
+    "confidence": 0.5,
+    "examples": [
+      [
+        "denosumab",
+        "地舒单抗"
+      ],
+      [
+        "burosumab",
+        "布罗索尤单抗"
+      ],
+      [
+        "denosumab",
+        "地舒单抗"
+      ]
+    ]
+  },
+  "mab": {
+    "zh_suffix": "单抗",
+    "count": 239,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "sidenib": {
+    "zh_suffix": "尼布",
+    "count": 3,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "tinib": {
+    "zh_suffix": "替尼",
+    "count": 176,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "parib": {
+    "zh_suffix": "帕利",
+    "count": 12,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "ciclib": {
+    "zh_suffix": "西利",
+    "count": 15,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "lisib": {
+    "zh_suffix": "利塞",
+    "count": 6,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "duvelisib",
+        "度维利塞"
+      ]
+    ]
+  },
+  "zomib": {
+    "zh_suffix": "佐米",
+    "count": 6,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "rectinib": {
+    "zh_suffix": "替尼",
+    "count": 10,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "entrectinib",
+        "恩曲替尼"
+      ],
+      [
+        "entrectinib",
+        "恩曲替尼"
+      ],
+      [
+        "zurletrectinib",
+        "佐来曲替尼"
+      ]
+    ]
+  },
+  "nib": {
+    "zh_suffix": "替尼",
+    "count": 199,
+    "confidence": 0.854,
+    "examples": [
+      [
+        "acalabrutinib",
+        "阿可替尼"
+      ],
+      [
+        "osimertinib",
+        "甲磺酸奥希替尼"
+      ],
+      [
+        "savolitinib",
+        "赛沃替尼"
+      ]
+    ]
+  },
+  "rasib": {
+    "zh_suffix": "拉西布",
+    "count": 7,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "sib": {
+    "zh_suffix": "雷塞",
+    "count": 13,
+    "confidence": 0.538,
+    "examples": [
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "sosimerasib",
+        "硫酸索西美雷塞"
+      ]
+    ]
+  },
+  "estrant": {
+    "zh_suffix": "司群",
+    "count": 2,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "gliflozin": {
+    "zh_suffix": "格列净",
+    "count": 14,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "gliptin": {
+    "zh_suffix": "列汀",
+    "count": 30,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "glutide": {
+    "zh_suffix": "鲁肽",
+    "count": 15,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "dutide": {
+    "zh_suffix": "度肽",
+    "count": 2,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "relin": {
+    "zh_suffix": "瑞林",
+    "count": 20,
+    "confidence": 0.8,
+    "examples": [
+      [
+        "alarelin",
+        "醋酸丙氨瑞林"
+      ],
+      [
+        "triptorelin",
+        "醋酸曲普瑞林"
+      ],
+      [
+        "triptorelin",
+        "醋酸曲普瑞林"
+      ]
+    ]
+  },
+  "pril": {
+    "zh_suffix": "普利",
+    "count": 47,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "olol": {
+    "zh_suffix": "洛尔",
+    "count": 71,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "dipine": {
+    "zh_suffix": "地平",
+    "count": 129,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "setron": {
+    "zh_suffix": "司琼",
+    "count": 43,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "mycin": {
+    "zh_suffix": "霉素",
+    "count": 402,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "cycline": {
+    "zh_suffix": "环素",
+    "count": 87,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "penem": {
+    "zh_suffix": "培南",
+    "count": 15,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "floxacin": {
+    "zh_suffix": "氟沙星",
+    "count": 205,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "ciclovir": {
+    "zh_suffix": "昔洛韦",
+    "count": 56,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "conazole": {
+    "zh_suffix": "康唑",
+    "count": 84,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "nidazole": {
+    "zh_suffix": "硝唑",
+    "count": 96,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "azole": {
+    "zh_suffix": "唑",
+    "count": 352,
+    "confidence": 0.693,
+    "examples": [
+      [
+        "fluconazole",
+        "氟康唑"
+      ],
+      [
+        "posaconazole",
+        "泊沙康唑口服混悬液"
+      ],
+      [
+        "lansoprazole",
+        "兰索拉唑"
+      ]
+    ]
+  },
+  "previr": {
+    "zh_suffix": "瑞韦",
+    "count": 9,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "asvir": {
+    "zh_suffix": "阿司韦",
+    "count": 14,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "buvir": {
+    "zh_suffix": "布韦",
+    "count": 8,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "fosbuvir": {
+    "zh_suffix": "福布韦",
+    "count": 6,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "vir": {
+    "zh_suffix": "韦",
+    "count": 219,
+    "confidence": 0.781,
+    "examples": [
+      [
+        "nirmatrelvir",
+        "奈玛特韦片/利托那韦片组合包装"
+      ],
+      [
+        "raltegravir",
+        "拉替拉韦钾"
+      ],
+      [
+        "molnupiravir",
+        "莫诺拉韦"
+      ]
+    ]
+  },
+  "platin": {
+    "zh_suffix": "铂",
+    "count": 15,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "mustine": {
+    "zh_suffix": "莫司汀",
+    "count": 19,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "trexate": {
+    "zh_suffix": "甲蝶呤",
+    "count": 7,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "kinase": {
+    "zh_suffix": "激酶",
+    "count": 16,
+    "confidence": 0.812,
+    "examples": [
+      [
+        "urokinase",
+        "尿激酶"
+      ],
+      [
+        "urokinase",
+        "注射用尿激酶"
+      ],
+      [
+        "lumbrokinase",
+        "蚓激酶"
+      ]
+    ]
+  },
+  "caine": {
+    "zh_suffix": "卡因",
+    "count": 87,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "epam": {
+    "zh_suffix": "西泮",
+    "count": 32,
+    "confidence": 0.75,
+    "examples": [
+      [
+        "clonazepam",
+        "氯硝西泮"
+      ],
+      [
+        "clonazepam",
+        "氯硝西泮"
+      ],
+      [
+        "clonazepam",
+        "氯硝西泮"
+      ]
+    ]
+  },
+  "azolam": {
+    "zh_suffix": "唑仑",
+    "count": 20,
+    "confidence": 0.9,
+    "examples": [
+      [
+        "alprazolam",
+        "阿普唑仑"
+      ],
+      [
+        "alprazolam",
+        "阿普唑仑"
+      ],
+      [
+        "estazolam",
+        "艾司唑仑"
+      ]
+    ]
+  },
+  "azine": {
+    "zh_suffix": "嗪",
+    "count": 165,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "triptan": {
+    "zh_suffix": "曲坦",
+    "count": 20,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "coxib": {
+    "zh_suffix": "昔布",
+    "count": 9,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "profen": {
+    "zh_suffix": "洛芬",
+    "count": 108,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "pride": {
+    "zh_suffix": "必利",
+    "count": 31,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "cept": {
+    "zh_suffix": "西普",
+    "count": 19,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "tan": {
+    "zh_suffix": "坦",
+    "count": 114,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "dil": {
+    "zh_suffix": "地尔",
+    "count": 58,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "sone": {
+    "zh_suffix": "松",
+    "count": 112,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "solone": {
+    "zh_suffix": "龙",
+    "count": 14,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "methasone": {
+    "zh_suffix": "米松",
+    "count": 29,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "cortisone": {
+    "zh_suffix": "可的松",
+    "count": 22,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "prednisone": {
+    "zh_suffix": "泼尼松",
+    "count": 2,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "estradiol": {
+    "zh_suffix": "雌二醇",
+    "count": 3,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "terone": {
+    "zh_suffix": "酮",
+    "count": 67,
+    "confidence": 0.657,
+    "examples": [
+      [
+        "medroxyprogesterone",
+        "醋酸甲羟孕酮"
+      ],
+      [
+        "progesterone",
+        "黄体酮阴道缓释凝胶8%"
+      ],
+      [
+        "abiraterone",
+        "醋酸阿比特龙"
+      ]
+    ]
+  },
+  "pressin": {
+    "zh_suffix": "加压素",
+    "count": 18,
+    "confidence": 0.778,
+    "examples": [
+      [
+        "desmopressin",
+        "醋酸去氨加压素"
+      ],
+      [
+        "desmopressin",
+        "注射用去氨加压素"
+      ],
+      [
+        "desmopressin",
+        "去氨加压素"
+      ]
+    ]
+  },
+  "tocin": {
+    "zh_suffix": "缩宫素",
+    "count": 10,
+    "confidence": 0.7,
+    "examples": [
+      [
+        "oxytocin",
+        "注射用缩宫素"
+      ],
+      [
+        "oxytocin",
+        "缩宫素"
+      ],
+      [
+        "oxytocin",
+        "缩宫素"
+      ]
+    ]
+  },
+  "dronate": {
+    "zh_suffix": "膦酸盐",
+    "count": 22,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "zanib": {
+    "zh_suffix": "扎尼",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "sertib": {
+    "zh_suffix": "色替",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "serib": {
+    "zh_suffix": "色瑞",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "vanib": {
+    "zh_suffix": "伐尼",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "deruxtecan": {
+    "zh_suffix": "德鲁替康",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "vedotin": {
+    "zh_suffix": "维多汀",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "govitecan": {
+    "zh_suffix": "戈沙妥珠",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "soravtansine": {
+    "zh_suffix": "索维坦辛",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "mafodine": {
+    "zh_suffix": "玛福汀",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "cillin": {
+    "zh_suffix": "西林",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "asparaginase": {
+    "zh_suffix": "门冬酰胺酶",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "lukast": {
+    "zh_suffix": "鲁司特",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "terol": {
+    "zh_suffix": "特罗",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "sartan": {
+    "zh_suffix": "沙坦",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "statin": {
+    "zh_suffix": "他汀",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "insulin": {
+    "zh_suffix": "胰岛素",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "heparin": {
+    "zh_suffix": "肝素",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "interferon": {
+    "zh_suffix": "干扰素",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  },
+  "leukin": {
+    "zh_suffix": "介素",
+    "count": 0,
+    "confidence": 1.0,
+    "source": "manual_INN"
+  }
+}

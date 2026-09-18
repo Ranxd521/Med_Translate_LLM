@@ -1,0 +1,774 @@
+{
+  "drug_pairs": 13623,
+  "stem_rules_count": 52,
+  "syllable_table_size": 182,
+  "test_results": [
+    {
+      "en": "futibatinib",
+      "standard": "富替巴替尼",
+      "generated": "氟替巴替尼",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "futibatinib",
+          "stem": "tinib",
+          "zh_suffix": "替尼",
+          "prefix_en": "futiba",
+          "prefix_zh": "氟替巴",
+          "syls": [
+            [
+              "fu",
+              "氟",
+              {
+                "氟": 2
+              }
+            ],
+            [
+              "ti",
+              "替",
+              {
+                "替": 16,
+                "罗": 1
+              }
+            ],
+            [
+              "ba",
+              "巴",
+              {
+                "巴": 6,
+                "硒": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "sotorasib",
+      "standard": "索托拉西布",
+      "generated": "索托雷塞",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "sotorasib",
+          "stem": "sib",
+          "zh_suffix": "塞",
+          "prefix_en": "sotora",
+          "prefix_zh": "索托雷",
+          "syls": [
+            [
+              "so",
+              "索",
+              {
+                "索": 7,
+                "酸": 2,
+                "卢": 1
+              }
+            ],
+            [
+              "to",
+              "托",
+              {
+                "托": 3,
+                "妥": 3,
+                "酮": 3
+              }
+            ],
+            [
+              "ra",
+              "雷",
+              {
+                "雷": 8,
+                "拉": 7,
+                "旋": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "adagrasib",
+      "standard": "阿达格拉西布",
+      "generated": "阿达曲塞",
+      "verdict": "❌错",
+      "details": [
+        {
+          "word": "adagrasib",
+          "stem": "sib",
+          "zh_suffix": "塞",
+          "prefix_en": "adagra",
+          "prefix_zh": "阿达曲",
+          "syls": [
+            [
+              "a",
+              "阿",
+              {
+                "阿": 59,
+                "乙": 5,
+                "安": 2
+              }
+            ],
+            [
+              "da",
+              "达",
+              {
+                "达": 13
+              }
+            ],
+            [
+              "gra",
+              "曲",
+              {
+                "fuzzy": "tra",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "capivasertib",
+      "standard": "卡匹色替",
+      "generated": "卡匹缬司替",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "capivasertib",
+          "stem": null,
+          "prefix_zh": "卡匹缬司替",
+          "syls": [
+            [
+              "ca",
+              "卡",
+              {
+                "卡": 34,
+                "可": 2,
+                "坎": 1
+              }
+            ],
+            [
+              "pi",
+              "匹",
+              {
+                "匹": 8,
+                "哌": 4,
+                "吡": 4
+              }
+            ],
+            [
+              "va",
+              "缬",
+              {
+                "缬": 8,
+                "伐": 5,
+                "来": 2
+              }
+            ],
+            [
+              "se",
+              "司",
+              {
+                "司": 6,
+                "斯": 2,
+                "塞": 2
+              }
+            ],
+            [
+              "rtib",
+              "替",
+              {
+                "fuzzy": "rti",
+                "score": 0.75
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "elacestrant",
+      "standard": "艾拉司群",
+      "generated": "琥拉西?迪",
+      "verdict": "❌错",
+      "details": [
+        {
+          "word": "elacestrant",
+          "stem": null,
+          "prefix_zh": "琥拉西?迪",
+          "syls": [
+            [
+              "e",
+              "琥",
+              {
+                "琥": 15,
+                "恩": 13,
+                "依": 10
+              }
+            ],
+            [
+              "la",
+              "拉",
+              {
+                "拉": 10,
+                "佐": 1,
+                "兰": 1
+              }
+            ],
+            [
+              "ce",
+              "西",
+              {
+                "西": 4,
+                "酰": 3,
+                "塞": 2
+              }
+            ],
+            [
+              "stra",
+              "?",
+              {
+                "note": "no mapping"
+              }
+            ],
+            [
+              "nt",
+              "迪",
+              {
+                "fuzzy": "nti",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "tivozanib",
+      "standard": "替沃扎尼",
+      "generated": "替伏扎替尼",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "tivozanib",
+          "stem": "nib",
+          "zh_suffix": "替尼",
+          "prefix_en": "tivoza",
+          "prefix_zh": "替伏扎",
+          "syls": [
+            [
+              "ti",
+              "替",
+              {
+                "替": 16,
+                "罗": 1
+              }
+            ],
+            [
+              "vo",
+              "伏",
+              {
+                "伏": 5,
+                "酸": 2,
+                "沃": 1
+              }
+            ],
+            [
+              "za",
+              "扎",
+              {
+                "扎": 1,
+                "泽": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "infigratinib",
+      "standard": "英菲格拉替尼",
+      "generated": "伊迪曲替尼",
+      "verdict": "❌错",
+      "details": [
+        {
+          "word": "infigratinib",
+          "stem": "tinib",
+          "zh_suffix": "替尼",
+          "prefix_en": "infigra",
+          "prefix_zh": "伊迪曲",
+          "syls": [
+            [
+              "i",
+              "伊",
+              {
+                "伊": 13,
+                "厄": 5,
+                "艾": 2
+              }
+            ],
+            [
+              "nfi",
+              "迪",
+              {
+                "fuzzy": "nti",
+                "score": 0.67
+              }
+            ],
+            [
+              "gra",
+              "曲",
+              {
+                "fuzzy": "tra",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "enasidenib",
+      "standard": "艾纳尼布",
+      "generated": "琥那西去替尼",
+      "verdict": "❌错",
+      "details": [
+        {
+          "word": "enasidenib",
+          "stem": "nib",
+          "zh_suffix": "替尼",
+          "prefix_en": "enaside",
+          "prefix_zh": "琥那西去",
+          "syls": [
+            [
+              "e",
+              "琥",
+              {
+                "琥": 15,
+                "恩": 13,
+                "依": 10
+              }
+            ],
+            [
+              "na",
+              "那",
+              {
+                "那": 28,
+                "纳": 3,
+                "胺": 1
+              }
+            ],
+            [
+              "si",
+              "西",
+              {
+                "西": 5,
+                "信": 2
+              }
+            ],
+            [
+              "de",
+              "去",
+              {
+                "去": 5,
+                "右": 4,
+                "利": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "niraparib",
+      "standard": "尼拉帕利",
+      "generated": "尼雷帕利",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "niraparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "nira",
+          "prefix_zh": "尼雷",
+          "syls": [
+            [
+              "ni",
+              "尼",
+              {
+                "尼": 32,
+                "硝": 10,
+                "昔": 1
+              }
+            ],
+            [
+              "ra",
+              "雷",
+              {
+                "雷": 8,
+                "拉": 7,
+                "旋": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "rucaparib",
+      "standard": "卢卡帕利",
+      "generated": "尤卡帕利",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "rucaparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "ruca",
+          "prefix_zh": "尤卡",
+          "syls": [
+            [
+              "ru",
+              "尤",
+              {
+                "尤": 2,
+                "芦": 2,
+                "鲁": 1
+              }
+            ],
+            [
+              "ca",
+              "卡",
+              {
+                "卡": 34,
+                "可": 2,
+                "坎": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "talazoparib",
+      "standard": "他拉唑帕利",
+      "generated": "他拉唑帕利",
+      "verdict": "✅完全对",
+      "details": [
+        {
+          "word": "talazoparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "talazo",
+          "prefix_zh": "他拉唑",
+          "syls": [
+            [
+              "ta",
+              "他",
+              {
+                "他": 11,
+                "妥": 6,
+                "塔": 2
+              }
+            ],
+            [
+              "la",
+              "拉",
+              {
+                "拉": 10,
+                "佐": 1,
+                "兰": 1
+              }
+            ],
+            [
+              "zo",
+              "唑",
+              {
+                "唑": 4,
+                "佐": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "ribociclib",
+      "standard": "瑞波西利",
+      "generated": "瑞波西利",
+      "verdict": "✅完全对",
+      "details": [
+        {
+          "word": "ribociclib",
+          "stem": "ciclib",
+          "zh_suffix": "西利",
+          "prefix_en": "ribo",
+          "prefix_zh": "瑞波",
+          "syls": [
+            [
+              "ri",
+              "瑞",
+              {
+                "瑞": 14,
+                "立": 12,
+                "利": 6
+              }
+            ],
+            [
+              "bo",
+              "波",
+              {
+                "波": 4
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "tisotumab vedotin",
+      "standard": "替索单抗维多汀",
+      "generated": "替索妥单抗维多替",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "tisotumab",
+          "stem": "mab",
+          "zh_suffix": "单抗",
+          "prefix_en": "tisotu",
+          "prefix_zh": "替索妥",
+          "syls": [
+            [
+              "ti",
+              "替",
+              {
+                "替": 16,
+                "罗": 1
+              }
+            ],
+            [
+              "so",
+              "索",
+              {
+                "索": 7,
+                "酸": 2,
+                "卢": 1
+              }
+            ],
+            [
+              "tu",
+              "妥",
+              {
+                "妥": 3
+              }
+            ]
+          ]
+        },
+        {
+          "word": "vedotin",
+          "stem": null,
+          "prefix_zh": "维多替",
+          "syls": [
+            [
+              "ve",
+              "维",
+              {
+                "维": 5,
+                "伯": 1
+              }
+            ],
+            [
+              "do",
+              "多",
+              {
+                "多": 3,
+                "度": 2
+              }
+            ],
+            [
+              "tin",
+              "替",
+              {
+                "fuzzy": "ten",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "datopotamab deruxtecan",
+      "standard": "达托泊单抗德鲁替康",
+      "generated": "达托泊他单抗去尤替卡",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "datopotamab",
+          "stem": "mab",
+          "zh_suffix": "单抗",
+          "prefix_en": "datopota",
+          "prefix_zh": "达托泊他",
+          "syls": [
+            [
+              "da",
+              "达",
+              {
+                "达": 13
+              }
+            ],
+            [
+              "to",
+              "托",
+              {
+                "托": 3,
+                "妥": 3,
+                "酮": 3
+              }
+            ],
+            [
+              "po",
+              "泊",
+              {
+                "泊": 8,
+                "卟": 1
+              }
+            ],
+            [
+              "ta",
+              "他",
+              {
+                "他": 11,
+                "妥": 6,
+                "塔": 2
+              }
+            ]
+          ]
+        },
+        {
+          "word": "deruxtecan",
+          "stem": null,
+          "prefix_zh": "去尤替卡",
+          "syls": [
+            [
+              "de",
+              "去",
+              {
+                "去": 5,
+                "右": 4,
+                "利": 2
+              }
+            ],
+            [
+              "ru",
+              "尤",
+              {
+                "尤": 2,
+                "芦": 2,
+                "鲁": 1
+              }
+            ],
+            [
+              "xte",
+              "替",
+              {
+                "fuzzy": "nte",
+                "score": 0.67
+              }
+            ],
+            [
+              "can",
+              "卡",
+              {
+                "fuzzy": "ca",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "fam-trastuzumab deruxtecan",
+      "standard": "德曲妥珠单抗",
+      "generated": "曲托珠单抗去尤替卡",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "trastuzumab",
+          "stem": "zumab",
+          "zh_suffix": "珠单抗",
+          "prefix_en": "trastu",
+          "prefix_zh": "曲托",
+          "syls": [
+            [
+              "tra",
+              "曲",
+              {
+                "曲": 14,
+                "环": 9,
+                "霉": 3
+              }
+            ],
+            [
+              "stu",
+              "托",
+              {
+                "fuzzy": "rtu",
+                "score": 0.67
+              }
+            ]
+          ]
+        },
+        {
+          "word": "deruxtecan",
+          "stem": null,
+          "prefix_zh": "去尤替卡",
+          "syls": [
+            [
+              "de",
+              "去",
+              {
+                "去": 5,
+                "右": 4,
+                "利": 2
+              }
+            ],
+            [
+              "ru",
+              "尤",
+              {
+                "尤": 2,
+                "芦": 2,
+                "鲁": 1
+              }
+            ],
+            [
+              "xte",
+              "替",
+              {
+                "fuzzy": "nte",
+                "score": 0.67
+              }
+            ],
+            [
+              "can",
+              "卡",
+              {
+                "fuzzy": "ca",
+                "score": 0.67
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "correct": 2,
+    "partial": 9,
+    "wrong": 4,
+    "total": 15
+  }
+}

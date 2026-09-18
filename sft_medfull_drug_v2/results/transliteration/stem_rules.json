@@ -1,0 +1,1194 @@
+{
+  "tinib": {
+    "zh_suffix": "替尼",
+    "count": 176,
+    "confidence": 0.966,
+    "examples": [
+      [
+        "acalabrutinib",
+        "阿可替尼"
+      ],
+      [
+        "osimertinib",
+        "甲磺酸奥希替尼"
+      ],
+      [
+        "savolitinib",
+        "赛沃替尼"
+      ],
+      [
+        "abrocitinib",
+        "阿布昔替尼"
+      ]
+    ]
+  },
+  "mab": {
+    "zh_suffix": "单抗",
+    "count": 239,
+    "confidence": 0.921,
+    "examples": [
+      [
+        "durvalumab",
+        "度伐利尤单抗"
+      ],
+      [
+        "nirsevimab",
+        "尼塞韦单抗"
+      ],
+      [
+        "eculizumab",
+        "依库珠单抗"
+      ],
+      [
+        "sugemalimab",
+        "注射用舒格利单抗"
+      ]
+    ]
+  },
+  "zomib": {
+    "zh_suffix": "佐米",
+    "count": 6,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "ixazomib",
+        "枸橼酸伊沙佐米"
+      ],
+      [
+        "bortezomib",
+        "注射用硼替佐米"
+      ],
+      [
+        "ixazomib",
+        "枸橼酸伊沙佐米"
+      ],
+      [
+        "carfilzomib",
+        "注射用卡非佐米"
+      ]
+    ]
+  },
+  "parib": {
+    "zh_suffix": "帕利",
+    "count": 12,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "olaparib",
+        "奥拉帕利"
+      ],
+      [
+        "pamiparib",
+        "帕米帕利"
+      ],
+      [
+        "fluzoparib",
+        "氟唑帕利"
+      ],
+      [
+        "niraparib",
+        "甲苯磺酸尼拉帕利"
+      ]
+    ]
+  },
+  "ciclib": {
+    "zh_suffix": "西利",
+    "count": 15,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "abemaciclib",
+        "阿贝西利"
+      ],
+      [
+        "dalpiciclib",
+        "羟乙磺酸达尔西利"
+      ],
+      [
+        "palbociclib",
+        "哌柏西利"
+      ],
+      [
+        "dalpiciclib",
+        "羟乙磺酸达尔西利"
+      ]
+    ]
+  },
+  "vir": {
+    "zh_suffix": "韦",
+    "count": 219,
+    "confidence": 0.781,
+    "examples": [
+      [
+        "nirmatrelvir",
+        "奈玛特韦片/利托那韦片组合包装"
+      ],
+      [
+        "raltegravir",
+        "拉替拉韦钾"
+      ],
+      [
+        "molnupiravir",
+        "莫诺拉韦"
+      ],
+      [
+        "letermovir",
+        "来特莫韦"
+      ]
+    ]
+  },
+  "mycin": {
+    "zh_suffix": "霉素",
+    "count": 402,
+    "confidence": 0.774,
+    "examples": [
+      [
+        "azithromycin",
+        "注射用阿奇霉素"
+      ],
+      [
+        "daptomycin",
+        "注射用达托霉素"
+      ],
+      [
+        "acetylspiramycin",
+        "乙酰螺旋霉素"
+      ],
+      [
+        "acetylspiramycin",
+        "乙酰螺旋霉素"
+      ]
+    ]
+  },
+  "pril": {
+    "zh_suffix": "普利",
+    "count": 47,
+    "confidence": 0.787,
+    "examples": [
+      [
+        "ramipril",
+        "雷米普利"
+      ],
+      [
+        "fosinopril",
+        "福辛普利钠"
+      ],
+      [
+        "captopril",
+        "卡托普利"
+      ],
+      [
+        "enalapril",
+        "马来酸依那普利"
+      ]
+    ]
+  },
+  "olol": {
+    "zh_suffix": "洛尔",
+    "count": 71,
+    "confidence": 0.944,
+    "examples": [
+      [
+        "metoprolol",
+        "酒石酸美托洛尔"
+      ],
+      [
+        "brinzolamide/timolol",
+        "布林佐胺噻吗洛尔"
+      ],
+      [
+        "carteolol",
+        "盐酸卡替洛尔"
+      ],
+      [
+        "esmolol",
+        "盐酸艾司洛尔"
+      ]
+    ]
+  },
+  "gliptin": {
+    "zh_suffix": "格列汀",
+    "count": 30,
+    "confidence": 0.9,
+    "examples": [
+      [
+        "saxagliptin",
+        "沙格列汀"
+      ],
+      [
+        "sitagliptin",
+        "磷酸西格列汀"
+      ],
+      [
+        "alogliptin",
+        "苯甲酸阿格列汀"
+      ],
+      [
+        "vildagliptin",
+        "维格列汀"
+      ]
+    ]
+  },
+  "glutide": {
+    "zh_suffix": "鲁肽",
+    "count": 15,
+    "confidence": 0.8,
+    "examples": [
+      [
+        "teduglutide",
+        "注射用替度格鲁肽"
+      ],
+      [
+        "semaglutide",
+        "司美格鲁肽"
+      ],
+      [
+        "dulaglutide",
+        "度拉糖肽"
+      ],
+      [
+        "benaglutide",
+        "贝那鲁肽"
+      ]
+    ]
+  },
+  "azole": {
+    "zh_suffix": "唑",
+    "count": 352,
+    "confidence": 0.693,
+    "examples": [
+      [
+        "fluconazole",
+        "氟康唑"
+      ],
+      [
+        "posaconazole",
+        "泊沙康唑口服混悬液"
+      ],
+      [
+        "lansoprazole",
+        "兰索拉唑"
+      ],
+      [
+        "rabeprazole",
+        "铝碳酸镁"
+      ]
+    ]
+  },
+  "caine": {
+    "zh_suffix": "卡因",
+    "count": 87,
+    "confidence": 0.724,
+    "examples": [
+      [
+        "benzocaine",
+        "苯佐卡因"
+      ],
+      [
+        "bupivacaine",
+        "盐酸布比卡因"
+      ],
+      [
+        "bupivacaine",
+        "盐酸布比卡因"
+      ],
+      [
+        "levobupivacaine",
+        "盐酸左布比卡因"
+      ]
+    ]
+  },
+  "profen": {
+    "zh_suffix": "洛芬",
+    "count": 108,
+    "confidence": 0.639,
+    "examples": [
+      [
+        "dexibuprofen",
+        "右布洛芬"
+      ],
+      [
+        "dexibuprofen",
+        "右布洛芬"
+      ],
+      [
+        "dexketoprofen",
+        "右酮洛芬氨丁三醇"
+      ],
+      [
+        "dexketoprofen",
+        "右酮洛芬氨丁三醇"
+      ]
+    ]
+  },
+  "nidazole": {
+    "zh_suffix": "唑",
+    "count": 96,
+    "confidence": 0.615,
+    "examples": [
+      [
+        "levornidazole",
+        "左奥硝唑"
+      ],
+      [
+        "secnidazole",
+        "塞克硝唑"
+      ],
+      [
+        "secnidazole",
+        "塞克硝唑"
+      ],
+      [
+        "secnidazole",
+        "塞克硝唑"
+      ]
+    ]
+  },
+  "floxacin": {
+    "zh_suffix": "沙星",
+    "count": 205,
+    "confidence": 0.932,
+    "examples": [
+      [
+        "moxifloxacin",
+        "盐酸莫西沙星"
+      ],
+      [
+        "ciprofloxacin",
+        "环丙沙星"
+      ],
+      [
+        "ciprofloxacin",
+        "盐酸环丙沙星"
+      ],
+      [
+        "ciprofloxacin",
+        "盐酸环丙沙星"
+      ]
+    ]
+  },
+  "ciclovir": {
+    "zh_suffix": "昔洛韦",
+    "count": 56,
+    "confidence": 0.839,
+    "examples": [
+      [
+        "aciclovir",
+        "阿昔洛韦"
+      ],
+      [
+        "aciclovir",
+        "阿昔洛韦"
+      ],
+      [
+        "aciclovir",
+        "阿昔洛韦"
+      ],
+      [
+        "aciclovir",
+        "阿昔洛韦"
+      ]
+    ]
+  },
+  "conazole": {
+    "zh_suffix": "康唑",
+    "count": 84,
+    "confidence": 0.845,
+    "examples": [
+      [
+        "fluconazole",
+        "氟康唑"
+      ],
+      [
+        "posaconazole",
+        "泊沙康唑口服混悬液"
+      ],
+      [
+        "ketoconazole",
+        "复方酮康唑发用"
+      ],
+      [
+        "itraconazole",
+        "伊曲康唑"
+      ]
+    ]
+  },
+  "platin": {
+    "zh_suffix": "铂",
+    "count": 15,
+    "confidence": 0.933,
+    "examples": [
+      [
+        "nedaplatin",
+        "注射用奈达铂"
+      ],
+      [
+        "oxaliplatin",
+        "注射用奥沙利铂"
+      ],
+      [
+        "carboplatin",
+        "卡铂"
+      ],
+      [
+        "carboplatin",
+        "卡铂"
+      ]
+    ]
+  },
+  "mustine": {
+    "zh_suffix": "莫司汀",
+    "count": 19,
+    "confidence": 0.842,
+    "examples": [
+      [
+        "estramustine",
+        "磷酸雌莫司汀"
+      ],
+      [
+        "carmustine",
+        "卡莫司汀"
+      ],
+      [
+        "carmustine",
+        "卡莫司汀"
+      ],
+      [
+        "semustine",
+        "司莫司汀"
+      ]
+    ]
+  },
+  "trexate": {
+    "zh_suffix": "甲氨蝶呤",
+    "count": 7,
+    "confidence": 0.714,
+    "examples": [
+      [
+        "methotrexate",
+        "甲氨蝶呤"
+      ],
+      [
+        "methotrexate",
+        "甲氨蝶呤"
+      ],
+      [
+        "methotrexate",
+        "注射用甲氨蝶呤"
+      ],
+      [
+        "methotrexate",
+        "甲氨蝶呤"
+      ]
+    ]
+  },
+  "estradiol": {
+    "zh_suffix": "炔雌醇",
+    "count": 3,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "ethinylestradiol",
+        "炔雌醇"
+      ],
+      [
+        "ethinylestradiol",
+        "炔雌醇"
+      ],
+      [
+        "desogestrel;ethinylestradiol",
+        "去氧孕烯；炔雌醇"
+      ]
+    ]
+  },
+  "sone": {
+    "zh_suffix": "松",
+    "count": 112,
+    "confidence": 0.723,
+    "examples": [
+      [
+        "mometasone",
+        "糠酸莫米松"
+      ],
+      [
+        "fluticasone",
+        "丙酸氟替卡松"
+      ],
+      [
+        "acedapsone",
+        "醋氨苯砜"
+      ],
+      [
+        "acedapsone",
+        "醋氨苯砜"
+      ]
+    ]
+  },
+  "solone": {
+    "zh_suffix": "龙",
+    "count": 14,
+    "confidence": 0.929,
+    "examples": [
+      [
+        "prednisolone",
+        "泼尼松龙"
+      ],
+      [
+        "prednisolone",
+        "醋酸泼尼松龙"
+      ],
+      [
+        "prednisolone",
+        "醋酸泼尼松龙"
+      ],
+      [
+        "prednisolone",
+        "醋酸泼尼松龙"
+      ]
+    ]
+  },
+  "cortisone": {
+    "zh_suffix": "化可的松",
+    "count": 22,
+    "confidence": 0.727,
+    "examples": [
+      [
+        "fludrocortisone",
+        "醋酸氟氢可的松"
+      ],
+      [
+        "fludrocortisone",
+        "醋酸氟氢可的松"
+      ],
+      [
+        "hydrocortisone",
+        "氢化可的松"
+      ],
+      [
+        "hydrocortisone",
+        "醋酸氢化可的松"
+      ]
+    ]
+  },
+  "methasone": {
+    "zh_suffix": "米松",
+    "count": 29,
+    "confidence": 0.69,
+    "examples": [
+      [
+        "dexamethasone",
+        "地塞米松"
+      ],
+      [
+        "dexamethasone",
+        "醋酸地塞米松"
+      ],
+      [
+        "dexamethasone",
+        "醋酸地塞米松"
+      ],
+      [
+        "dexamethasone",
+        "醋酸地塞米松"
+      ]
+    ]
+  },
+  "dipine": {
+    "zh_suffix": "地平",
+    "count": 129,
+    "confidence": 0.729,
+    "examples": [
+      [
+        "levamlodipine",
+        "苯磺酸左氨氯地平"
+      ],
+      [
+        "nifedipine",
+        "硝苯地平"
+      ],
+      [
+        "amlodipine",
+        "苯磺酸氨氯地平"
+      ],
+      [
+        "nimodipine",
+        "尼莫地平"
+      ]
+    ]
+  },
+  "azosin": {
+    "zh_suffix": "唑嗪",
+    "count": 14,
+    "confidence": 0.929,
+    "examples": [
+      [
+        "prazosin",
+        "盐酸哌唑嗪"
+      ],
+      [
+        "doxazosin",
+        "甲磺酸多沙唑嗪"
+      ],
+      [
+        "doxazosin",
+        "甲磺酸多沙唑嗪"
+      ],
+      [
+        "doxazosin",
+        "甲磺酸多沙唑嗪"
+      ]
+    ]
+  },
+  "triptan": {
+    "zh_suffix": "普坦",
+    "count": 20,
+    "confidence": 0.7,
+    "examples": [
+      [
+        "sumatriptan",
+        "琥珀酸舒马普坦"
+      ],
+      [
+        "rizatriptan",
+        "苯甲酸利扎曲普坦"
+      ],
+      [
+        "zolmitriptan",
+        "佐米曲普坦"
+      ],
+      [
+        "zolmitriptan",
+        "佐米曲普坦"
+      ]
+    ]
+  },
+  "setron": {
+    "zh_suffix": "司琼",
+    "count": 43,
+    "confidence": 0.93,
+    "examples": [
+      [
+        "palonosetron",
+        "盐酸帕洛诺司琼"
+      ],
+      [
+        "granisetron",
+        "盐酸格拉司琼"
+      ],
+      [
+        "granisetron",
+        "盐酸格拉司琼"
+      ],
+      [
+        "granisetron",
+        "盐酸格拉司琼"
+      ]
+    ]
+  },
+  "pride": {
+    "zh_suffix": "必利",
+    "count": 31,
+    "confidence": 0.871,
+    "examples": [
+      [
+        "amisulpride",
+        "氨磺必利"
+      ],
+      [
+        "itopride",
+        "盐酸伊托必利"
+      ],
+      [
+        "itopride",
+        "盐酸伊托必利"
+      ],
+      [
+        "itopride",
+        "盐酸伊托必利"
+      ]
+    ]
+  },
+  "nib": {
+    "zh_suffix": "替尼",
+    "count": 199,
+    "confidence": 0.854,
+    "examples": [
+      [
+        "acalabrutinib",
+        "阿可替尼"
+      ],
+      [
+        "osimertinib",
+        "甲磺酸奥希替尼"
+      ],
+      [
+        "savolitinib",
+        "赛沃替尼"
+      ],
+      [
+        "abrocitinib",
+        "阿布昔替尼"
+      ]
+    ]
+  },
+  "sib": {
+    "zh_suffix": "塞",
+    "count": 13,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "sosimerasib",
+        "硫酸索西美雷塞"
+      ],
+      [
+        "glecirasib",
+        "枸橼酸戈来雷塞"
+      ]
+    ]
+  },
+  "lisib": {
+    "zh_suffix": "利塞",
+    "count": 6,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "linperlisib",
+        "林普利塞"
+      ],
+      [
+        "duvelisib",
+        "度维利塞"
+      ],
+      [
+        "inavolisib",
+        "伊那利塞"
+      ]
+    ]
+  },
+  "rafenib": {
+    "zh_suffix": "非尼",
+    "count": 11,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "vemurafenib",
+        "维莫非尼"
+      ],
+      [
+        "dabrafenib",
+        "达拉非尼"
+      ],
+      [
+        "dabrafenib",
+        "甲磺酸达拉非尼"
+      ],
+      [
+        "sorafenib",
+        "甲苯磺酸索拉非尼"
+      ]
+    ]
+  },
+  "pressin": {
+    "zh_suffix": "加压素",
+    "count": 18,
+    "confidence": 0.778,
+    "examples": [
+      [
+        "desmopressin",
+        "醋酸去氨加压素"
+      ],
+      [
+        "desmopressin",
+        "注射用去氨加压素"
+      ],
+      [
+        "desmopressin",
+        "去氨加压素"
+      ],
+      [
+        "desmopressin",
+        "去氨加压素"
+      ]
+    ]
+  },
+  "tocin": {
+    "zh_suffix": "缩宫素",
+    "count": 10,
+    "confidence": 0.7,
+    "examples": [
+      [
+        "oxytocin",
+        "注射用缩宫素"
+      ],
+      [
+        "oxytocin",
+        "缩宫素"
+      ],
+      [
+        "oxytocin",
+        "缩宫素"
+      ],
+      [
+        "carbetocin",
+        "卡贝缩宫素"
+      ]
+    ]
+  },
+  "relin": {
+    "zh_suffix": "瑞林",
+    "count": 20,
+    "confidence": 0.8,
+    "examples": [
+      [
+        "alarelin",
+        "醋酸丙氨瑞林"
+      ],
+      [
+        "triptorelin",
+        "醋酸曲普瑞林"
+      ],
+      [
+        "triptorelin",
+        "醋酸曲普瑞林"
+      ],
+      [
+        "gonadorelin",
+        "注射用戈那瑞林"
+      ]
+    ]
+  },
+  "dil": {
+    "zh_suffix": "地尔",
+    "count": 58,
+    "confidence": 0.897,
+    "examples": [
+      [
+        "urapidil",
+        "盐酸乌拉地尔"
+      ],
+      [
+        "belumosudil",
+        "甲磺酸贝舒地尔"
+      ],
+      [
+        "alprostadil",
+        "前列地尔"
+      ],
+      [
+        "alprostadil",
+        "注射用前列地尔"
+      ]
+    ]
+  },
+  "tan": {
+    "zh_suffix": "坦",
+    "count": 114,
+    "confidence": 0.614,
+    "examples": [
+      [
+        "candesartan",
+        "坎地沙坦酯"
+      ],
+      [
+        "sacubitril/valsartan",
+        "沙库巴曲缬沙坦"
+      ],
+      [
+        "amlodipine/valsartan",
+        "氨氯地平缬沙坦"
+      ],
+      [
+        "valsartan",
+        "缬沙坦"
+      ]
+    ]
+  },
+  "dronate": {
+    "zh_suffix": "钠",
+    "count": 22,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "alendronate",
+        "阿仑膦酸钠"
+      ],
+      [
+        "alendronate",
+        "阿仑膦酸钠"
+      ],
+      [
+        "alendronate",
+        "阿仑膦酸钠"
+      ],
+      [
+        "clodronate",
+        "氯膦酸二钠"
+      ]
+    ]
+  },
+  "cycline": {
+    "zh_suffix": "素",
+    "count": 87,
+    "confidence": 0.931,
+    "examples": [
+      [
+        "tigecycline",
+        "注射用替加环素"
+      ],
+      [
+        "chlortetracycline",
+        "盐酸金霉素"
+      ],
+      [
+        "doxycycline",
+        "盐酸多西环素"
+      ],
+      [
+        "doxycycline",
+        "盐酸多西环素"
+      ]
+    ]
+  },
+  "fosbuvir": {
+    "zh_suffix": "磷布韦",
+    "count": 6,
+    "confidence": 0.833,
+    "examples": [
+      [
+        "alfosbuvir",
+        "奥磷布韦"
+      ],
+      [
+        "alfosbuvir",
+        "奥磷布韦"
+      ],
+      [
+        "sofosbuvir",
+        "索磷布韦"
+      ],
+      [
+        "encofosbuvir",
+        "艾考磷布韦"
+      ]
+    ]
+  },
+  "asvir": {
+    "zh_suffix": "韦",
+    "count": 14,
+    "confidence": 0.929,
+    "examples": [
+      [
+        "emitasvir",
+        "磷酸依米他韦"
+      ],
+      [
+        "ravidasvir",
+        "盐酸拉维达韦"
+      ],
+      [
+        "coblopasvir",
+        "盐酸可洛派韦"
+      ],
+      [
+        "ledipasvir",
+        "来迪派韦索磷布韦"
+      ]
+    ]
+  },
+  "buvir": {
+    "zh_suffix": "磷布韦",
+    "count": 8,
+    "confidence": 0.625,
+    "examples": [
+      [
+        "alfosbuvir",
+        "奥磷布韦"
+      ],
+      [
+        "alfosbuvir",
+        "奥磷布韦"
+      ],
+      [
+        "sofosbuvir",
+        "索磷布韦"
+      ],
+      [
+        "encofosbuvir",
+        "艾考磷布韦"
+      ]
+    ]
+  },
+  "gliflozin": {
+    "zh_suffix": "格列净",
+    "count": 14,
+    "confidence": 0.929,
+    "examples": [
+      [
+        "dapagliflozin",
+        "达格列净"
+      ],
+      [
+        "ertugliflozin",
+        "艾托格列净"
+      ],
+      [
+        "empagliflozin",
+        "恩格列净"
+      ],
+      [
+        "canagliflozin",
+        "卡格列净"
+      ]
+    ]
+  },
+  "mumab": {
+    "zh_suffix": "单抗",
+    "count": 19,
+    "confidence": 0.737,
+    "examples": [
+      [
+        "ofatumumab",
+        "奥法妥木单抗"
+      ],
+      [
+        "ipilimumab",
+        "伊匹木单抗"
+      ],
+      [
+        "golimumab",
+        "戈利木单抗"
+      ],
+      [
+        "daratumumab",
+        "达雷妥尤单抗"
+      ]
+    ]
+  },
+  "zumab": {
+    "zh_suffix": "珠单抗",
+    "count": 79,
+    "confidence": 0.911,
+    "examples": [
+      [
+        "eculizumab",
+        "依库珠单抗"
+      ],
+      [
+        "vedolizumab",
+        "注射用维得利珠单抗"
+      ],
+      [
+        "bevacizumab",
+        "贝伐珠单抗"
+      ],
+      [
+        "trastuzumab",
+        "注射用曲妥珠单抗"
+      ]
+    ]
+  },
+  "cizumab": {
+    "zh_suffix": "珠单抗",
+    "count": 7,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "bevacizumab",
+        "贝伐珠单抗"
+      ],
+      [
+        "emicizumab",
+        "艾美赛珠单抗"
+      ],
+      [
+        "emicizumab",
+        "艾美赛珠单抗"
+      ],
+      [
+        "bevacizumab",
+        "贝伐珠单抗"
+      ]
+    ]
+  },
+  "tuximab": {
+    "zh_suffix": "妥昔单抗",
+    "count": 17,
+    "confidence": 0.647,
+    "examples": [
+      [
+        "cetuximab",
+        "西妥昔单抗β"
+      ],
+      [
+        "rituximab",
+        "利妥昔单抗"
+      ],
+      [
+        "rituximab",
+        "利妥昔单抗"
+      ],
+      [
+        "cetuximab",
+        "西妥昔单抗β"
+      ]
+    ]
+  },
+  "limab": {
+    "zh_suffix": "利单抗",
+    "count": 31,
+    "confidence": 1.0,
+    "examples": [
+      [
+        "sugemalimab",
+        "注射用舒格利单抗"
+      ],
+      [
+        "envafolimab",
+        "恩沃利单抗"
+      ],
+      [
+        "crovalimab",
+        "可伐利单抗"
+      ],
+      [
+        "sintilimab",
+        "信迪利单抗"
+      ]
+    ]
+  },
+  "prazole": {
+    "zh_suffix": "唑",
+    "count": 75,
+    "confidence": 0.613,
+    "examples": [
+      [
+        "lansoprazole",
+        "兰索拉唑"
+      ],
+      [
+        "rabeprazole",
+        "铝碳酸镁"
+      ],
+      [
+        "aripiprazole",
+        "阿立哌唑"
+      ],
+      [
+        "aripiprazole",
+        "阿立哌唑"
+      ]
+    ]
+  }
+}

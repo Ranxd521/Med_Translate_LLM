@@ -1,0 +1,379 @@
+{
+  "method": "sentence_fewshot",
+  "results": [
+    {
+      "en": "futibatinib",
+      "std": "富替巴替尼",
+      "A_fewshot": "本试验中晚期癌症患者接受了 futibatinib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 futibatinib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "imatinib",
+          "甲磺酸伊马替尼"
+        ],
+        [
+          "afatinib",
+          "阿法替尼"
+        ],
+        [
+          "sunitinib",
+          "舒尼替尼"
+        ],
+        [
+          "ibrutinib",
+          "伊布替尼"
+        ],
+        [
+          "gefitinib",
+          "吉非替尼"
+        ]
+      ]
+    },
+    {
+      "en": "sotorasib",
+      "std": "索托拉西布",
+      "A_fewshot": "本试验中晚期癌症患者接受了 sotorasib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 sotorasib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "garsorasib",
+          "格索雷塞片"
+        ],
+        [
+          "fulzerasib",
+          "氟泽雷塞片"
+        ],
+        [
+          "sorafenib",
+          "索拉非尼"
+        ],
+        [
+          "psoriasis",
+          "银屑病"
+        ],
+        [
+          "isosporiasis",
+          "等孢子虫病"
+        ]
+      ]
+    },
+    {
+      "en": "adagrasib",
+      "std": "阿达格拉西布",
+      "A_fewshot": "本试验中晚期癌症患者接受了 adagrasib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 adagrasib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "garsorasib",
+          "格索雷塞片"
+        ],
+        [
+          "fulzerasib",
+          "氟泽雷塞片"
+        ],
+        [
+          "mandragora",
+          "曼陀罗"
+        ],
+        [
+          "dabrafenib",
+          "达拉非尼"
+        ],
+        [
+          "ascariasis",
+          "蛔虫病"
+        ]
+      ]
+    },
+    {
+      "en": "capivasertib",
+      "std": "卡匹色替",
+      "A_fewshot": "本试验中晚期癌症患者接受了卡比沙替治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了卡比沙替治疗.",
+      "A_verdict": "approx",
+      "B_verdict": "approx",
+      "examples": [
+        [
+          "capillaria",
+          "毛细线虫"
+        ],
+        [
+          "acrivastine",
+          "阿伐斯汀"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "caspases",
+          "胱天蛋白酶"
+        ],
+        [
+          "casearia",
+          "酪属"
+        ]
+      ]
+    },
+    {
+      "en": "elacestrant",
+      "std": "艾拉司群",
+      "A_fewshot": "本试验中晚期癌症患者接受了 elacestrant 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 elacestrant 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "fulvestrant",
+          "氟维司群"
+        ],
+        [
+          "epalrestat",
+          "依帕司他"
+        ],
+        [
+          "elastin",
+          "弹性蛋白"
+        ],
+        [
+          "pedestrians",
+          "行人"
+        ],
+        [
+          "lacerations",
+          "撕裂伤"
+        ]
+      ]
+    },
+    {
+      "en": "tivozanib",
+      "std": "替沃扎尼",
+      "A_fewshot": "本试验中晚期癌症患者接受了 tivozanib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 tivozanib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "vorolanib",
+          "伏罗尼布"
+        ],
+        [
+          "ivosidenib",
+          "艾伏尼布片"
+        ],
+        [
+          "vorasidenib",
+          "沃拉西德尼"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ],
+        [
+          "tioguanine",
+          "硫鸟嘌呤"
+        ]
+      ]
+    },
+    {
+      "en": "infigratinib",
+      "std": "英菲格拉替尼",
+      "A_fewshot": "本试验中, 晚期癌症患者接受了 infigratinib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 infigratinib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "brigatinib",
+          "布格替尼"
+        ],
+        [
+          "imatinib",
+          "甲磺酸伊马替尼"
+        ],
+        [
+          "afatinib",
+          "阿法替尼"
+        ],
+        [
+          "pemigatinib",
+          "佩米替尼片"
+        ],
+        [
+          "ponatinib",
+          "泊那替尼"
+        ]
+      ]
+    },
+    {
+      "en": "enasidenib",
+      "std": "艾纳尼布",
+      "A_fewshot": "本试验中，晚期癌症患者接受了 enasidenib 治疗.",
+      "B_nofewshot": "本试验中, 晚期癌症患者接受了 enasidenib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "vorasidenib",
+          "沃拉西德尼"
+        ],
+        [
+          "ivosidenib",
+          "艾伏尼布片"
+        ],
+        [
+          "vorolanib",
+          "伏罗尼布"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ],
+        [
+          "tenascin",
+          "Tenascin的中文名称为“黏着蛋白”。"
+        ]
+      ]
+    },
+    {
+      "en": "niraparib",
+      "std": "尼拉帕利",
+      "A_fewshot": "本试验中, 晚期癌症患者接受了尼拉帕利治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了尼拉帕利治疗.",
+      "A_verdict": "exact",
+      "B_verdict": "exact",
+      "examples": [
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "tinzaparin",
+          "替扎帕林"
+        ]
+      ]
+    },
+    {
+      "en": "rucaparib",
+      "std": "卢卡帕利",
+      "A_fewshot": "本试验中, 晚期癌症患者接受了 rucaparib 治疗.",
+      "B_nofewshot": "本试验中, 晚期癌症患者接受了 rucaparib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "capparis",
+          "刺山柑"
+        ]
+      ]
+    },
+    {
+      "en": "talazoparib",
+      "std": "他拉唑帕利",
+      "A_fewshot": "本试验中晚期癌症患者接受了 talazoparib 治疗.",
+      "B_nofewshot": "本试验中晚期癌症患者接受了 talazoparib 治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "wrong",
+      "examples": [
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ]
+      ]
+    },
+    {
+      "en": "ribociclib",
+      "std": "瑞波西利",
+      "A_fewshot": "本试验中晚期癌症患者接受了利巴韦林治疗.",
+      "B_nofewshot": "本试验中, 晚期癌症患者接受了瑞博西尼治疗.",
+      "A_verdict": "wrong",
+      "B_verdict": "approx",
+      "examples": [
+        [
+          "palbociclib",
+          "哌柏西利"
+        ],
+        [
+          "abemaciclib",
+          "阿贝西利"
+        ],
+        [
+          "tribolium",
+          "赤拟谷盗"
+        ],
+        [
+          "ribacirin",
+          "利巴韦林注射液"
+        ],
+        [
+          "iridocyclitis",
+          "虹膜睫状体炎"
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "A_fewshot": {
+      "exact": 1,
+      "partial": 0,
+      "approx": 1,
+      "wrong": 10
+    },
+    "B_nofewshot": {
+      "exact": 1,
+      "partial": 0,
+      "approx": 2,
+      "wrong": 9
+    }
+  }
+}

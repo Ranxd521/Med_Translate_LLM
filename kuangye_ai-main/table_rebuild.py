@@ -1267,19 +1267,254 @@ def _match_static_terms(text, top_k=40):
     return result
 
 
+# ============================================================
+# 方案5+3: 规则音译兜底 (未收录药名)
+# 数据源: stem_rules_v3.json (INN 词干→中文后缀) + syllable_table_v3.json (音节→汉字)
+# 静态术语库查不到的"药名样"token → 词干后缀(确定) + 前缀音节音译(统计)
+# 自包含实现; artifacts 缺失时优雅降级(跳过音译, 回退模型自译, 不报错)
+# ============================================================
+
+_TRANSLIT_STEM_RULES = None   # {stem: {'zh_suffix': ..}}
+_TRANSLIT_SYL = None          # {syllable: {zh: count}}
+_TRANSLIT_CHAR = None         # {char: {zh: count}}
+
+# 可安全用于"全文扫描提取"的特异药名后缀 (排除 cept/pride/tan/dil/sone/dine 等歧义词干,
+# 避免 concept/pride/iodine 之类普通英文词被误判为药名)
+_DRUG_SUFFIX_WHITELIST = sorted({
+    'tinib', 'sidenib', 'zanib', 'vanib', 'serib', 'gratinib', 'rectinib', 'parib',
+    'ciclib', 'zomib', 'sertib', 'lisib', 'rasib', 'nib', 'sib', 'estrant',
+    'tumumab', 'cizumab', 'lizumab', 'tuximab', 'vudumab', 'iximab', 'zumab', 'lumab',
+    'omab', 'mumab', 'sumab', 'mab', 'deruxtecan', 'vedotin', 'govitecan',
+    'soravtansine', 'mafodine',
+    'gliflozin', 'gliptin', 'glutide', 'dutide', 'exanatide',
+    'sartan', 'pril', 'olol', 'dipine', 'statin', 'vastatin', 'setron', 'triptan',
+    'coxib', 'profen', 'lukast', 'terol', 'ditan', 'gepan',
+    'cillin', 'mycin', 'cycline', 'penem', 'floxacin', 'ciclovir', 'conazole',
+    'nidazole', 'previr', 'asvir', 'buvir', 'fosbuvir',
+    'platin', 'mustine', 'trexate', 'metrexate', 'asparaginase',
+    'caine', 'epam', 'azolam', 'barbital', 'hydantoin',
+    'insulin', 'heparin', 'interferon', 'leukin', 'dronate', 'methasone', 'cortisone',
+    'prednisone', 'estradiol', 'solone',
+}, key=len, reverse=True)
+_DRUG_MIN_LEN = 6
+# 英文音节首音簇 (合法 onset, 拆分时应整体跟后面的元音)
+_ONSET_CLUSTERS = {'bl', 'br', 'ch', 'cl', 'cr', 'dr', 'fl', 'fr', 'gl', 'gr', 'pl',
+                   'pr', 'sc', 'sh', 'sk', 'sl', 'sm', 'sn', 'sp', 'st', 'sw', 'th',
+                   'tr', 'tw', 'wh', 'wr', 'str', 'spr', 'thr', 'scr', 'spl', 'squ',
+                   'ph', 'kn', 'gn', 'pf', 'tl', 'kl'}
+
+
+def _translit_data_paths():
+    """定位音译 artifacts。返回 (stem_rules_path, syllable_path) 或 (None, None)。"""
+    dirs = []
+    env = os.getenv('TRANSLIT_DATA_DIR')
+    if env:
+        dirs.append(env)
+    gp = _terms_glossary_path()
+    if gp:
+        dirs.append(os.path.dirname(gp))
+    dirs.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'terminologies'))
+    dirs.append('/workspace/Ranxd/sft_medfull_drug_v2/results/transliteration')
+    for d in dirs:
+        sr = os.path.join(d, 'stem_rules_v3.json')
+        st = os.path.join(d, 'syllable_table_v3.json')
+        if os.path.exists(sr) and os.path.exists(st):
+            return sr, st
+    return None, None
+
+
+def _load_translit():
+    """加载音译数据 (进程级缓存)。缺失返回 ({}, {}, {})，调用方优雅降级。"""
+    global _TRANSLIT_STEM_RULES, _TRANSLIT_SYL, _TRANSLIT_CHAR
+    if _TRANSLIT_STEM_RULES is not None:
+        return _TRANSLIT_STEM_RULES, _TRANSLIT_SYL, _TRANSLIT_CHAR
+    stem_rules, syl, char = {}, {}, {}
+    stem_path, syl_path = _translit_data_paths()
+    if stem_path and syl_path:
+        try:
+            with open(stem_path, encoding='utf-8') as f:
+                stem_rules = json.load(f)
+            with open(syl_path, encoding='utf-8') as f:
+                d = json.load(f)
+                syl = d.get('syllable', {})
+                char = d.get('char', {})
+            logger.info(f'[translit] 音译数据加载: {len(stem_rules)} 词干, {len(syl)} 音节, '
+                        f'{len(char)} 字符兜底 from {os.path.dirname(stem_path)}')
+        except Exception as e:
+            logger.warning(f'[translit] 音译数据加载失败: {e}')
+            stem_rules, syl, char = {}, {}, {}
+    else:
+        logger.warning('[translit] 未找到 stem_rules_v3.json/syllable_table_v3.json，'
+                       '未收录药名回退模型自译 (设置 TRANSLIT_DATA_DIR 或放入 terminologies/)')
+    _TRANSLIT_STEM_RULES, _TRANSLIT_SYL, _TRANSLIT_CHAR = stem_rules, syl, char
+    return stem_rules, syl, char
+
+
+def _split_syllables(word):
+    """音节拆分 (处理辅音簇 onset: infigra→in-fi-gra, 而非 i-nfi-gra)。"""
+    word = word.lower()
+    vowels = 'aeiouy'
+    syllables = []
+    i, n, cur = 0, len(word), ''
+    while i < n:
+        ch = word[i]
+        if ch in vowels:
+            cur += ch
+            i += 1
+            while i < n and word[i] in vowels:
+                cur += word[i]
+                i += 1
+            cons = ''
+            while i < n and word[i] not in vowels:
+                cons += word[i]
+                i += 1
+            if not cons:
+                syllables.append(cur)
+                cur = ''
+                break
+            if i >= n:
+                cur += cons
+                syllables.append(cur)
+                cur = ''
+                break
+            if cons in _ONSET_CLUSTERS or len(cons) == 1:
+                syllables.append(cur)
+                cur = cons
+            else:
+                for sp in range(1, len(cons)):
+                    rest = cons[sp:]
+                    if rest in _ONSET_CLUSTERS or len(rest) == 1:
+                        syllables.append(cur + cons[:sp])
+                        cur = rest
+                        break
+                else:
+                    syllables.append(cur + cons[0])
+                    cur = cons[1:]
+        else:
+            cur += ch
+            i += 1
+    if cur:
+        syllables.append(cur)
+    return [s for s in syllables if s]
+
+
+def _transliterate_prefix(prefix_en, syl_table, char_table):
+    """前缀音译: 音节精确 → 模糊音节 → 单字符兜底。返回 (中文, 明细)。"""
+    from collections import Counter
+    if not prefix_en:
+        return '', []
+    syls = _split_syllables(prefix_en)
+    result, detail = [], []
+    for s in syls:
+        if s in syl_table:
+            best = max(syl_table[s].items(), key=lambda x: x[1])[0]
+            result.append(best)
+            detail.append((s, best, 'exact'))
+            continue
+        best_match, best_score = None, 0
+        for ts in syl_table:
+            if abs(len(ts) - len(s)) > 1:
+                continue
+            score = sum(1 for a, b in zip(s, ts) if a == b) / max(len(s), len(ts))
+            if score > best_score:
+                best_score, best_match = score, ts
+        if best_match and best_score >= 0.55:
+            best = max(syl_table[best_match].items(), key=lambda x: x[1])[0]
+            result.append(best)
+            detail.append((s, best, f'fuzzy:{best_match}'))
+            continue
+        char_counts = Counter()
+        for ch in s:
+            if ch in char_table:
+                for z, c in char_table[ch].items():
+                    char_counts[z] += c
+        if char_counts:
+            best = char_counts.most_common(1)[0][0]
+            result.append(best)
+            detail.append((s, best, 'char'))
+        else:
+            result.append('?')
+            detail.append((s, '?', 'none'))
+    return ''.join(result), detail
+
+
+def _transliterate_drug(drug_en, stem_rules, syl_table, char_table):
+    """药名(单/多 token) → 中文音译。不可靠(含?/残留英文/长度异常)时返回 ''。"""
+    drug_clean = (drug_en or '').lower().strip()
+    words = [w for w in drug_clean.replace('-', ' ').split() if w and w != 'fam']
+    if not words:
+        return ''
+    stem_keys = sorted(stem_rules.keys(), key=len, reverse=True)
+    parts = []
+    for word in words:
+        matched = None
+        for stem in stem_keys:
+            if word.endswith(stem) and len(word) > len(stem):
+                matched = stem
+                break
+        if matched:
+            zh_suf = stem_rules[matched].get('zh_suffix', '')
+            prefix_en = word[:-len(matched)]
+            prefix_zh, _ = _transliterate_prefix(prefix_en, syl_table, char_table)
+            parts.append((prefix_zh or '') + zh_suf)
+        else:
+            prefix_zh, _ = _transliterate_prefix(word, syl_table, char_table)
+            parts.append(prefix_zh or '')
+    out = ''.join(parts)
+    if not out or '?' in out:
+        return ''
+    if re.search(r'[a-z]', out):          # 残留英文 → 不可靠, 放弃注入
+        return ''
+    if not (2 <= len(out) <= 15):
+        return ''
+    return out
+
+
+def _extract_unseen_drugs(text, gloss, limit=20):
+    """全文扫描"药名样"token (静态库未收录) → 规则音译，返回 {en_lower: zh}。"""
+    stem_rules, syl_table, char_table = _load_translit()
+    if not stem_rules or not text:
+        return {}
+    gloss_lower = {k.lower() for k in gloss}
+    found = {}
+    for m in re.finditer(r'[A-Za-z][A-Za-z\-]+', text):
+        raw = m.group(0)
+        if raw.isupper():                 # 全大写多为缩写, 跳过
+            continue
+        w = raw.lower().strip('-')
+        if len(w) < _DRUG_MIN_LEN or w in gloss_lower or w in found:
+            continue
+        core = w.replace('-', '')
+        if not any(core.endswith(sfx) and len(core) > len(sfx) + 1
+                   for sfx in _DRUG_SUFFIX_WHITELIST):
+            continue
+        zh = _transliterate_drug(w, stem_rules, syl_table, char_table)
+        if zh:
+            found[w] = zh
+            if len(found) >= limit:
+                break
+    return found
+
+
 def build_doc_glossary(src_bytes, translate_fn, max_terms=40, workers=None):
     """提取术语并翻译，返回 {en: zh}。
 
-    方案1: 优先查静态术语库(权威药品/医学术语对照)，查不到的再用模型自译。
-    - 静态库命中: 直接用权威译名 (药名准确度 57.9%→92.1%)
-    - 静态库未命中: 回退到原有高频短语提取 + 模型自译
-    - 静态库文件不存在: 完全回退到原有行为 (优雅降级，不报错)
+    三级优先:
+    1. 静态术语库(权威药品/医学术语对照, 药名准确度 57.9%→92.1%)
+    1.5 未收录药名规则音译(INN 词干 + 音节表, 静态库查不到的"药名样"token)
+    2. 模型自译补充(高频短语, 填满剩余预算)
+
+    任一级数据/文件缺失均优雅降级到下一级, 不报错。
     """
     glossary = {}
+    doc_text = ''
+    try:
+        doc_text = _extract_doc_text(src_bytes)
+    except Exception as e:
+        logger.warning(f'[glossary] 全文提取失败: {e}')
 
     # 1. 静态术语库匹配 (权威对照，优先级最高，含单词药名)
     try:
-        doc_text = _extract_doc_text(src_bytes)
         static_matched = _match_static_terms(doc_text, top_k=max_terms)
         if static_matched:
             glossary.update(static_matched)
@@ -1287,7 +1522,19 @@ def build_doc_glossary(src_bytes, translate_fn, max_terms=40, workers=None):
     except Exception as e:
         logger.warning(f'[glossary] 静态术语库匹配失败，回退模型自译: {e}')
 
-    # 2. 模型自译补充 (静态库没覆盖的高频短语，填满 max_terms 预算)
+    # 1.5 未收录药名规则音译 (静态库没有的"药名样"token → 词干后缀 + 前缀音节音译)
+    try:
+        drug_budget = max_terms - len(glossary)
+        if drug_budget > 0 and doc_text:
+            novel = _extract_unseen_drugs(doc_text, glossary, limit=min(20, drug_budget))
+            if novel:
+                glossary.update(novel)
+                preview = ', '.join(f'{k}→{v}' for k, v in list(novel.items())[:5])
+                logger.info(f'[glossary] 未收录药名音译 {len(novel)} 条: {preview}')
+    except Exception as e:
+        logger.warning(f'[glossary] 药名音译失败: {e}')
+
+    # 2. 模型自译补充 (静态库+音译都没覆盖的高频短语，填满 max_terms 预算)
     remaining = max_terms - len(glossary)
     if remaining > 0:
         terms = extract_doc_terms(src_bytes, remaining)

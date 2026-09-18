@@ -1,0 +1,491 @@
+{
+  "method": "model_fewshot",
+  "results": [
+    {
+      "en": "futibatinib",
+      "standard": "富替巴替尼",
+      "model_fewshot": "futibatinib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "imatinib",
+          "甲磺酸伊马替尼"
+        ],
+        [
+          "afatinib",
+          "阿法替尼"
+        ],
+        [
+          "sunitinib",
+          "舒尼替尼"
+        ],
+        [
+          "ibrutinib",
+          "伊布替尼"
+        ],
+        [
+          "gefitinib",
+          "吉非替尼"
+        ],
+        [
+          "fruquintinib",
+          "呋喹替尼"
+        ]
+      ]
+    },
+    {
+      "en": "sotorasib",
+      "standard": "索托拉西布",
+      "model_fewshot": "sotorasib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "garsorasib",
+          "格索雷塞片"
+        ],
+        [
+          "fulzerasib",
+          "氟泽雷塞片"
+        ],
+        [
+          "sorafenib",
+          "索拉非尼"
+        ],
+        [
+          "psoriasis",
+          "银屑病"
+        ],
+        [
+          "isosporiasis",
+          "等孢子虫病"
+        ],
+        [
+          "torasemide",
+          "托拉塞米"
+        ]
+      ]
+    },
+    {
+      "en": "adagrasib",
+      "standard": "阿达格拉西布",
+      "model_fewshot": "adagrasib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "garsorasib",
+          "格索雷塞片"
+        ],
+        [
+          "fulzerasib",
+          "氟泽雷塞片"
+        ],
+        [
+          "mandragora",
+          "曼陀罗"
+        ],
+        [
+          "dabrafenib",
+          "达拉非尼"
+        ],
+        [
+          "ascariasis",
+          "蛔虫病"
+        ],
+        [
+          "cadasil",
+          "CADASIL综合征"
+        ]
+      ]
+    },
+    {
+      "en": "capivasertib",
+      "standard": "卡匹色替",
+      "model_fewshot": "capivasertib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "capillaria",
+          "毛细线虫"
+        ],
+        [
+          "acrivastine",
+          "阿伐斯汀"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "caspases",
+          "胱天蛋白酶"
+        ],
+        [
+          "casearia",
+          "酪属"
+        ],
+        [
+          "episcleritis",
+          "表层巩膜炎"
+        ]
+      ]
+    },
+    {
+      "en": "elacestrant",
+      "standard": "艾拉司群",
+      "model_fewshot": "elacestrant",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "fulvestrant",
+          "氟维司群"
+        ],
+        [
+          "epalrestat",
+          "依帕司他"
+        ],
+        [
+          "elastin",
+          "弹性蛋白"
+        ],
+        [
+          "pedestrians",
+          "行人"
+        ],
+        [
+          "lacerations",
+          "撕裂伤"
+        ],
+        [
+          "celastrales",
+          "卫矛目"
+        ]
+      ]
+    },
+    {
+      "en": "tivozanib",
+      "standard": "替沃扎尼",
+      "model_fewshot": "tivozanib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "vorolanib",
+          "伏罗尼布"
+        ],
+        [
+          "ivosidenib",
+          "艾伏尼布片"
+        ],
+        [
+          "vorasidenib",
+          "沃拉西德尼"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ],
+        [
+          "tioguanine",
+          "硫鸟嘌呤"
+        ],
+        [
+          "thioneb",
+          "硫奈布"
+        ]
+      ]
+    },
+    {
+      "en": "infigratinib",
+      "standard": "英菲格拉替尼",
+      "model_fewshot": "英菲格拉替尼",
+      "verdict": "✅完全对",
+      "examples": [
+        [
+          "brigatinib",
+          "布格替尼"
+        ],
+        [
+          "imatinib",
+          "甲磺酸伊马替尼"
+        ],
+        [
+          "afatinib",
+          "阿法替尼"
+        ],
+        [
+          "pemigatinib",
+          "佩米替尼片"
+        ],
+        [
+          "ponatinib",
+          "泊那替尼"
+        ],
+        [
+          "ibrutinib",
+          "伊布替尼"
+        ]
+      ]
+    },
+    {
+      "en": "enasidenib",
+      "standard": "艾纳尼布",
+      "model_fewshot": "enasidenib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "vorasidenib",
+          "沃拉西德尼"
+        ],
+        [
+          "ivosidenib",
+          "艾伏尼布片"
+        ],
+        [
+          "vorolanib",
+          "伏罗尼布"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ],
+        [
+          "tenascin",
+          "Tenascin的中文名称为“黏着蛋白”。"
+        ],
+        [
+          "ternidens",
+          "特尔尼登斯"
+        ]
+      ]
+    },
+    {
+      "en": "niraparib",
+      "standard": "尼拉帕利",
+      "model_fewshot": "尼拉帕利",
+      "verdict": "✅完全对",
+      "examples": [
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "tinzaparin",
+          "替扎帕林"
+        ],
+        [
+          "nitrazepam",
+          "硝西泮"
+        ]
+      ]
+    },
+    {
+      "en": "rucaparib",
+      "standard": "卢卡帕利",
+      "model_fewshot": "鲁卡帕利",
+      "verdict": "🔶近似",
+      "examples": [
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "capparis",
+          "刺山柑"
+        ],
+        [
+          "rupicapra",
+          "山羊属"
+        ]
+      ]
+    },
+    {
+      "en": "talazoparib",
+      "standard": "他拉唑帕利",
+      "model_fewshot": "talazoparib",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "fluzoparib",
+          "氟唑帕利"
+        ],
+        [
+          "olaparib",
+          "奥拉帕利"
+        ],
+        [
+          "senaparib",
+          "塞纳帕利胶囊"
+        ],
+        [
+          "pamiparib",
+          "帕米帕利"
+        ],
+        [
+          "pazopanib",
+          "培唑帕尼"
+        ],
+        [
+          "taboparesis",
+          "塔博帕雷西斯症"
+        ]
+      ]
+    },
+    {
+      "en": "ribociclib",
+      "standard": "瑞波西利",
+      "model_fewshot": "瑞博西尼",
+      "verdict": "🔶近似",
+      "examples": [
+        [
+          "palbociclib",
+          "哌柏西利"
+        ],
+        [
+          "abemaciclib",
+          "阿贝西利"
+        ],
+        [
+          "tribolium",
+          "赤拟谷盗"
+        ],
+        [
+          "ribacirin",
+          "利巴韦林注射液"
+        ],
+        [
+          "iridocyclitis",
+          "虹膜睫状体炎"
+        ],
+        [
+          "crizotinib",
+          "克唑替尼"
+        ]
+      ]
+    },
+    {
+      "en": "tisotumab vedotin",
+      "standard": "替索单抗维多汀",
+      "model_fewshot": "维布妥昔单抗",
+      "verdict": "🔶近似",
+      "examples": [
+        [
+          "teclistamab",
+          "特立妥单抗"
+        ],
+        [
+          "nivolumab",
+          "纳武利尤单抗"
+        ],
+        [
+          "alirocumab",
+          "阿利西尤单抗注射液"
+        ],
+        [
+          "ustekinumab",
+          "乌司奴单抗"
+        ],
+        [
+          "blinatumomab",
+          "注射用贝林妥欧单抗"
+        ],
+        [
+          "dupilumab",
+          "度普利尤单抗"
+        ]
+      ]
+    },
+    {
+      "en": "datopotamab deruxtecan",
+      "standard": "达托泊单抗德鲁替康",
+      "model_fewshot": "datopotamab deruxtecan",
+      "verdict": "❌错",
+      "examples": [
+        [
+          "zanidatamab",
+          "注射用泽尼达妥单抗"
+        ],
+        [
+          "naxitamab",
+          "那西妥单抗注射液"
+        ],
+        [
+          "ripertamab",
+          "瑞帕妥单抗注射液"
+        ],
+        [
+          "inetetamab",
+          "注射用伊尼妥单抗"
+        ],
+        [
+          "glofitamab",
+          "格菲妥单抗"
+        ],
+        [
+          "emapalumab",
+          "依马利尤单抗注射液"
+        ]
+      ]
+    },
+    {
+      "en": "fam-trastuzumab deruxtecan",
+      "standard": "德曲妥珠单抗",
+      "model_fewshot": "fam - 曲妥珠单抗 deruxtecan",
+      "verdict": "🔶近似",
+      "examples": [
+        [
+          "favism",
+          "肥大细胞增多症"
+        ],
+        [
+          "famine",
+          "饥荒"
+        ],
+        [
+          "family",
+          "家族"
+        ],
+        [
+          "nefopam",
+          "奈福泮"
+        ],
+        [
+          "fragmin",
+          "法安明"
+        ],
+        [
+          "fosamax",
+          "福善美"
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "correct": 2,
+    "partial": 4,
+    "wrong": 9,
+    "total": 15
+  }
+}

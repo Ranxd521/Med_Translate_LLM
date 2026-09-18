@@ -1,0 +1,735 @@
+{
+  "version": "v3",
+  "stem_rules_count": 88,
+  "syllable_table_size": 241,
+  "char_table_size": 23,
+  "test_results": [
+    {
+      "en": "futibatinib",
+      "standard": "富替巴替尼",
+      "generated": "氟替巴替尼",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "futibatinib",
+          "stem": "tinib",
+          "zh_suffix": "替尼",
+          "prefix_en": "futiba",
+          "prefix_zh": "氟替巴",
+          "syls": [
+            [
+              "fu",
+              "氟",
+              "char-fallback",
+              {
+                "氟": 11.399999999999997,
+                "布": 3.899999999999999
+              }
+            ],
+            [
+              "ti",
+              "替",
+              "exact",
+              {
+                "替": 12.0,
+                "迪": 2,
+                "酸": 2.0
+              }
+            ],
+            [
+              "ba",
+              "巴",
+              "exact",
+              {
+                "巴": 5.0,
+                "玛": 1.0,
+                "阿": 1.0
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "sotorasib",
+      "standard": "索托拉西布",
+      "generated": "索酮拉西布",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "sotorasib",
+          "stem": "rasib",
+          "zh_suffix": "拉西布",
+          "prefix_en": "soto",
+          "prefix_zh": "索酮",
+          "syls": [
+            [
+              "so",
+              "索",
+              "exact",
+              {
+                "索": 8.5,
+                "酸": 4.0,
+                "丝": 1
+              }
+            ],
+            [
+              "to",
+              "酮",
+              "exact",
+              {
+                "酮": 13.5,
+                "托": 12.5,
+                "妥": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "adagrasib",
+      "standard": "阿达格拉西布",
+      "generated": "阿达拉西布",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "adagrasib",
+          "stem": "rasib",
+          "zh_suffix": "拉西布",
+          "prefix_en": "adag",
+          "prefix_zh": "阿达",
+          "syls": [
+            [
+              "a",
+              "阿",
+              "exact",
+              {
+                "阿": 79.0,
+                "乙": 10.0,
+                "盐": 3.0
+              }
+            ],
+            [
+              "dag",
+              "达",
+              "fuzzy:da",
+              0.67
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "capivasertib",
+      "standard": "卡匹色替",
+      "generated": "卡苄伐色替",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "capivasertib",
+          "stem": "sertib",
+          "zh_suffix": "色替",
+          "prefix_en": "capiva",
+          "prefix_zh": "卡苄伐",
+          "syls": [
+            [
+              "ca",
+              "卡",
+              "exact",
+              {
+                "卡": 24.0,
+                "迪": 1.5,
+                "普": 1.0
+              }
+            ],
+            [
+              "pi",
+              "苄",
+              "exact",
+              {
+                "苄": 7,
+                "匹": 6.5,
+                "吡": 6.5
+              }
+            ],
+            [
+              "va",
+              "伐",
+              "exact",
+              {
+                "伐": 24.5,
+                "盐": 8.0,
+                "比": 2.5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "elacestrant",
+      "standard": "艾拉司群",
+      "generated": "琥拉司群",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "elacestrant",
+          "stem": "estrant",
+          "zh_suffix": "司群",
+          "prefix_en": "elac",
+          "prefix_zh": "琥拉",
+          "syls": [
+            [
+              "e",
+              "琥",
+              "exact",
+              {
+                "琥": 15,
+                "依": 14.0,
+                "环": 3
+              }
+            ],
+            [
+              "lac",
+              "拉",
+              "fuzzy:la",
+              0.67
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "tivozanib",
+      "standard": "替沃扎尼",
+      "generated": "替氧扎尼",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "tivozanib",
+          "stem": "zanib",
+          "zh_suffix": "扎尼",
+          "prefix_en": "tivo",
+          "prefix_zh": "替氧",
+          "syls": [
+            [
+              "ti",
+              "替",
+              "exact",
+              {
+                "替": 12.0,
+                "迪": 2,
+                "酸": 2.0
+              }
+            ],
+            [
+              "vo",
+              "氧",
+              "exact",
+              {
+                "氧": 7,
+                "伏": 7,
+                "酸": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "infigratinib",
+      "standard": "英菲格拉替尼",
+      "generated": "尼菲拉替尼",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "infigratinib",
+          "stem": "tinib",
+          "zh_suffix": "替尼",
+          "prefix_en": "infigra",
+          "prefix_zh": "尼菲拉",
+          "syls": [
+            [
+              "in",
+              "尼",
+              "char-fallback",
+              {
+                "尼": 22.80000000000001,
+                "利": 12.300000000000008
+              }
+            ],
+            [
+              "fi",
+              "菲",
+              "exact",
+              {
+                "菲": 4.0,
+                "非": 3,
+                "达": 1.0
+              }
+            ],
+            [
+              "gra",
+              "拉",
+              "exact",
+              {
+                "拉": 1.5,
+                "格": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "enasidenib",
+      "standard": "艾纳尼布",
+      "generated": "琥那尼布",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "enasidenib",
+          "stem": "sidenib",
+          "zh_suffix": "尼布",
+          "prefix_en": "ena",
+          "prefix_zh": "琥那",
+          "syls": [
+            [
+              "e",
+              "琥",
+              "exact",
+              {
+                "琥": 15,
+                "依": 14.0,
+                "环": 3
+              }
+            ],
+            [
+              "na",
+              "那",
+              "exact",
+              {
+                "那": 30.5,
+                "纳": 4.0,
+                "托": 2.5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "niraparib",
+      "standard": "尼拉帕利",
+      "generated": "尼拉帕利",
+      "verdict": "✅完全对",
+      "details": [
+        {
+          "word": "niraparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "nira",
+          "prefix_zh": "尼拉",
+          "syls": [
+            [
+              "ni",
+              "尼",
+              "exact",
+              {
+                "尼": 44.5,
+                "硝": 11.0,
+                "折": 1.5
+              }
+            ],
+            [
+              "ra",
+              "拉",
+              "exact",
+              {
+                "拉": 11.0,
+                "旋": 10.0,
+                "雷": 4
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "rucaparib",
+      "standard": "卢卡帕利",
+      "generated": "尤卡帕利",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "rucaparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "ruca",
+          "prefix_zh": "尤卡",
+          "syls": [
+            [
+              "ru",
+              "尤",
+              "exact",
+              {
+                "尤": 2,
+                "芦": 2,
+                "磷": 1.5
+              }
+            ],
+            [
+              "ca",
+              "卡",
+              "exact",
+              {
+                "卡": 24.0,
+                "迪": 1.5,
+                "普": 1.0
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "talazoparib",
+      "standard": "他拉唑帕利",
+      "generated": "妥拉唑帕利",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "talazoparib",
+          "stem": "parib",
+          "zh_suffix": "帕利",
+          "prefix_en": "talazo",
+          "prefix_zh": "妥拉唑",
+          "syls": [
+            [
+              "ta",
+              "妥",
+              "exact",
+              {
+                "妥": 11.5,
+                "他": 11.0,
+                "奥": 2.0
+              }
+            ],
+            [
+              "la",
+              "拉",
+              "exact",
+              {
+                "拉": 14,
+                "酸": 7.5,
+                "佐": 1
+              }
+            ],
+            [
+              "zo",
+              "唑",
+              "exact",
+              {
+                "唑": 5,
+                "佐": 4,
+                "利": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "ribociclib",
+      "standard": "瑞波西利",
+      "generated": "瑞波西利",
+      "verdict": "✅完全对",
+      "details": [
+        {
+          "word": "ribociclib",
+          "stem": "ciclib",
+          "zh_suffix": "西利",
+          "prefix_en": "ribo",
+          "prefix_zh": "瑞波",
+          "syls": [
+            [
+              "ri",
+              "瑞",
+              "exact",
+              {
+                "瑞": 14,
+                "立": 12,
+                "利": 7.5
+              }
+            ],
+            [
+              "bo",
+              "波",
+              "exact",
+              {
+                "波": 4,
+                "柏": 3,
+                "卡": 2.0
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "tisotumab vedotin",
+      "standard": "替索单抗维多汀",
+      "generated": "替索妥单抗维多吗",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "tisotumab",
+          "stem": "mab",
+          "zh_suffix": "单抗",
+          "prefix_en": "tisotu",
+          "prefix_zh": "替索妥",
+          "syls": [
+            [
+              "ti",
+              "替",
+              "exact",
+              {
+                "替": 12.0,
+                "迪": 2,
+                "酸": 2.0
+              }
+            ],
+            [
+              "so",
+              "索",
+              "exact",
+              {
+                "索": 8.5,
+                "酸": 4.0,
+                "丝": 1
+              }
+            ],
+            [
+              "tu",
+              "妥",
+              "exact",
+              {
+                "妥": 5.0,
+                "托": 2,
+                "盐": 0.5
+              }
+            ]
+          ]
+        },
+        {
+          "word": "vedotin",
+          "stem": null,
+          "prefix_zh": "维多吗",
+          "syls": [
+            [
+              "ve",
+              "维",
+              "exact",
+              {
+                "维": 2,
+                "奥": 1.0,
+                "伯": 1
+              }
+            ],
+            [
+              "do",
+              "多",
+              "exact",
+              {
+                "多": 9.5,
+                "度": 2,
+                "利": 1.0
+              }
+            ],
+            [
+              "tin",
+              "吗",
+              "fuzzy:tim",
+              0.67
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "datopotamab deruxtecan",
+      "standard": "达托泊单抗德鲁替康",
+      "generated": "达酮泊妥单抗去尤替兰",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "datopotamab",
+          "stem": "mab",
+          "zh_suffix": "单抗",
+          "prefix_en": "datopota",
+          "prefix_zh": "达酮泊妥",
+          "syls": [
+            [
+              "da",
+              "达",
+              "exact",
+              {
+                "达": 9.0,
+                "格": 4,
+                "阿": 2.5
+              }
+            ],
+            [
+              "to",
+              "酮",
+              "exact",
+              {
+                "酮": 13.5,
+                "托": 12.5,
+                "妥": 5
+              }
+            ],
+            [
+              "po",
+              "泊",
+              "exact",
+              {
+                "泊": 7.0,
+                "罗": 0.5,
+                "三": 0.5
+              }
+            ],
+            [
+              "ta",
+              "妥",
+              "exact",
+              {
+                "妥": 11.5,
+                "他": 11.0,
+                "奥": 2.0
+              }
+            ]
+          ]
+        },
+        {
+          "word": "deruxtecan",
+          "stem": null,
+          "prefix_zh": "去尤替兰",
+          "syls": [
+            [
+              "de",
+              "去",
+              "exact",
+              {
+                "去": 5,
+                "地": 3.0,
+                "右": 2.5
+              }
+            ],
+            [
+              "rux",
+              "尤",
+              "fuzzy:ru",
+              0.67
+            ],
+            [
+              "te",
+              "替",
+              "exact",
+              {
+                "替": 15.5,
+                "盐": 5.5,
+                "丁": 5.5
+              }
+            ],
+            [
+              "can",
+              "兰",
+              "fuzzy:lan",
+              0.67
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "en": "fam-trastuzumab deruxtecan",
+      "standard": "德曲妥珠单抗",
+      "generated": "曲妥珠单抗去尤替兰",
+      "verdict": "🔶近似",
+      "details": [
+        {
+          "word": "trastuzumab",
+          "stem": "zumab",
+          "zh_suffix": "珠单抗",
+          "prefix_en": "trastu",
+          "prefix_zh": "曲妥",
+          "syls": [
+            [
+              "tra",
+              "曲",
+              "exact",
+              {
+                "曲": 14,
+                "酸": 5.0,
+                "苯": 5
+              }
+            ],
+            [
+              "stu",
+              "妥",
+              "fuzzy:sta",
+              0.67
+            ]
+          ]
+        },
+        {
+          "word": "deruxtecan",
+          "stem": null,
+          "prefix_zh": "去尤替兰",
+          "syls": [
+            [
+              "de",
+              "去",
+              "exact",
+              {
+                "去": 5,
+                "地": 3.0,
+                "右": 2.5
+              }
+            ],
+            [
+              "rux",
+              "尤",
+              "fuzzy:ru",
+              0.67
+            ],
+            [
+              "te",
+              "替",
+              "exact",
+              {
+                "替": 15.5,
+                "盐": 5.5,
+                "丁": 5.5
+              }
+            ],
+            [
+              "can",
+              "兰",
+              "fuzzy:lan",
+              0.67
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "correct": 2,
+    "partial": 13,
+    "wrong": 0,
+    "total": 15
+  }
+}

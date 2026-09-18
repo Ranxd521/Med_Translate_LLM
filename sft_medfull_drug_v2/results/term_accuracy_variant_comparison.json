@@ -1,0 +1,246 @@
+{
+  "base(无术语)": {
+    "total": 6004,
+    "correct": 4251,
+    "recall": 0.7080279813457695,
+    "cat_stats": {
+      "other": {
+        "total": 5231,
+        "correct": 3734
+      },
+      "drug": {
+        "total": 84,
+        "correct": 46
+      },
+      "procedure": {
+        "total": 56,
+        "correct": 26
+      },
+      "disease": {
+        "total": 633,
+        "correct": 445
+      }
+    },
+    "drug_hits": {
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 10
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 2
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 3
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 1
+      }
+    }
+  },
+  "生产(清洗62k)": {
+    "total": 6004,
+    "correct": 4341,
+    "recall": 0.7230179880079947,
+    "cat_stats": {
+      "other": {
+        "total": 5231,
+        "correct": 3795
+      },
+      "drug": {
+        "total": 84,
+        "correct": 72
+      },
+      "procedure": {
+        "total": 56,
+        "correct": 29
+      },
+      "disease": {
+        "total": 633,
+        "correct": 445
+      }
+    },
+    "drug_hits": {
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 11
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 4
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 13
+      }
+    }
+  },
+  "新文件(药品20k)": {
+    "total": 6004,
+    "correct": 4277,
+    "recall": 0.7123584277148568,
+    "cat_stats": {
+      "other": {
+        "total": 5231,
+        "correct": 3723
+      },
+      "drug": {
+        "total": 84,
+        "correct": 71
+      },
+      "procedure": {
+        "total": 56,
+        "correct": 25
+      },
+      "disease": {
+        "total": 633,
+        "correct": 458
+      }
+    },
+    "drug_hits": {
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 11
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 3
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 13
+      }
+    }
+  },
+  "合并(66k)": {
+    "total": 6004,
+    "correct": 4369,
+    "recall": 0.7276815456362425,
+    "cat_stats": {
+      "other": {
+        "total": 5231,
+        "correct": 3809
+      },
+      "drug": {
+        "total": 84,
+        "correct": 73
+      },
+      "procedure": {
+        "total": 56,
+        "correct": 28
+      },
+      "disease": {
+        "total": 633,
+        "correct": 459
+      }
+    },
+    "drug_hits": {
+      "propranolol": {
+        "total": 8,
+        "correct": 8
+      },
+      "tocilizumab": {
+        "total": 1,
+        "correct": 1
+      },
+      "enoxaparin": {
+        "total": 11,
+        "correct": 11
+      },
+      "zanubrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "ibrutinib": {
+        "total": 10,
+        "correct": 10
+      },
+      "pembrolizumab": {
+        "total": 13,
+        "correct": 13
+      },
+      "nivolumab": {
+        "total": 4,
+        "correct": 4
+      },
+      "crizotinib": {
+        "total": 8,
+        "correct": 8
+      },
+      "bevacizumab": {
+        "total": 15,
+        "correct": 14
+      }
+    }
+  }
+}
