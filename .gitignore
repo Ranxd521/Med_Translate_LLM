@@ -9,10 +9,12 @@ checkpoints/
 *.gguf
 adapter_model.*
 
-# ===== 数据集 (不上传) =====
+# ===== 数据集 (默认不上传) =====
 data/
 *.jsonl
 !configs/**/*.jsonl
+# 例外: 处理后的药品术语数据集随仓库分发 (体积可控, 复现音译/注入所需)
+!datasets/terminologies/*.jsonl
 
 # ===== 密钥/凭证 (严禁上传) =====
 .env

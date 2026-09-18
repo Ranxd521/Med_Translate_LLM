@@ -1,0 +1,2438 @@
+{"en": "10-fold cross validation", "zh": "十折交叉验证", "type": "statistical"}
+{"en": "1alpha,25-dihydroxyvitamin d3", "zh": "1α,25-二羟基维生素D3", "type": "drug"}
+{"en": "1α,25(oh)2d3", "zh": "1α,25-二羟基维生素D3", "type": "drug"}
+{"en": "1α,25-dihydroxyvitamin d3", "zh": "1α,25-二羟基维生素D3", "type": "drug"}
+{"en": "1α-hydroxylase", "zh": "1α-羟化酶", "type": "protein"}
+{"en": "2-d run-length matrix", "zh": "二维游程矩阵", "type": "other"}
+{"en": "2-mercaptoethanol", "zh": "2-巯基乙醇", "type": "other"}
+{"en": "2019 novel coronavirus", "zh": "2019新型冠状病毒", "type": "disease"}
+{"en": "2019 novel coronavirus disease", "zh": "2019新型冠状病毒病", "type": "disease"}
+{"en": "2019 novel coronavirus pneumonia", "zh": "2019新型冠状病毒肺炎", "type": "disease"}
+{"en": "2019 novel coronavirus-infected pneumonia", "zh": "2019新型冠状病毒感染肺炎", "type": "disease"}
+{"en": "2019-ncov", "zh": "2019新型冠状病毒", "type": "other"}
+{"en": "2019-ncov vaccine", "zh": "2019新型冠状病毒疫苗", "type": "drug"}
+{"en": "229e", "zh": "229E冠状病毒", "type": "other"}
+{"en": "25-hydroxy-vitamin d", "zh": "25-羟基维生素D", "type": "other"}
+{"en": "2746 form", "zh": "2746表", "type": "other"}
+{"en": "3-isobutyl-1-methylxanthine", "zh": "3-异丁基-1-甲基黄嘌呤", "type": "drug"}
+{"en": "95% confidence interval", "zh": "95%置信区间", "type": "statistical"}
+{"en": "96 well plate", "zh": "96孔板", "type": "other"}
+{"en": "96-well plate", "zh": "96孔板", "type": "other"}
+{"en": "a549", "zh": "A549细胞", "type": "other"}
+{"en": "a549 cell", "zh": "A549细胞", "type": "other"}
+{"en": "aakh initiative", "zh": "AAKH倡议", "type": "other"}
+{"en": "abdomen", "zh": "腹部", "type": "anatomy"}
+{"en": "abdominal aortic aneurysm", "zh": "腹主动脉瘤", "type": "disease"}
+{"en": "abdominal pain", "zh": "腹痛", "type": "disease"}
+{"en": "absence seizure", "zh": "失神发作", "type": "disease"}
+{"en": "absence seizures", "zh": "失神发作", "type": "disease"}
+{"en": "absolute number", "zh": "绝对数", "type": "statistical"}
+{"en": "absorbance", "zh": "吸光度", "type": "statistical"}
+{"en": "accountability program", "zh": "问责计划", "type": "other"}
+{"en": "accountable care organizations", "zh": "责任医疗组织", "type": "other"}
+{"en": "accreditation council for graduate medical education", "zh": "毕业后医学教育认证委员会", "type": "other"}
+{"en": "accuracy estimation", "zh": "准确度估计", "type": "statistical"}
+{"en": "ace", "zh": "血管紧张素转化酶", "type": "protein"}
+{"en": "ace2 receptor", "zh": "ACE2受体", "type": "protein"}
+{"en": "acgme", "zh": "毕业后医学教育认证委员会", "type": "other"}
+{"en": "acoustic radiation force impulse", "zh": "声辐射力脉冲", "type": "other"}
+{"en": "acoustic shadow", "zh": "声影", "type": "other"}
+{"en": "acp", "zh": "预立医疗照护计划", "type": "other"}
+{"en": "actigraphy", "zh": "体动记录仪检查", "type": "other"}
+{"en": "actin", "zh": "肌动蛋白", "type": "protein"}
+{"en": "activation", "zh": "活化", "type": "other"}
+{"en": "activator of nuclear factor κb ligand", "zh": "核因子κB受体活化因子配体", "type": "protein"}
+{"en": "active bleeding", "zh": "活动性出血", "type": "disease"}
+{"en": "active medical management", "zh": "积极医疗管理", "type": "other"}
+{"en": "active metabolite", "zh": "活性代谢物", "type": "other"}
+{"en": "active tb disease", "zh": "活动性结核病", "type": "disease"}
+{"en": "active tuberculosis", "zh": "活动性结核病", "type": "disease"}
+{"en": "active vitamin d3", "zh": "活性维生素D3", "type": "drug"}
+{"en": "acute cerebrovascular disease", "zh": "急性脑血管病", "type": "disease"}
+{"en": "acute coronary disease", "zh": "急性冠状动脉疾病", "type": "disease"}
+{"en": "acute ischemic stroke", "zh": "急性缺血性卒中", "type": "disease"}
+{"en": "acute itp", "zh": "急性免疫性血小板减少症", "type": "disease"}
+{"en": "acute kidney injury", "zh": "急性肾损伤", "type": "disease"}
+{"en": "acute respiratory disease", "zh": "急性呼吸道疾病", "type": "disease"}
+{"en": "acute respiratory distress syndrome", "zh": "急性呼吸窘迫综合征", "type": "disease"}
+{"en": "acute respiratory tract infection", "zh": "急性呼吸道感染", "type": "disease"}
+{"en": "adaptive boosting", "zh": "自适应增强", "type": "statistical"}
+{"en": "adaptive immune proteins", "zh": "适应性免疫蛋白", "type": "protein"}
+{"en": "adaptive immune system", "zh": "适应性免疫系统", "type": "anatomy"}
+{"en": "adenosine analog", "zh": "腺苷类似物", "type": "other"}
+{"en": "adhd", "zh": "注意缺陷多动障碍", "type": "disease"}
+{"en": "adjusted r-squared", "zh": "调整后R平方", "type": "statistical"}
+{"en": "adolescent psychiatric inpatients", "zh": "青少年精神科住院患者", "type": "other"}
+{"en": "adolescent-onset", "zh": "青少年起病", "type": "other"}
+{"en": "adrb", "zh": "ADRB基因", "type": "gene"}
+{"en": "adrb1", "zh": "ADRB1基因", "type": "gene"}
+{"en": "adrb2", "zh": "ADRB2基因", "type": "gene"}
+{"en": "adrb3", "zh": "ADRB3基因", "type": "gene"}
+{"en": "adrenal catecholamine", "zh": "肾上腺儿茶酚胺", "type": "other"}
+{"en": "advance care planning", "zh": "预立医疗照护计划", "type": "other"}
+{"en": "advance directives", "zh": "预立医疗指示", "type": "other"}
+{"en": "advanced ckd", "zh": "晚期慢性肾脏病", "type": "disease"}
+{"en": "advanced fibrosis", "zh": "进展期纤维化", "type": "disease"}
+{"en": "advanced ia", "zh": "进展期胰岛自身免疫", "type": "disease"}
+{"en": "advancing american kidney health initiative", "zh": "推进美国肾脏健康倡议", "type": "other"}
+{"en": "adverse drug event", "zh": "药物不良事件", "type": "other"}
+{"en": "adverse drug reaction", "zh": "药物不良反应", "type": "other"}
+{"en": "adverse effect", "zh": "不良反应", "type": "other"}
+{"en": "adverse event", "zh": "不良事件", "type": "other"}
+{"en": "adverse events", "zh": "不良事件", "type": "other"}
+{"en": "adverse psychiatric effects", "zh": "精神不良反应", "type": "other"}
+{"en": "adverse psychiatric event", "zh": "不良精神事件", "type": "other"}
+{"en": "adverse reaction", "zh": "不良反应", "type": "other"}
+{"en": "adverse reactions", "zh": "不良反应", "type": "other"}
+{"en": "adverse somatic event", "zh": "躯体不良事件", "type": "other"}
+{"en": "aed adherence", "zh": "抗癫痫药物依从性", "type": "other"}
+{"en": "aerosol-generating procedures", "zh": "产生气溶胶的操作", "type": "other"}
+{"en": "af1q", "zh": "AF1Q", "type": "gene"}
+{"en": "age of seizure onset", "zh": "癫痫发作起病年龄", "type": "other"}
+{"en": "aggressive treatment", "zh": "积极治疗", "type": "other"}
+{"en": "agonism", "zh": "激动作用", "type": "other"}
+{"en": "agonist", "zh": "激动剂", "type": "drug"}
+{"en": "aids", "zh": "获得性免疫缺陷综合征", "type": "disease"}
+{"en": "airborne precautions", "zh": "空气隔离", "type": "other"}
+{"en": "airway", "zh": "气道", "type": "anatomy"}
+{"en": "airway sample", "zh": "气道样本", "type": "anatomy"}
+{"en": "alanine aminotransferase", "zh": "丙氨酸氨基转移酶", "type": "protein"}
+{"en": "alcohol", "zh": "酒精", "type": "other"}
+{"en": "alexa fluor-568 protein labeling kit", "zh": "Alexa Fluor-568蛋白标记试剂盒", "type": "other"}
+{"en": "alpha-1 antitrypsin", "zh": "α1-抗胰蛋白酶", "type": "protein"}
+{"en": "alpha-1 protease inhibitor", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "alpha-1 proteinase inhibitor", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "alpha-mem", "zh": "α-最低必需培养基", "type": "other"}
+{"en": "alpha1-pi", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "alpha1-proteinase inhibitor", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "alpha2-adrenergic blockade", "zh": "α2-肾上腺素能阻断", "type": "other"}
+{"en": "alpha2a adrenoceptor", "zh": "α2A-肾上腺素受体", "type": "protein"}
+{"en": "alphascreen acceptor bead", "zh": "AlphaScreen受体微珠", "type": "other"}
+{"en": "alt", "zh": "丙氨酸氨基转移酶", "type": "protein"}
+{"en": "alternative payment models", "zh": "替代支付模式", "type": "other"}
+{"en": "alveolar bone resorption", "zh": "牙槽骨吸收", "type": "disease"}
+{"en": "alveolar damage", "zh": "肺泡损伤", "type": "disease"}
+{"en": "alveolar epithelial cells", "zh": "肺泡上皮细胞", "type": "anatomy"}
+{"en": "alveolar epithelium", "zh": "肺泡上皮", "type": "anatomy"}
+{"en": "alveolar type ii cell", "zh": "II型肺泡细胞", "type": "anatomy"}
+{"en": "am j kidney dis", "zh": "《美国肾脏病杂志》", "type": "other"}
+{"en": "american academy of hospice and palliative medicine", "zh": "美国临终关怀与姑息医学学会", "type": "other"}
+{"en": "american diabetes association", "zh": "美国糖尿病协会", "type": "other"}
+{"en": "american society of nephrology", "zh": "美国肾脏病学会", "type": "other"}
+{"en": "amino acid sequence", "zh": "氨基酸序列", "type": "other"}
+{"en": "aminotransferase", "zh": "氨基转移酶", "type": "protein"}
+{"en": "amplitude", "zh": "振幅", "type": "other"}
+{"en": "ancestral relationship", "zh": "祖先关系", "type": "other"}
+{"en": "anemia", "zh": "贫血", "type": "disease"}
+{"en": "angiogenesis", "zh": "血管生成", "type": "other"}
+{"en": "angiography", "zh": "血管造影术", "type": "other"}
+{"en": "angiotensin 1–7", "zh": "血管紧张素1-7", "type": "protein"}
+{"en": "angiotensin i", "zh": "血管紧张素I", "type": "protein"}
+{"en": "angiotensin ii", "zh": "血管紧张素II", "type": "protein"}
+{"en": "angiotensin-(1-7)", "zh": "血管紧张素-(1-7)", "type": "protein"}
+{"en": "angiotensin-converting enzyme 2", "zh": "血管紧张素转换酶2", "type": "protein"}
+{"en": "annealing", "zh": "退火", "type": "other"}
+{"en": "anosmia", "zh": "嗅觉丧失", "type": "disease"}
+{"en": "anova", "zh": "方差分析", "type": "statistical"}
+{"en": "antagonist", "zh": "拮抗剂", "type": "drug"}
+{"en": "anteater", "zh": "食蚁兽", "type": "other"}
+{"en": "anti-inflammatory", "zh": "抗炎", "type": "other"}
+{"en": "anti-inflammatory cell", "zh": "抗炎细胞", "type": "other"}
+{"en": "anti-itp medication", "zh": "抗ITP药物", "type": "drug"}
+{"en": "anti-malarial", "zh": "抗疟药", "type": "drug"}
+{"en": "anti-retroviral therapy", "zh": "抗逆转录病毒治疗", "type": "drug"}
+{"en": "anti-tb immunity", "zh": "抗结核免疫", "type": "other"}
+{"en": "anti-tb treatment", "zh": "抗结核治疗", "type": "drug"}
+{"en": "antiangiogenesis", "zh": "抗血管生成", "type": "other"}
+{"en": "antibody", "zh": "抗体", "type": "protein"}
+{"en": "antibody equivalent molecules", "zh": "抗体等效分子", "type": "protein"}
+{"en": "antiepileptic drug", "zh": "抗癫痫药物", "type": "drug"}
+{"en": "antiepileptic drugs", "zh": "抗癫痫药物", "type": "drug"}
+{"en": "antigen", "zh": "抗原", "type": "other"}
+{"en": "antigen-specific", "zh": "抗原特异性", "type": "other"}
+{"en": "antigen-stimulated cells", "zh": "抗原刺激细胞", "type": "other"}
+{"en": "antigenicity", "zh": "抗原性", "type": "other"}
+{"en": "antimicrobial agent", "zh": "抗菌剂", "type": "drug"}
+{"en": "antimicrobial effector", "zh": "抗菌效应分子", "type": "other"}
+{"en": "antimicrobial molecule", "zh": "抗微生物分子", "type": "other"}
+{"en": "antimicrobial stewardship program", "zh": "抗菌药物管理项目", "type": "other"}
+{"en": "antioxidant vitamin", "zh": "抗氧化维生素", "type": "drug"}
+{"en": "antipyretic medication", "zh": "退热药", "type": "drug"}
+{"en": "antiretroviral therapy", "zh": "抗逆转录病毒治疗", "type": "drug"}
+{"en": "antiviral", "zh": "抗病毒药物", "type": "drug"}
+{"en": "antiviral chemokines", "zh": "抗病毒趋化因子", "type": "protein"}
+{"en": "antivirals", "zh": "抗病毒药物", "type": "drug"}
+{"en": "anxiety", "zh": "焦虑", "type": "disease"}
+{"en": "anxiety disorder", "zh": "焦虑障碍", "type": "disease"}
+{"en": "anxiety disorders", "zh": "焦虑障碍", "type": "disease"}
+{"en": "apoptosis", "zh": "细胞凋亡", "type": "other"}
+{"en": "approximation", "zh": "近似分量", "type": "other"}
+{"en": "approximation coefficients", "zh": "近似系数", "type": "statistical"}
+{"en": "ards", "zh": "急性呼吸窘迫综合征", "type": "disease"}
+{"en": "area under the curve", "zh": "药时曲线下面积", "type": "statistical"}
+{"en": "area under the roc curve", "zh": "ROC曲线下面积", "type": "statistical"}
+{"en": "art", "zh": "抗逆转录病毒治疗", "type": "drug"}
+{"en": "arterial hypertension", "zh": "动脉高血压", "type": "disease"}
+{"en": "artery wall", "zh": "动脉壁", "type": "anatomy"}
+{"en": "arthralgia", "zh": "关节痛", "type": "disease"}
+{"en": "artifact", "zh": "伪影", "type": "other"}
+{"en": "artificial neural network", "zh": "人工神经网络", "type": "statistical"}
+{"en": "ascertainment bias", "zh": "确定偏倚", "type": "statistical"}
+{"en": "aseptic prosthesis loosening", "zh": "无菌性假体松动", "type": "disease"}
+{"en": "aspartate aminotransferase", "zh": "天冬氨酸氨基转移酶", "type": "protein"}
+{"en": "aspartic protease", "zh": "天冬氨酸蛋白酶", "type": "protein"}
+{"en": "assent", "zh": "未成年人同意", "type": "other"}
+{"en": "ast", "zh": "天门冬氨酸氨基转移酶", "type": "protein"}
+{"en": "asthma", "zh": "哮喘", "type": "disease"}
+{"en": "asymptomatic carrier", "zh": "无症状感染者", "type": "disease"}
+{"en": "asymptomatic carrier state", "zh": "无症状携带状态", "type": "disease"}
+{"en": "asymptomatic transmission", "zh": "无症状传播", "type": "other"}
+{"en": "atherosclerosis", "zh": "动脉粥样硬化", "type": "disease"}
+{"en": "atherosclerotic coronary-artery disease", "zh": "动脉粥样硬化性冠状动脉疾病", "type": "disease"}
+{"en": "atherosclerotic lesion", "zh": "动脉粥样硬化病变", "type": "disease"}
+{"en": "atherosclerotic plaque", "zh": "动脉粥样硬化斑块", "type": "disease"}
+{"en": "atherosclerotic plaque characterization", "zh": "动脉粥样硬化斑块表征", "type": "disease"}
+{"en": "att", "zh": "抗结核治疗", "type": "drug"}
+{"en": "attention deficit hyperactivity disorder", "zh": "注意缺陷多动障碍", "type": "disease"}
+{"en": "attention impairment", "zh": "注意力损害", "type": "other"}
+{"en": "attention network", "zh": "注意网络", "type": "anatomy"}
+{"en": "attention-deficit/hyperactive disorder", "zh": "注意缺陷多动障碍", "type": "disease"}
+{"en": "attention-deficit/hyperactivity disorder", "zh": "注意缺陷多动障碍", "type": "disease"}
+{"en": "attentional impulsiveness", "zh": "注意力冲动性", "type": "other"}
+{"en": "atypical pneumonia", "zh": "非典型肺炎", "type": "disease"}
+{"en": "auc", "zh": "曲线下面积", "type": "statistical"}
+{"en": "auroc", "zh": "受试者工作特征曲线下面积", "type": "statistical"}
+{"en": "auto-oxidation", "zh": "自氧化", "type": "other"}
+{"en": "autoimmune disease", "zh": "自身免疫性疾病", "type": "disease"}
+{"en": "autoimmune hepatitis", "zh": "自身免疫性肝炎", "type": "disease"}
+{"en": "autoimmunity", "zh": "自身免疫", "type": "disease"}
+{"en": "autonomic nerve", "zh": "自主神经", "type": "anatomy"}
+{"en": "autooxidation", "zh": "自氧化", "type": "other"}
+{"en": "autopsy", "zh": "尸检", "type": "other"}
+{"en": "axillary lymph node", "zh": "腋窝淋巴结", "type": "anatomy"}
+{"en": "azithromycin", "zh": "阿奇霉素", "type": "drug"}
+{"en": "b cell", "zh": "B细胞", "type": "anatomy"}
+{"en": "bacillus calmette-guérin", "zh": "卡介苗", "type": "drug"}
+{"en": "background noise", "zh": "背景噪声", "type": "other"}
+{"en": "background subtraction", "zh": "背景扣除", "type": "statistical"}
+{"en": "backscattered signal", "zh": "背向散射信号", "type": "other"}
+{"en": "backscattered ultrasonic signal", "zh": "背向散射超声信号", "type": "other"}
+{"en": "bacteria", "zh": "细菌", "type": "other"}
+{"en": "bagging learning algorithm", "zh": "Bagging学习算法", "type": "statistical"}
+{"en": "bal", "zh": "支气管肺泡灌洗", "type": "anatomy"}
+{"en": "balb/c nu/nu mouse", "zh": "BALB/c裸鼠", "type": "other"}
+{"en": "ballooning", "zh": "气球样变", "type": "other"}
+{"en": "band density", "zh": "条带密度", "type": "statistical"}
+{"en": "barratt impulsiveness scale", "zh": "Barratt冲动性量表", "type": "other"}
+{"en": "barratt impulsiveness scale-brief", "zh": "Barratt冲动性量表简版", "type": "other"}
+{"en": "barratt’s impulsiveness scale", "zh": "巴拉特冲动量表", "type": "other"}
+{"en": "base classifier", "zh": "基分类器", "type": "statistical"}
+{"en": "base classifier layer", "zh": "基分类器层", "type": "other"}
+{"en": "baseline platelet count", "zh": "基线血小板计数", "type": "other"}
+{"en": "baseline variable", "zh": "基线变量", "type": "statistical"}
+{"en": "basic lbp", "zh": "基本局部二值模式", "type": "other"}
+{"en": "bat", "zh": "蝙蝠", "type": "other"}
+{"en": "bat coronavirus", "zh": "蝙蝠冠状病毒", "type": "disease"}
+{"en": "bcg", "zh": "卡介苗", "type": "drug"}
+{"en": "bcg revaccination", "zh": "卡介苗复种", "type": "other"}
+{"en": "behavioral phenotype", "zh": "行为表型", "type": "other"}
+{"en": "behavioral side effect", "zh": "行为副作用", "type": "other"}
+{"en": "berries", "zh": "浆果", "type": "other"}
+{"en": "beta blocker", "zh": "β受体阻滞剂", "type": "drug"}
+{"en": "beta cell antigens", "zh": "β细胞抗原", "type": "protein"}
+{"en": "beta cell autoimmunity", "zh": "β细胞自身免疫", "type": "disease"}
+{"en": "beta cells", "zh": "β细胞", "type": "anatomy"}
+{"en": "beta(2)-adrenergic signaling", "zh": "β2-肾上腺素能信号通路", "type": "other"}
+{"en": "beta-2 adrenergic receptor", "zh": "β2肾上腺素能受体", "type": "protein"}
+{"en": "beta-adrenergic", "zh": "β-肾上腺素能", "type": "other"}
+{"en": "beta-adrenergic receptor signaling", "zh": "β肾上腺素能受体信号传导", "type": "other"}
+{"en": "beta-adrenergic receptor-targeted therapy", "zh": "β肾上腺素能受体靶向治疗", "type": "drug"}
+{"en": "beta-adrenergic signaling", "zh": "β-肾上腺素信号传导", "type": "other"}
+{"en": "beta-adrenoceptor", "zh": "β-肾上腺素受体", "type": "protein"}
+{"en": "beta-adrenoceptor subtype", "zh": "β-肾上腺素受体亚型", "type": "protein"}
+{"en": "beta-blockade", "zh": "β-阻滞", "type": "drug"}
+{"en": "beta-carotene", "zh": "β-胡萝卜素", "type": "other"}
+{"en": "beta-cell", "zh": "β细胞", "type": "anatomy"}
+{"en": "beta-cell autoimmunity", "zh": "β细胞自身免疫", "type": "disease"}
+{"en": "beta1-adrenergic receptor selective blocker", "zh": "β1-肾上腺素能受体选择性阻滞剂", "type": "drug"}
+{"en": "beta2 adrenoceptor", "zh": "β2-肾上腺素受体", "type": "protein"}
+{"en": "beta2-adrenoceptor", "zh": "β2-肾上腺素受体", "type": "protein"}
+{"en": "beta2-adrenoceptor signaling", "zh": "β2-肾上腺素受体信号传导", "type": "other"}
+{"en": "bilirubin", "zh": "胆红素", "type": "other"}
+{"en": "binary pattern", "zh": "二值模式", "type": "other"}
+{"en": "binary variables", "zh": "二分类变量", "type": "statistical"}
+{"en": "binary vector", "zh": "二进制向量", "type": "other"}
+{"en": "binding target", "zh": "结合靶点", "type": "other"}
+{"en": "biochemical marker", "zh": "生化标志物", "type": "other"}
+{"en": "biological evolution", "zh": "生物进化", "type": "other"}
+{"en": "biological-image analysis", "zh": "生物图像分析", "type": "other"}
+{"en": "bioluminescence imaging", "zh": "生物发光成像", "type": "other"}
+{"en": "biomarker", "zh": "生物标志物", "type": "other"}
+{"en": "biopsy", "zh": "活检", "type": "other"}
+{"en": "biostatistics", "zh": "生物统计学", "type": "statistical"}
+{"en": "bipolar disorder", "zh": "双相情感障碍", "type": "disease"}
+{"en": "bis score", "zh": "BIS评分", "type": "statistical"}
+{"en": "bis-11 score", "zh": "BIS-11评分", "type": "other"}
+{"en": "bis-brief score", "zh": "BIS简版评分", "type": "other"}
+{"en": "bit-string", "zh": "位串", "type": "other"}
+{"en": "bleeding", "zh": "出血", "type": "disease"}
+{"en": "bleeding episode", "zh": "出血事件", "type": "disease"}
+{"en": "bleeding manifestation", "zh": "出血表现", "type": "disease"}
+{"en": "bleeding on probing", "zh": "探诊出血", "type": "other"}
+{"en": "bleeding risk", "zh": "出血风险", "type": "other"}
+{"en": "bleeding score", "zh": "出血评分", "type": "statistical"}
+{"en": "blood", "zh": "血液", "type": "anatomy"}
+{"en": "blood clot", "zh": "血栓", "type": "disease"}
+{"en": "blood vasculature", "zh": "血管系统", "type": "anatomy"}
+{"en": "blood vessel", "zh": "血管", "type": "anatomy"}
+{"en": "blotting", "zh": "印迹法", "type": "other"}
+{"en": "bmi", "zh": "体质指数", "type": "statistical"}
+{"en": "body mass index", "zh": "体质指数", "type": "statistical"}
+{"en": "bone density", "zh": "骨密度", "type": "other"}
+{"en": "bone destruction", "zh": "骨破坏", "type": "disease"}
+{"en": "bone diseases", "zh": "骨病", "type": "disease"}
+{"en": "bone marrow", "zh": "骨髓", "type": "anatomy"}
+{"en": "bone marrow cell", "zh": "骨髓细胞", "type": "other"}
+{"en": "bone marrow macrophage", "zh": "骨髓巨噬细胞", "type": "anatomy"}
+{"en": "bone marrow stromal cell", "zh": "骨髓基质细胞", "type": "anatomy"}
+{"en": "bone marrow transplant", "zh": "骨髓移植", "type": "other"}
+{"en": "bone microenvironment", "zh": "骨微环境", "type": "anatomy"}
+{"en": "bone remodeling", "zh": "骨重塑", "type": "other"}
+{"en": "bone resorption", "zh": "骨吸收", "type": "other"}
+{"en": "bone-resorbing factors", "zh": "骨吸收因子", "type": "other"}
+{"en": "bonferroni correction", "zh": "邦费罗尼校正", "type": "statistical"}
+{"en": "bonferroni’s correction", "zh": "Bonferroni校正", "type": "statistical"}
+{"en": "bootstrap", "zh": "自助法", "type": "statistical"}
+{"en": "border segmentation", "zh": "边界分割", "type": "other"}
+{"en": "borderline personality disorder", "zh": "边缘型人格障碍", "type": "disease"}
+{"en": "box-and-whisker plots", "zh": "箱线图", "type": "statistical"}
+{"en": "bradykinin", "zh": "缓激肽", "type": "protein"}
+{"en": "brain", "zh": "脑", "type": "anatomy"}
+{"en": "breast cancer", "zh": "乳腺癌", "type": "disease"}
+{"en": "breast cancer bone metastasis", "zh": "乳腺癌骨转移", "type": "disease"}
+{"en": "breast cancer cell", "zh": "乳腺癌细胞", "type": "other"}
+{"en": "breast cancer mortality", "zh": "乳腺癌死亡率", "type": "disease"}
+{"en": "breast milk", "zh": "母乳", "type": "anatomy"}
+{"en": "broadly neutralizing antibody", "zh": "广谱中和抗体", "type": "protein"}
+{"en": "bromophenol blue", "zh": "溴酚蓝", "type": "other"}
+{"en": "bronchoalveolar lavage", "zh": "支气管肺泡灌洗", "type": "anatomy"}
+{"en": "bsa", "zh": "牛血清白蛋白", "type": "protein"}
+{"en": "c-terminal portion", "zh": "C端部分", "type": "anatomy"}
+{"en": "cacl2", "zh": "氯化钙", "type": "other"}
+{"en": "cae", "zh": "儿童失神癫痫", "type": "disease"}
+{"en": "calcium", "zh": "钙", "type": "other"}
+{"en": "calvaria", "zh": "颅盖骨", "type": "anatomy"}
+{"en": "calvarial cell", "zh": "颅骨细胞", "type": "anatomy"}
+{"en": "camp", "zh": "环磷酸腺苷", "type": "other"}
+{"en": "camp accumulation assay", "zh": "cAMP累积测定", "type": "other"}
+{"en": "canadian institutes for health research", "zh": "加拿大卫生研究院", "type": "other"}
+{"en": "cancer", "zh": "癌症", "type": "disease"}
+{"en": "cancer cell", "zh": "癌细胞", "type": "other"}
+{"en": "cancer outcome", "zh": "癌症预后", "type": "disease"}
+{"en": "cancer progression", "zh": "癌症进展", "type": "disease"}
+{"en": "cancer treatment", "zh": "癌症治疗", "type": "other"}
+{"en": "candidate gene study", "zh": "候选基因研究", "type": "other"}
+{"en": "carbamazepine", "zh": "卡马西平", "type": "drug"}
+{"en": "cardiac support", "zh": "心脏支持", "type": "other"}
+{"en": "cardio-specificity", "zh": "心脏特异性", "type": "other"}
+{"en": "cardiology", "zh": "心脏病学", "type": "other"}
+{"en": "cardioselective beta blocker", "zh": "心脏选择性β受体阻滞剂", "type": "drug"}
+{"en": "cardiovascular disease", "zh": "心血管疾病", "type": "disease"}
+{"en": "cardiovascular lesion", "zh": "心血管病变", "type": "disease"}
+{"en": "cardiovascular tissue", "zh": "心血管组织", "type": "anatomy"}
+{"en": "caregiver", "zh": "照护者", "type": "other"}
+{"en": "case control study", "zh": "病例对照研究", "type": "statistical"}
+{"en": "case surveillance", "zh": "病例监测", "type": "other"}
+{"en": "case-cohort study", "zh": "病例队列研究", "type": "statistical"}
+{"en": "case-control study", "zh": "病例对照研究", "type": "statistical"}
+{"en": "catecholamine", "zh": "儿茶酚胺", "type": "other"}
+{"en": "catecholaminergic neurotransmitter", "zh": "儿茶酚胺能神经递质", "type": "other"}
+{"en": "categorical variable", "zh": "分类变量", "type": "statistical"}
+{"en": "cathepsin g", "zh": "组织蛋白酶G", "type": "protein"}
+{"en": "catheter", "zh": "导管", "type": "other"}
+{"en": "catheter-based ultrasound", "zh": "导管超声", "type": "other"}
+{"en": "ccr4", "zh": "CC趋化因子受体4", "type": "protein"}
+{"en": "ccr6", "zh": "CC趋化因子受体6", "type": "protein"}
+{"en": "cd154", "zh": "CD154", "type": "protein"}
+{"en": "cd3", "zh": "CD3分子", "type": "protein"}
+{"en": "cd4 compartment", "zh": "CD4区室", "type": "anatomy"}
+{"en": "cd4 t cell", "zh": "CD4 T细胞", "type": "anatomy"}
+{"en": "cd4+", "zh": "CD4阳性", "type": "protein"}
+{"en": "cd4+ t cell", "zh": "CD4+ T细胞", "type": "other"}
+{"en": "cd69", "zh": "CD69", "type": "protein"}
+{"en": "cd8+ t cell", "zh": "CD8+ T细胞", "type": "anatomy"}
+{"en": "cdna synthesis", "zh": "cDNA合成", "type": "other"}
+{"en": "cell line", "zh": "细胞系", "type": "other"}
+{"en": "cell lysate", "zh": "细胞裂解液", "type": "other"}
+{"en": "cell membrane", "zh": "细胞膜", "type": "anatomy"}
+{"en": "cell morphology assay", "zh": "细胞形态学检测", "type": "other"}
+{"en": "cell morphology assays", "zh": "细胞形态学检测", "type": "other"}
+{"en": "cell proliferation", "zh": "细胞增殖", "type": "other"}
+{"en": "cell-associated hiv-1 rna", "zh": "细胞相关HIV-1 RNA", "type": "gene"}
+{"en": "cellular viral burden", "zh": "细胞病毒载量", "type": "other"}
+{"en": "center for medicare & medicaid innovation", "zh": "联邦医疗保险和医疗补助创新中心", "type": "other"}
+{"en": "center pixel", "zh": "中心像素", "type": "other"}
+{"en": "central memory", "zh": "中央记忆", "type": "other"}
+{"en": "centrifugation", "zh": "离心", "type": "other"}
+{"en": "cerebral venous thrombosis", "zh": "脑静脉血栓形成", "type": "disease"}
+{"en": "character-based phylogenetic network", "zh": "基于特征的系统发育网络", "type": "statistical"}
+{"en": "characterization model", "zh": "表征模型", "type": "other"}
+{"en": "chelator", "zh": "螯合剂", "type": "drug"}
+{"en": "chemiluminescence immunoassay", "zh": "化学发光免疫分析", "type": "other"}
+{"en": "chemokine", "zh": "趋化因子", "type": "protein"}
+{"en": "chest ultrasound", "zh": "胸部超声", "type": "other"}
+{"en": "chi-square test with yates’ correction", "zh": "耶茨校正卡方检验", "type": "statistical"}
+{"en": "child growth and development research center", "zh": "儿童生长发育研究中心", "type": "other"}
+{"en": "childhood absence epilepsy", "zh": "儿童失神癫痫", "type": "disease"}
+{"en": "childhood-onset type 1 diabetes", "zh": "儿童期发病的1型糖尿病", "type": "disease"}
+{"en": "chinese centre for disease control", "zh": "中国疾病预防控制中心", "type": "other"}
+{"en": "chisquared test", "zh": "卡方检验", "type": "statistical"}
+{"en": "chloroquine", "zh": "氯喹", "type": "drug"}
+{"en": "choice impulsivity", "zh": "选择冲动性", "type": "other"}
+{"en": "cholestatic liver disease", "zh": "胆汁淤积性肝病", "type": "disease"}
+{"en": "cholyl glycine", "zh": "甘氨胆酸", "type": "other"}
+{"en": "cholylglycine", "zh": "甘氨胆酸", "type": "other"}
+{"en": "chronic disease", "zh": "慢性病", "type": "disease"}
+{"en": "chronic disease supply chains", "zh": "慢性病医疗供应链", "type": "other"}
+{"en": "chronic hepatitis", "zh": "慢性肝炎", "type": "disease"}
+{"en": "chronic hiv infection", "zh": "慢性HIV感染", "type": "disease"}
+{"en": "chronic idiopathic thrombocytopenic purpura", "zh": "慢性特发性血小板减少性紫癜", "type": "disease"}
+{"en": "chronic immune thrombocytopenia", "zh": "慢性免疫性血小板减少症", "type": "disease"}
+{"en": "chronic immune thrombocytopenic purpura", "zh": "慢性免疫性血小板减少性紫癜", "type": "disease"}
+{"en": "chronic itp", "zh": "慢性免疫性血小板减少症", "type": "disease"}
+{"en": "chronic kidney disease", "zh": "慢性肾脏病", "type": "disease"}
+{"en": "chronic obstructive pulmonary disease", "zh": "慢性阻塞性肺疾病", "type": "disease"}
+{"en": "chronic psychological stress", "zh": "慢性心理应激", "type": "other"}
+{"en": "chronic stress", "zh": "慢性应激", "type": "other"}
+{"en": "chronic total occlusion", "zh": "慢性完全闭塞", "type": "disease"}
+{"en": "chronic/persistent itp", "zh": "慢性/持续性ITP", "type": "disease"}
+{"en": "circadian pattern", "zh": "昼夜节律模式", "type": "other"}
+{"en": "circadian pattern of seizures", "zh": "癫痫发作昼夜节律模式", "type": "other"}
+{"en": "circadian rhythm", "zh": "昼夜节律", "type": "other"}
+{"en": "circadian seizure pattern", "zh": "昼夜节律性发作模式", "type": "other"}
+{"en": "cirrhosis", "zh": "肝硬化", "type": "disease"}
+{"en": "civ", "zh": "IV型胶原", "type": "protein"}
+{"en": "civet cat", "zh": "果子狸", "type": "other"}
+{"en": "ckd", "zh": "慢性肾脏病", "type": "disease"}
+{"en": "ckd stage 5", "zh": "慢性肾脏病5期", "type": "disease"}
+{"en": "classification", "zh": "分类", "type": "other"}
+{"en": "classification accuracy", "zh": "分类准确率", "type": "statistical"}
+{"en": "classification model", "zh": "分类模型", "type": "statistical"}
+{"en": "classifier", "zh": "分类器", "type": "statistical"}
+{"en": "cleavage site", "zh": "切割位点", "type": "other"}
+{"en": "clin j am soc nephrol", "zh": "《美国肾脏病学会临床杂志》", "type": "other"}
+{"en": "clinical applicability", "zh": "临床适用性", "type": "other"}
+{"en": "clinical characteristic", "zh": "临床特征", "type": "other"}
+{"en": "clinical characteristics", "zh": "临床特征", "type": "other"}
+{"en": "clinical course", "zh": "临床病程", "type": "other"}
+{"en": "clinical data", "zh": "临床数据", "type": "other"}
+{"en": "clinical feature", "zh": "临床特征", "type": "other"}
+{"en": "clinical hematology", "zh": "临床血液学", "type": "other"}
+{"en": "clinical manifestations", "zh": "临床表现", "type": "other"}
+{"en": "clinical neuroscience", "zh": "临床神经科学", "type": "other"}
+{"en": "clinical outcome", "zh": "临床结局", "type": "other"}
+{"en": "clinical practice guideline", "zh": "临床实践指南", "type": "other"}
+{"en": "clinical practice guidelines", "zh": "临床实践指南", "type": "other"}
+{"en": "clinical prediction model", "zh": "临床预测模型", "type": "statistical"}
+{"en": "clinical score", "zh": "临床评分", "type": "statistical"}
+{"en": "clinical severity", "zh": "临床严重程度", "type": "other"}
+{"en": "clinical specimen", "zh": "临床标本", "type": "other"}
+{"en": "clinical trial", "zh": "临床试验", "type": "other"}
+{"en": "clinical type 1 diabetes", "zh": "临床1型糖尿病", "type": "disease"}
+{"en": "cluster b personality disorder", "zh": "B群人格障碍", "type": "disease"}
+{"en": "cme", "zh": "继续医学教育", "type": "other"}
+{"en": "cms", "zh": "美国医疗保险和医疗补助服务中心", "type": "other"}
+{"en": "cms esrd program", "zh": "美国医疗保险和医疗补助服务中心终末期肾病项目", "type": "other"}
+{"en": "cmv", "zh": "巨细胞病毒", "type": "disease"}
+{"en": "cmvpp65", "zh": "巨细胞病毒pp65抗原", "type": "protein"}
+{"en": "co-administration", "zh": "联合给药", "type": "other"}
+{"en": "co-culture", "zh": "共培养", "type": "other"}
+{"en": "coagulopathy", "zh": "凝血病", "type": "disease"}
+{"en": "coculture", "zh": "共培养", "type": "other"}
+{"en": "cod liver oil", "zh": "鱼肝油", "type": "drug"}
+{"en": "coding sequence", "zh": "编码序列", "type": "gene"}
+{"en": "codon optimized", "zh": "密码子优化", "type": "other"}
+{"en": "coffee", "zh": "咖啡", "type": "other"}
+{"en": "cognitive adverse event", "zh": "认知类不良事件", "type": "other"}
+{"en": "cognitive deficit", "zh": "认知缺陷", "type": "other"}
+{"en": "cognitive function", "zh": "认知功能", "type": "other"}
+{"en": "cognitive impulsiveness", "zh": "认知冲动性", "type": "other"}
+{"en": "cognitive phenotype", "zh": "认知表型", "type": "other"}
+{"en": "cognitive-behavioral interventions", "zh": "认知行为干预", "type": "other"}
+{"en": "cognitive-behavioral therapy", "zh": "认知行为疗法", "type": "other"}
+{"en": "cognitive-behavioural interventions", "zh": "认知行为干预", "type": "other"}
+{"en": "cohort", "zh": "队列", "type": "statistical"}
+{"en": "cohort studies", "zh": "队列研究", "type": "statistical"}
+{"en": "cohort study", "zh": "队列研究", "type": "statistical"}
+{"en": "coinfection", "zh": "合并感染", "type": "disease"}
+{"en": "collagen", "zh": "胶原蛋白", "type": "protein"}
+{"en": "collagen type iv", "zh": "IV型胶原", "type": "protein"}
+{"en": "collectin", "zh": "凝集素", "type": "protein"}
+{"en": "collinearity", "zh": "共线性", "type": "statistical"}
+{"en": "colon cancer", "zh": "结肠癌", "type": "disease"}
+{"en": "colorectal cancer", "zh": "结直肠癌", "type": "disease"}
+{"en": "common cold", "zh": "普通感冒", "type": "disease"}
+{"en": "common terminology criteria for adverse events", "zh": "不良事件通用术语标准", "type": "other"}
+{"en": "communication-skills training", "zh": "沟通技能培训", "type": "other"}
+{"en": "community containment", "zh": "社区管控", "type": "other"}
+{"en": "community spread", "zh": "社区传播", "type": "other"}
+{"en": "community transmission", "zh": "社区传播", "type": "other"}
+{"en": "comorbid psychiatric disorder", "zh": "共病精神障碍", "type": "disease"}
+{"en": "comorbidity", "zh": "合并症", "type": "disease"}
+{"en": "complete hemogram", "zh": "全血细胞计数", "type": "other"}
+{"en": "complete remission", "zh": "完全缓解", "type": "other"}
+{"en": "complete response", "zh": "完全缓解", "type": "statistical"}
+{"en": "complex inheritance", "zh": "复杂遗传", "type": "other"}
+{"en": "complication", "zh": "并发症", "type": "disease"}
+{"en": "comprehensive assessment", "zh": "综合评估", "type": "other"}
+{"en": "comprehensive conservative care", "zh": "综合保守治疗", "type": "other"}
+{"en": "comprehensive end-stage renal disease care initiative", "zh": "综合终末期肾病照护倡议", "type": "other"}
+{"en": "comprehensive kidney care", "zh": "综合肾脏护理", "type": "other"}
+{"en": "compulsivity", "zh": "强迫性", "type": "other"}
+{"en": "computational load", "zh": "计算负荷", "type": "other"}
+{"en": "computed tomography", "zh": "计算机断层扫描", "type": "other"}
+{"en": "computer modeling", "zh": "计算机建模", "type": "other"}
+{"en": "concordance", "zh": "一致率", "type": "statistical"}
+{"en": "concurrent dialysis and hospice care", "zh": "同步透析与临终关怀", "type": "other"}
+{"en": "concurrent validity", "zh": "同时效度", "type": "statistical"}
+{"en": "conditions of participation", "zh": "参与条件", "type": "other"}
+{"en": "confidence interval", "zh": "置信区间", "type": "statistical"}
+{"en": "confirmed case", "zh": "确诊病例", "type": "other"}
+{"en": "conflict of interest", "zh": "利益冲突", "type": "other"}
+{"en": "confocal microscopy", "zh": "共聚焦显微镜", "type": "other"}
+{"en": "consensus", "zh": "共识", "type": "statistical"}
+{"en": "consensus criteria", "zh": "共识标准", "type": "other"}
+{"en": "conservative management", "zh": "保守治疗", "type": "other"}
+{"en": "conservative, nondialytic care", "zh": "保守非透析治疗", "type": "other"}
+{"en": "consortium", "zh": "联盟", "type": "other"}
+{"en": "contact precautions", "zh": "接触隔离", "type": "other"}
+{"en": "contagion", "zh": "传染", "type": "other"}
+{"en": "continuous variable", "zh": "连续变量", "type": "statistical"}
+{"en": "control measure", "zh": "防控措施", "type": "other"}
+{"en": "control tumor cells", "zh": "对照肿瘤细胞", "type": "other"}
+{"en": "convalescent antibodies", "zh": "恢复期抗体", "type": "protein"}
+{"en": "convalescent patient", "zh": "康复期患者", "type": "other"}
+{"en": "convalescent plasma", "zh": "恢复期血浆", "type": "other"}
+{"en": "convalescent plasma therapy", "zh": "恢复期血浆治疗", "type": "other"}
+{"en": "convolution image", "zh": "卷积图像", "type": "other"}
+{"en": "cooccurrence matrix", "zh": "共生矩阵", "type": "statistical"}
+{"en": "coomassie brilliant blue", "zh": "考马斯亮蓝", "type": "other"}
+{"en": "core curriculum", "zh": "核心课程", "type": "other"}
+{"en": "coronary artery disease", "zh": "冠状动脉疾病", "type": "disease"}
+{"en": "coronary artery stenting", "zh": "冠状动脉支架植入术", "type": "other"}
+{"en": "coronary atherosclerotic plaque", "zh": "冠状动脉粥样硬化斑块", "type": "disease"}
+{"en": "coronary disease", "zh": "冠状动脉疾病", "type": "disease"}
+{"en": "coronary plaque", "zh": "冠状动脉斑块", "type": "disease"}
+{"en": "coronary plaque characterization", "zh": "冠状动脉斑块表征", "type": "disease"}
+{"en": "coronary plaque morphology", "zh": "冠状动脉斑块形态学", "type": "disease"}
+{"en": "coronary risk factors", "zh": "冠状动脉危险因素", "type": "disease"}
+{"en": "coronaviridae", "zh": "冠状病毒科", "type": "other"}
+{"en": "coronavirus", "zh": "冠状病毒", "type": "other"}
+{"en": "coronavirus disease 2019", "zh": "2019冠状病毒病", "type": "disease"}
+{"en": "coronavirus infectious disease (covid)-19", "zh": "冠状病毒感染性疾病（COVID-19）", "type": "disease"}
+{"en": "coronavirus phylogeny", "zh": "冠状病毒系统发育", "type": "other"}
+{"en": "coronaviruses", "zh": "冠状病毒", "type": "other"}
+{"en": "cortical vein thrombosis", "zh": "皮质静脉血栓形成", "type": "disease"}
+{"en": "cortico-striatal networks", "zh": "皮层-纹状体网络", "type": "anatomy"}
+{"en": "corticosteroids", "zh": "糖皮质激素", "type": "drug"}
+{"en": "corticostriatal connectivity", "zh": "皮层纹状体连接", "type": "anatomy"}
+{"en": "cost-comparison analysis", "zh": "成本比较分析", "type": "statistical"}
+{"en": "cost-effectiveness", "zh": "成本效果", "type": "statistical"}
+{"en": "cough", "zh": "咳嗽", "type": "disease"}
+{"en": "covid-19 vaccine", "zh": "新冠疫苗", "type": "drug"}
+{"en": "cow’s dairy products", "zh": "牛乳制品", "type": "other"}
+{"en": "cow’s milk", "zh": "牛奶", "type": "other"}
+{"en": "cow’s milk protein", "zh": "牛奶蛋白", "type": "other"}
+{"en": "cox model", "zh": "Cox模型", "type": "statistical"}
+{"en": "cox proportional hazards regression analysis", "zh": "Cox比例风险回归分析", "type": "statistical"}
+{"en": "cq value", "zh": "Cq值", "type": "statistical"}
+{"en": "crevicular neutrophil elastase", "zh": "龈沟液中性粒细胞弹性蛋白酶", "type": "protein"}
+{"en": "critical illness", "zh": "危重症", "type": "disease"}
+{"en": "cross sectional image", "zh": "横断面图像", "type": "other"}
+{"en": "cross-sectional data", "zh": "横断面数据", "type": "statistical"}
+{"en": "cross-sectional design", "zh": "横断面设计", "type": "statistical"}
+{"en": "cross-sectional national survey", "zh": "全国性横断面调查", "type": "statistical"}
+{"en": "cross-sectional study", "zh": "横断面研究", "type": "statistical"}
+{"en": "cross-species analysis", "zh": "跨物种分析", "type": "statistical"}
+{"en": "cross-validation", "zh": "交叉验证", "type": "statistical"}
+{"en": "crossover function", "zh": "交叉函数", "type": "other"}
+{"en": "crossover rate", "zh": "交叉率", "type": "statistical"}
+{"en": "ct value", "zh": "CT值", "type": "statistical"}
+{"en": "ct values", "zh": "Ct值", "type": "statistical"}
+{"en": "ctcae v4", "zh": "常见不良事件评价标准第4版", "type": "statistical"}
+{"en": "cumulative incidence", "zh": "累积发生率", "type": "statistical"}
+{"en": "cumulative overall response rate", "zh": "累积总缓解率", "type": "statistical"}
+{"en": "cumulative overall response rates", "zh": "累积总缓解率", "type": "statistical"}
+{"en": "cumulative rate of relapse", "zh": "累积复发率", "type": "statistical"}
+{"en": "cumulative response rate", "zh": "累积缓解率", "type": "statistical"}
+{"en": "current procedural terminology", "zh": "现行操作术语", "type": "other"}
+{"en": "current procedural terminology codes", "zh": "现行操作术语代码", "type": "other"}
+{"en": "cut-off", "zh": "截断值", "type": "statistical"}
+{"en": "cxcr3", "zh": "CXC趋化因子受体3", "type": "protein"}
+{"en": "cxcr4", "zh": "CXC趋化因子受体4", "type": "protein"}
+{"en": "cyp27b1", "zh": "CYP27B1基因", "type": "gene"}
+{"en": "cyp2r1", "zh": "CYP2R1基因", "type": "gene"}
+{"en": "cysteine protease", "zh": "半胱氨酸蛋白酶", "type": "protein"}
+{"en": "cysteine residue", "zh": "半胱氨酸残基", "type": "other"}
+{"en": "cytokine", "zh": "细胞因子", "type": "protein"}
+{"en": "cytokine milieu", "zh": "细胞因子环境", "type": "other"}
+{"en": "cytokine storm", "zh": "细胞因子风暴", "type": "disease"}
+{"en": "cytomegalovirus", "zh": "巨细胞病毒", "type": "other"}
+{"en": "d-luciferin", "zh": "D-荧光素", "type": "drug"}
+{"en": "dapsone", "zh": "氨苯砜", "type": "drug"}
+{"en": "data analysis", "zh": "数据分析", "type": "statistical"}
+{"en": "death", "zh": "死亡", "type": "other"}
+{"en": "death domain", "zh": "死亡结构域", "type": "protein"}
+{"en": "death domain homologous region", "zh": "死亡结构域同源区", "type": "anatomy"}
+{"en": "death domain-like region", "zh": "死亡结构域样区", "type": "anatomy"}
+{"en": "death summary", "zh": "死亡小结", "type": "other"}
+{"en": "decision making", "zh": "决策", "type": "other"}
+{"en": "decision tree", "zh": "决策树", "type": "statistical"}
+{"en": "decision-making capacity", "zh": "决策能力", "type": "other"}
+{"en": "declaration of helsinki", "zh": "赫尔辛基宣言", "type": "other"}
+{"en": "decoy receptor", "zh": "诱饵受体", "type": "protein"}
+{"en": "degenerative disease", "zh": "退行性疾病", "type": "disease"}
+{"en": "deidentified", "zh": "去标识化", "type": "other"}
+{"en": "delirium", "zh": "谵妄", "type": "disease"}
+{"en": "dementia", "zh": "痴呆", "type": "disease"}
+{"en": "demographic characteristics", "zh": "人口学特征", "type": "other"}
+{"en": "demographics", "zh": "人口学特征", "type": "statistical"}
+{"en": "dense calcium", "zh": "致密钙化", "type": "anatomy"}
+{"en": "depression", "zh": "抑郁", "type": "disease"}
+{"en": "detailed coefficients", "zh": "细节系数", "type": "statistical"}
+{"en": "detection buffer", "zh": "检测缓冲液", "type": "other"}
+{"en": "dexamethasone", "zh": "地塞米松", "type": "drug"}
+{"en": "diabetes", "zh": "糖尿病", "type": "disease"}
+{"en": "diabetes mellitus", "zh": "糖尿病", "type": "disease"}
+{"en": "diabetes-related autoimmunity", "zh": "糖尿病相关自身免疫", "type": "disease"}
+{"en": "diagnosis", "zh": "诊断", "type": "other"}
+{"en": "diagnostic accuracy", "zh": "诊断准确性", "type": "statistical"}
+{"en": "diagnostic categories", "zh": "诊断分类", "type": "other"}
+{"en": "diagonal", "zh": "对角线分量", "type": "other"}
+{"en": "dialysis", "zh": "透析", "type": "other"}
+{"en": "dialysis care", "zh": "透析护理", "type": "other"}
+{"en": "dialysis delivery modes", "zh": "透析实施模式", "type": "other"}
+{"en": "dialysis facility", "zh": "透析中心", "type": "anatomy"}
+{"en": "dialysis initiation", "zh": "透析启动", "type": "other"}
+{"en": "dialysis preparation", "zh": "透析准备", "type": "other"}
+{"en": "diarrhea", "zh": "腹泻", "type": "disease"}
+{"en": "diet", "zh": "饮食", "type": "other"}
+{"en": "dietary exposure", "zh": "膳食暴露", "type": "other"}
+{"en": "dietary factor", "zh": "膳食因素", "type": "other"}
+{"en": "dietary supplement", "zh": "膳食补充剂", "type": "other"}
+{"en": "differentiation", "zh": "分化", "type": "other"}
+{"en": "diffuse alveolar damage", "zh": "弥漫性肺泡损伤", "type": "disease"}
+{"en": "digital caliper", "zh": "数显卡尺", "type": "other"}
+{"en": "digital image processing", "zh": "数字图像处理", "type": "other"}
+{"en": "dipeptidyl peptidase 4", "zh": "二肽基肽酶4", "type": "protein"}
+{"en": "discrete wavelet coefficients", "zh": "离散小波系数", "type": "statistical"}
+{"en": "discrete wavelet feature", "zh": "离散小波特征", "type": "other"}
+{"en": "discrete wavelet features", "zh": "离散小波特征", "type": "other"}
+{"en": "discrete wavelet transform", "zh": "离散小波变换", "type": "other"}
+{"en": "discrete wavelet transformation", "zh": "离散小波变换", "type": "statistical"}
+{"en": "disease progression", "zh": "疾病进展", "type": "disease"}
+{"en": "disulfide bridge", "zh": "二硫键", "type": "other"}
+{"en": "dithiothreitol", "zh": "二硫苏糖醇", "type": "other"}
+{"en": "dmem", "zh": "DMEM培养基", "type": "other"}
+{"en": "dna damage", "zh": "DNA损伤", "type": "other"}
+{"en": "dna vaccine", "zh": "DNA疫苗", "type": "other"}
+{"en": "dnase i", "zh": "DNase I", "type": "protein"}
+{"en": "do-not-resuscitate", "zh": "拒绝心肺复苏术", "type": "other"}
+{"en": "donor bead", "zh": "供体微珠", "type": "other"}
+{"en": "dopamine d2 receptor", "zh": "多巴胺D2受体", "type": "protein"}
+{"en": "dopamine d3 receptor", "zh": "多巴胺D3受体", "type": "protein"}
+{"en": "dopamine receptor allele", "zh": "多巴胺受体等位基因", "type": "gene"}
+{"en": "dopaminergic activity", "zh": "多巴胺能活性", "type": "other"}
+{"en": "dose-ranging study", "zh": "剂量范围研究", "type": "statistical"}
+{"en": "dose-response relationship", "zh": "剂量反应关系", "type": "statistical"}
+{"en": "dosr latency antigen", "zh": "DosR潜伏抗原", "type": "protein"}
+{"en": "double-blind", "zh": "双盲", "type": "statistical"}
+{"en": "double-blind, randomized control trial", "zh": "双盲随机对照试验", "type": "statistical"}
+{"en": "downstream signaling", "zh": "下游信号传导", "type": "other"}
+{"en": "dpp4", "zh": "二肽基肽酶4", "type": "protein"}
+{"en": "drinking water", "zh": "饮用水", "type": "other"}
+{"en": "droplet", "zh": "飞沫", "type": "other"}
+{"en": "droplet precautions", "zh": "飞沫隔离", "type": "other"}
+{"en": "dropout neural network", "zh": "Dropout神经网络", "type": "statistical"}
+{"en": "drug discovery biology", "zh": "药物发现生物学", "type": "other"}
+{"en": "drug withdrawal", "zh": "停药", "type": "other"}
+{"en": "drug-induced liver injury", "zh": "药物性肝损伤", "type": "disease"}
+{"en": "drug-resistance", "zh": "耐药性", "type": "other"}
+{"en": "dual classification", "zh": "双重分类", "type": "statistical"}
+{"en": "dunn’s test", "zh": "邓恩检验", "type": "statistical"}
+{"en": "duration of disease", "zh": "病程", "type": "other"}
+{"en": "dwf", "zh": "离散小波框架", "type": "statistical"}
+{"en": "dwt", "zh": "离散小波变换", "type": "statistical"}
+{"en": "dyslipidemia", "zh": "血脂异常", "type": "disease"}
+{"en": "dysmorphic syndrome", "zh": "畸形综合征", "type": "disease"}
+{"en": "dyspnea", "zh": "呼吸困难", "type": "disease"}
+{"en": "e gene", "zh": "E基因", "type": "gene"}
+{"en": "e protein", "zh": "E蛋白", "type": "protein"}
+{"en": "e64", "zh": "E64", "type": "drug"}
+{"en": "early infancy", "zh": "婴儿早期", "type": "other"}
+{"en": "early life programming", "zh": "早期生命编程", "type": "other"}
+{"en": "ebola", "zh": "埃博拉病毒病", "type": "disease"}
+{"en": "ecg", "zh": "心电图", "type": "other"}
+{"en": "echo-intensity", "zh": "回声强度", "type": "other"}
+{"en": "ecl prime western blotting detection reagent", "zh": "ECL Prime蛋白质免疫印迹检测试剂", "type": "other"}
+{"en": "econometric modeling", "zh": "计量经济学建模", "type": "statistical"}
+{"en": "edman degradation", "zh": "Edman降解", "type": "other"}
+{"en": "edmonton symptom assessment scale-renal", "zh": "埃德蒙顿症状评估量表-肾脏版", "type": "other"}
+{"en": "edta", "zh": "乙二胺四乙酸", "type": "other"}
+{"en": "eeg", "zh": "脑电图", "type": "other"}
+{"en": "effect size", "zh": "效应量", "type": "statistical"}
+{"en": "effect sizes", "zh": "效应量", "type": "statistical"}
+{"en": "effective distance", "zh": "有效距离", "type": "statistical"}
+{"en": "effective reproduction number", "zh": "有效再生数", "type": "statistical"}
+{"en": "effector cytokine", "zh": "效应细胞因子", "type": "protein"}
+{"en": "effector memory cd4+ t cell", "zh": "效应记忆CD4+ T细胞", "type": "anatomy"}
+{"en": "elastase", "zh": "弹性蛋白酶", "type": "protein"}
+{"en": "elastase activity", "zh": "弹性蛋白酶活性", "type": "other"}
+{"en": "elastin", "zh": "弹性蛋白", "type": "protein"}
+{"en": "electro-transfer", "zh": "电转印", "type": "other"}
+{"en": "electrocardiogram gated acquisition", "zh": "心电图门控采集", "type": "other"}
+{"en": "electroencephalogram", "zh": "脑电图", "type": "other"}
+{"en": "electronic medical record", "zh": "电子病历", "type": "other"}
+{"en": "elf", "zh": "增强型肝纤维化检测", "type": "other"}
+{"en": "elisa", "zh": "酶联免疫吸附测定", "type": "other"}
+{"en": "eltrombopag", "zh": "艾曲泊帕", "type": "drug"}
+{"en": "emergency authorization", "zh": "紧急使用授权", "type": "other"}
+{"en": "emergency department", "zh": "急诊科", "type": "anatomy"}
+{"en": "emergency use authorization", "zh": "紧急使用授权", "type": "other"}
+{"en": "emerging infectious disease", "zh": "新发传染病", "type": "disease"}
+{"en": "emission", "zh": "发射光", "type": "other"}
+{"en": "emotion dysregulation", "zh": "情绪失调", "type": "other"}
+{"en": "emotional instability", "zh": "情绪不稳", "type": "other"}
+{"en": "end-of-life care", "zh": "临终关怀", "type": "other"}
+{"en": "end-of-life hospitalization", "zh": "临终住院", "type": "other"}
+{"en": "end-stage kidney disease", "zh": "终末期肾病", "type": "disease"}
+{"en": "end-stage renal disease", "zh": "终末期肾病", "type": "disease"}
+{"en": "endocrine and metabolism research center", "zh": "内分泌与代谢研究中心", "type": "other"}
+{"en": "endocrinology", "zh": "内分泌学", "type": "other"}
+{"en": "endophenotype", "zh": "内表型", "type": "other"}
+{"en": "endophenotypes", "zh": "内表型", "type": "other"}
+{"en": "endoplasmic reticulum-golgi intermediate compartment", "zh": "内质网-高尔基体中间区室", "type": "anatomy"}
+{"en": "endosome", "zh": "内体", "type": "anatomy"}
+{"en": "endothelial cell", "zh": "内皮细胞", "type": "anatomy"}
+{"en": "endovascular repair", "zh": "血管内修复术", "type": "other"}
+{"en": "energy", "zh": "能量", "type": "other"}
+{"en": "engineered human tissue", "zh": "工程化人体组织", "type": "anatomy"}
+{"en": "ensemble", "zh": "集成模型", "type": "statistical"}
+{"en": "ensemble classifier", "zh": "集成分类器", "type": "statistical"}
+{"en": "ensemble layer", "zh": "集成层", "type": "other"}
+{"en": "ensemble vector", "zh": "集成向量", "type": "other"}
+{"en": "entry", "zh": "入侵", "type": "other"}
+{"en": "entry inhibitor", "zh": "入侵抑制剂", "type": "drug"}
+{"en": "envelope protein", "zh": "包膜蛋白", "type": "protein"}
+{"en": "environmental chemical", "zh": "环境化学物质", "type": "other"}
+{"en": "environmental factor", "zh": "环境因素", "type": "other"}
+{"en": "environmental factors", "zh": "环境因素", "type": "other"}
+{"en": "environmental risk factor", "zh": "环境风险因素", "type": "other"}
+{"en": "eol care", "zh": "临终照护", "type": "other"}
+{"en": "epidemiological feature", "zh": "流行病学特征", "type": "other"}
+{"en": "epidemiological study", "zh": "流行病学研究", "type": "other"}
+{"en": "epidemiology", "zh": "流行病学", "type": "other"}
+{"en": "epilepsies", "zh": "癫痫", "type": "disease"}
+{"en": "epilepsy", "zh": "癫痫", "type": "disease"}
+{"en": "epilepsy syndromes", "zh": "癫痫综合征", "type": "disease"}
+{"en": "epithelial-mesenchymal transition", "zh": "上皮-间质转化", "type": "other"}
+{"en": "epitope", "zh": "表位", "type": "other"}
+{"en": "esas-r", "zh": "埃德蒙顿症状评估量表-肾脏版", "type": "other"}
+{"en": "esat6/cfp10 fusion protein", "zh": "ESAT6/CFP10融合蛋白", "type": "protein"}
+{"en": "esco", "zh": "ESRD综合照护组织", "type": "other"}
+{"en": "eskd", "zh": "终末期肾病", "type": "disease"}
+{"en": "esrd", "zh": "终末期肾病", "type": "disease"}
+{"en": "esrd death notification form", "zh": "终末期肾病死亡通知表", "type": "other"}
+{"en": "essential fatty acid", "zh": "必需脂肪酸", "type": "other"}
+{"en": "ethanol", "zh": "乙醇", "type": "other"}
+{"en": "ethosuximide", "zh": "乙琥胺", "type": "drug"}
+{"en": "euclidean distance", "zh": "欧几里得距离", "type": "statistical"}
+{"en": "european ethnicity", "zh": "欧洲裔", "type": "other"}
+{"en": "evidence-based guidance", "zh": "循证指南", "type": "other"}
+{"en": "evidence-based practice guideline", "zh": "循证实践指南", "type": "other"}
+{"en": "evolution", "zh": "进化", "type": "other"}
+{"en": "ex vivo", "zh": "离体", "type": "other"}
+{"en": "ex vivo bioluminescence imaging", "zh": "离体生物发光成像", "type": "other"}
+{"en": "ex vivo bioluminescence signals", "zh": "离体生物发光信号", "type": "other"}
+{"en": "exclusion criteria", "zh": "排除标准", "type": "other"}
+{"en": "executive function", "zh": "执行功能", "type": "other"}
+{"en": "exhaled breath", "zh": "呼出气", "type": "anatomy"}
+{"en": "exocytosis", "zh": "胞吐作用", "type": "other"}
+{"en": "exogenous maternal factors", "zh": "外源性母体因素", "type": "other"}
+{"en": "explant culture", "zh": "外植体培养", "type": "other"}
+{"en": "extended glrlm", "zh": "扩展灰度游程长度矩阵", "type": "statistical"}
+{"en": "extended gray level run-length matrix", "zh": "扩展灰度游程矩阵", "type": "statistical"}
+{"en": "extended gray level runlength matrix", "zh": "扩展灰度游程矩阵", "type": "statistical"}
+{"en": "extension", "zh": "延伸", "type": "other"}
+{"en": "externalizing psychiatric disorders", "zh": "外化性精神障碍", "type": "disease"}
+{"en": "extracellular matrix", "zh": "细胞外基质", "type": "anatomy"}
+{"en": "extracorporeal membrane oxygenation", "zh": "体外膜肺氧合", "type": "other"}
+{"en": "extrapulmonary tb", "zh": "肺外结核", "type": "disease"}
+{"en": "face mask", "zh": "口罩", "type": "other"}
+{"en": "facs", "zh": "荧光激活细胞分选术", "type": "other"}
+{"en": "factor structure", "zh": "因子结构", "type": "statistical"}
+{"en": "false negative", "zh": "假阴性", "type": "statistical"}
+{"en": "false positive", "zh": "假阳性", "type": "statistical"}
+{"en": "false-negative", "zh": "假阴性", "type": "statistical"}
+{"en": "fasting blood sample", "zh": "空腹血样", "type": "other"}
+{"en": "fatty acid", "zh": "脂肪酸", "type": "other"}
+{"en": "fatty acid composition", "zh": "脂肪酸组成", "type": "other"}
+{"en": "fatty acids", "zh": "脂肪酸", "type": "other"}
+{"en": "fatty liver", "zh": "脂肪肝", "type": "disease"}
+{"en": "fbs", "zh": "胎牛血清", "type": "other"}
+{"en": "fda", "zh": "美国食品药品监督管理局", "type": "other"}
+{"en": "feature extraction", "zh": "特征提取", "type": "other"}
+{"en": "feature optimization", "zh": "特征优化", "type": "statistical"}
+{"en": "feature selection", "zh": "特征选择", "type": "other"}
+{"en": "feature set", "zh": "特征集", "type": "other"}
+{"en": "feature vector", "zh": "特征向量", "type": "other"}
+{"en": "feces", "zh": "粪便", "type": "anatomy"}
+{"en": "federal drug administration", "zh": "美国食品药品监督管理局", "type": "other"}
+{"en": "feed forward neural network", "zh": "前馈神经网络", "type": "statistical"}
+{"en": "feed-forward neural network", "zh": "前馈神经网络", "type": "other"}
+{"en": "female", "zh": "女性", "type": "other"}
+{"en": "femur", "zh": "股骨", "type": "anatomy"}
+{"en": "fetal bovine serum", "zh": "胎牛血清", "type": "other"}
+{"en": "fetal development", "zh": "胎儿发育", "type": "other"}
+{"en": "fever", "zh": "发热", "type": "disease"}
+{"en": "ffnn", "zh": "前馈神经网络", "type": "statistical"}
+{"en": "ffq", "zh": "食物频率问卷", "type": "other"}
+{"en": "fib-4", "zh": "FIB-4指数", "type": "other"}
+{"en": "fib-4 score", "zh": "FIB-4评分", "type": "other"}
+{"en": "fibro-fatty tissue", "zh": "纤维脂肪组织", "type": "anatomy"}
+{"en": "fibrofatty tissues", "zh": "纤维脂肪组织", "type": "anatomy"}
+{"en": "fibrosis", "zh": "纤维化", "type": "disease"}
+{"en": "fibrosis marker", "zh": "纤维化标志物", "type": "other"}
+{"en": "fibrosis stage", "zh": "纤维化分期", "type": "other"}
+{"en": "fibrous tissue", "zh": "纤维组织", "type": "anatomy"}
+{"en": "fibrous tissues", "zh": "纤维组织", "type": "anatomy"}
+{"en": "fibrous-fatty tissue", "zh": "纤维脂肪组织", "type": "anatomy"}
+{"en": "field of view", "zh": "视野", "type": "other"}
+{"en": "filter cube", "zh": "滤光块", "type": "other"}
+{"en": "firefly luciferase", "zh": "萤火虫荧光素酶", "type": "protein"}
+{"en": "first order statistics", "zh": "一阶统计量", "type": "statistical"}
+{"en": "first-episode schizophrenia spectrum disorders", "zh": "首发精神分裂症谱系障碍", "type": "disease"}
+{"en": "first-order statistics", "zh": "一阶统计量", "type": "statistical"}
+{"en": "fish", "zh": "鱼类", "type": "other"}
+{"en": "fisher’s exact test", "zh": "费希尔精确检验", "type": "statistical"}
+{"en": "fitness function", "zh": "适应度函数", "type": "other"}
+{"en": "flow cytometry", "zh": "流式细胞术", "type": "other"}
+{"en": "flu", "zh": "流感", "type": "disease"}
+{"en": "fluorescence signal", "zh": "荧光信号", "type": "other"}
+{"en": "fluorescence-activated cell sorting", "zh": "荧光激活细胞分选术", "type": "other"}
+{"en": "fluorescent excitation", "zh": "荧光激发", "type": "other"}
+{"en": "focal interictal epileptiform discharges", "zh": "局灶性发作间期痫样放电", "type": "other"}
+{"en": "focal liver lesion", "zh": "局灶性肝病变", "type": "disease"}
+{"en": "focal seizures", "zh": "局灶性发作", "type": "disease"}
+{"en": "fold change", "zh": "倍数变化", "type": "statistical"}
+{"en": "follow up", "zh": "随访", "type": "statistical"}
+{"en": "follow-up", "zh": "随访", "type": "other"}
+{"en": "fomite spread", "zh": "污染物传播", "type": "other"}
+{"en": "food frequency questionnaire", "zh": "食物频率问卷", "type": "other"}
+{"en": "food groups", "zh": "食物组", "type": "other"}
+{"en": "forecasting", "zh": "预测", "type": "statistical"}
+{"en": "formaldehyde", "zh": "甲醛", "type": "other"}
+{"en": "formoterol", "zh": "福莫特罗", "type": "drug"}
+{"en": "formoterol hemifumarate", "zh": "富马酸福莫特罗", "type": "drug"}
+{"en": "fos", "zh": "一阶统计量", "type": "statistical"}
+{"en": "frailty", "zh": "衰弱", "type": "disease"}
+{"en": "frontal lobe", "zh": "额叶", "type": "anatomy"}
+{"en": "frontostriatal networks", "zh": "额纹状体网络", "type": "anatomy"}
+{"en": "frontostriatal structures", "zh": "额纹状体结构", "type": "anatomy"}
+{"en": "fruits", "zh": "水果", "type": "other"}
+{"en": "full genome sequence", "zh": "全基因组序列", "type": "gene"}
+{"en": "full-length sequence", "zh": "全长序列", "type": "other"}
+{"en": "functional genomics", "zh": "功能基因组学", "type": "other"}
+{"en": "functional imaging", "zh": "功能成像", "type": "other"}
+{"en": "fungi", "zh": "真菌", "type": "other"}
+{"en": "fusion", "zh": "融合", "type": "other"}
+{"en": "ga algorithm", "zh": "遗传算法", "type": "statistical"}
+{"en": "gag gene", "zh": "GAG基因", "type": "gene"}
+{"en": "gag mrna", "zh": "GAG mRNA", "type": "gene"}
+{"en": "gambling disorder", "zh": "赌博障碍", "type": "disease"}
+{"en": "games-howell correction", "zh": "Games-Howell校正", "type": "statistical"}
+{"en": "gamma-glutamyl transferase", "zh": "γ-谷氨酰转移酶", "type": "protein"}
+{"en": "gastric adenocarcinoma", "zh": "胃腺癌", "type": "disease"}
+{"en": "gastric cancer", "zh": "胃癌", "type": "disease"}
+{"en": "gastrointestinal manifestations", "zh": "胃肠道表现", "type": "disease"}
+{"en": "gastrointestinal tract", "zh": "胃肠道", "type": "anatomy"}
+{"en": "gating strategy", "zh": "设门策略", "type": "statistical"}
+{"en": "gelatin", "zh": "明胶", "type": "protein"}
+{"en": "gender", "zh": "性别", "type": "other"}
+{"en": "gene copies", "zh": "基因拷贝数", "type": "other"}
+{"en": "gene expression", "zh": "基因表达", "type": "other"}
+{"en": "gene expression analysis", "zh": "基因表达分析", "type": "other"}
+{"en": "gene silencing", "zh": "基因沉默", "type": "other"}
+{"en": "generalised tonic-clonic seizures", "zh": "全面性强直-阵挛发作", "type": "disease"}
+{"en": "generalized epilepsy", "zh": "全面性癫痫", "type": "disease"}
+{"en": "generalized seizure", "zh": "全面性发作", "type": "disease"}
+{"en": "generalized spikes", "zh": "全面性棘波", "type": "other"}
+{"en": "generalized tonic-clonic seizure", "zh": "全面性强直-阵挛发作", "type": "disease"}
+{"en": "generation", "zh": "代", "type": "other"}
+{"en": "genetic algorithm", "zh": "遗传算法", "type": "statistical"}
+{"en": "genetic epilepsy", "zh": "遗传性癫痫", "type": "disease"}
+{"en": "genetic fuzzy rule based classification system", "zh": "遗传模糊规则分类系统", "type": "other"}
+{"en": "genetic fuzzy rule-based classification model", "zh": "遗传模糊规则分类模型", "type": "statistical"}
+{"en": "genetic generalized epilepsy", "zh": "遗传性全面性癫痫", "type": "disease"}
+{"en": "genetic mediator", "zh": "遗传中介因子", "type": "gene"}
+{"en": "genetic mediators", "zh": "遗传介导因子", "type": "gene"}
+{"en": "genetic predisposition", "zh": "遗传易感性", "type": "other"}
+{"en": "genetic sequence", "zh": "基因序列", "type": "gene"}
+{"en": "genetic susceptibility", "zh": "遗传易感性", "type": "other"}
+{"en": "genome", "zh": "基因组", "type": "gene"}
+{"en": "genome-wide association study", "zh": "全基因组关联研究", "type": "other"}
+{"en": "genomic characterization", "zh": "基因组特征分析", "type": "other"}
+{"en": "genomic rna", "zh": "基因组RNA", "type": "other"}
+{"en": "genomic sequence", "zh": "基因组序列", "type": "gene"}
+{"en": "gestation", "zh": "妊娠期", "type": "other"}
+{"en": "gestational exposure", "zh": "妊娠期暴露", "type": "other"}
+{"en": "gfp", "zh": "绿色荧光蛋白", "type": "protein"}
+{"en": "giemsa staining", "zh": "吉姆萨染色", "type": "other"}
+{"en": "gingival crevicular fluid", "zh": "龈沟液", "type": "anatomy"}
+{"en": "glcm", "zh": "灰度共生矩阵", "type": "statistical"}
+{"en": "global kidney health summit", "zh": "全球肾脏健康峰会", "type": "other"}
+{"en": "global learning disability", "zh": "全面性学习障碍", "type": "disease"}
+{"en": "glucose", "zh": "葡萄糖", "type": "other"}
+{"en": "glutamine", "zh": "谷氨酰胺", "type": "drug"}
+{"en": "gluten", "zh": "麸质", "type": "other"}
+{"en": "gluten-containing food", "zh": "含麸质食品", "type": "other"}
+{"en": "gluten-containing foods", "zh": "含麸质食物", "type": "other"}
+{"en": "goal-concordant care", "zh": "目标一致性医疗", "type": "other"}
+{"en": "goals of care", "zh": "护理目标", "type": "other"}
+{"en": "goals of care conversation", "zh": "照护目标谈话", "type": "other"}
+{"en": "goat polyclonal igg against human opg", "zh": "抗人OPG山羊多克隆IgG", "type": "protein"}
+{"en": "gold standard", "zh": "金标准", "type": "statistical"}
+{"en": "grants-in-aid for scientific research", "zh": "科学研究费助成金", "type": "other"}
+{"en": "granzyme", "zh": "颗粒酶", "type": "protein"}
+{"en": "graphpad prism", "zh": "GraphPad Prism绘图软件", "type": "other"}
+{"en": "gray level", "zh": "灰度级", "type": "other"}
+{"en": "gray level co-occurrence matrix", "zh": "灰度共生矩阵", "type": "statistical"}
+{"en": "gray-scale invariant", "zh": "灰度不变性", "type": "other"}
+{"en": "grayscale image", "zh": "灰度图像", "type": "other"}
+{"en": "grayscale intravascular ultrasound images", "zh": "灰阶血管内超声图像", "type": "other"}
+{"en": "grayscale ivus", "zh": "灰度血管内超声", "type": "other"}
+{"en": "grayscale ivus image", "zh": "灰度血管内超声图像", "type": "other"}
+{"en": "grey level", "zh": "灰度级", "type": "other"}
+{"en": "ground truth", "zh": "金标准参照", "type": "statistical"}
+{"en": "group-matched", "zh": "组匹配", "type": "statistical"}
+{"en": "gs-441524", "zh": "GS-441524", "type": "drug"}
+{"en": "gtc seizure", "zh": "全面性强直-阵挛发作", "type": "disease"}
+{"en": "gtcs", "zh": "全面性强直-阵挛发作", "type": "disease"}
+{"en": "gut", "zh": "肠道", "type": "anatomy"}
+{"en": "gut mucosa", "zh": "肠黏膜", "type": "anatomy"}
+{"en": "h1n1 pandemic", "zh": "H1N1大流行", "type": "disease"}
+{"en": "haar basis function", "zh": "Haar基函数", "type": "statistical"}
+{"en": "haemato-oncology", "zh": "血液肿瘤学", "type": "other"}
+{"en": "hank's balanced salt solution", "zh": "Hank平衡盐溶液", "type": "other"}
+{"en": "haralick features", "zh": "Haralick特征", "type": "statistical"}
+{"en": "haralick texture feature", "zh": "Haralick纹理特征", "type": "statistical"}
+{"en": "haralick’s method", "zh": "Haralick方法", "type": "statistical"}
+{"en": "hard calcified plaque", "zh": "硬钙化斑块", "type": "disease"}
+{"en": "hard non-calcified plaque", "zh": "硬非钙化斑块", "type": "disease"}
+{"en": "harmony high content imaging and analysis software", "zh": "Harmony高内涵成像与分析软件", "type": "other"}
+{"en": "hazard ratio", "zh": "风险比", "type": "statistical"}
+{"en": "hbss", "zh": "Hanks平衡盐溶液", "type": "other"}
+{"en": "hcc", "zh": "肝细胞癌", "type": "disease"}
+{"en": "hcov", "zh": "人冠状病毒", "type": "other"}
+{"en": "headache", "zh": "头痛", "type": "disease"}
+{"en": "health care intensity", "zh": "医疗保健强度", "type": "other"}
+{"en": "health ethics", "zh": "健康伦理学", "type": "other"}
+{"en": "health research authority", "zh": "卫生研究管理局", "type": "other"}
+{"en": "health-services studies", "zh": "卫生服务研究", "type": "other"}
+{"en": "healthcare resource allocation", "zh": "医疗资源分配", "type": "other"}
+{"en": "heart", "zh": "心脏", "type": "anatomy"}
+{"en": "hedges' g", "zh": "Hedges' g效应量", "type": "statistical"}
+{"en": "hedges’ g", "zh": "Hedges' g效应量", "type": "statistical"}
+{"en": "hedge’s g", "zh": "Hedges's g效应量", "type": "statistical"}
+{"en": "hematology", "zh": "血液学", "type": "other"}
+{"en": "hematoxylin-eosin staining", "zh": "苏木精-伊红染色", "type": "other"}
+{"en": "hemochromatosis", "zh": "血色病", "type": "disease"}
+{"en": "hemodialysis", "zh": "血液透析", "type": "other"}
+{"en": "hemoglobin", "zh": "血红蛋白", "type": "protein"}
+{"en": "hemorrhage", "zh": "出血", "type": "other"}
+{"en": "hepatobiliary complication", "zh": "肝胆并发症", "type": "disease"}
+{"en": "hepatobiliary dysfunction", "zh": "肝胆功能障碍", "type": "disease"}
+{"en": "hepatobiliary laboratory abnormalities", "zh": "肝胆实验室检查异常", "type": "other"}
+{"en": "hepatobiliary laboratory dysfunction", "zh": "肝胆实验室检查异常", "type": "disease"}
+{"en": "hepatocellular ballooning", "zh": "肝细胞气球样变", "type": "disease"}
+{"en": "hepatocellular carcinoma", "zh": "肝细胞癌", "type": "disease"}
+{"en": "hepatocellular damage", "zh": "肝细胞损伤", "type": "disease"}
+{"en": "hepatocyte ballooning", "zh": "肝细胞气球样变", "type": "disease"}
+{"en": "hepes", "zh": "HEPES缓冲液", "type": "other"}
+{"en": "heterologous human vaccine", "zh": "异源人用疫苗", "type": "drug"}
+{"en": "hidden unit", "zh": "隐单元", "type": "other"}
+{"en": "high frequency bandwidth", "zh": "高频带宽", "type": "other"}
+{"en": "high resolution image system", "zh": "高分辨率成像系统", "type": "other"}
+{"en": "high-energy diet", "zh": "高能量饮食", "type": "other"}
+{"en": "high-fat diet", "zh": "高脂饮食", "type": "other"}
+{"en": "histogram", "zh": "直方图", "type": "other"}
+{"en": "histologic result", "zh": "组织学结果", "type": "other"}
+{"en": "histological analysis", "zh": "组织学分析", "type": "other"}
+{"en": "histological criteria", "zh": "组织学标准", "type": "other"}
+{"en": "histopathology", "zh": "组织病理学", "type": "other"}
+{"en": "hiv", "zh": "人类免疫缺陷病毒", "type": "other"}
+{"en": "hiv coreceptor", "zh": "HIV辅助受体", "type": "protein"}
+{"en": "hiv dna", "zh": "HIV DNA", "type": "other"}
+{"en": "hiv infection", "zh": "HIV感染", "type": "disease"}
+{"en": "hiv load", "zh": "HIV载量", "type": "other"}
+{"en": "hiv rna", "zh": "HIV RNA", "type": "other"}
+{"en": "hiv-1 ltr", "zh": "HIV-1长末端重复序列", "type": "gene"}
+{"en": "hiv-1 rna", "zh": "HIV-1 RNA", "type": "gene"}
+{"en": "hiv-tb co-infection", "zh": "HIV-TB合并感染", "type": "disease"}
+{"en": "hku1", "zh": "HKU1冠状病毒", "type": "other"}
+{"en": "hla-a*11:01", "zh": "HLA-A*11:01等位基因", "type": "gene"}
+{"en": "hlh", "zh": "噬血细胞性淋巴组织细胞增多症", "type": "disease"}
+{"en": "hoechst 33242", "zh": "Hoechst 33242", "type": "other"}
+{"en": "hoechst 33342", "zh": "Hoechst 33342染色液", "type": "other"}
+{"en": "holistic patient care", "zh": "整体患者护理", "type": "other"}
+{"en": "home hemodialysis", "zh": "居家血液透析", "type": "other"}
+{"en": "home isolation", "zh": "居家隔离", "type": "other"}
+{"en": "homodimer", "zh": "同源二聚体", "type": "protein"}
+{"en": "horizontal", "zh": "水平分量", "type": "other"}
+{"en": "horseradish peroxidase-linked rabbit anti-goat igg", "zh": "辣根过氧化物酶标记兔抗山羊IgG", "type": "protein"}
+{"en": "hospice benefit", "zh": "临终关怀福利", "type": "other"}
+{"en": "hospice service", "zh": "临终关怀服务", "type": "other"}
+{"en": "hospital discharge summary", "zh": "出院小结", "type": "other"}
+{"en": "hospital for sick children", "zh": "病童医院", "type": "other"}
+{"en": "host", "zh": "宿主", "type": "other"}
+{"en": "host cell", "zh": "宿主细胞", "type": "anatomy"}
+{"en": "host immune response", "zh": "宿主免疫应答", "type": "other"}
+{"en": "host range", "zh": "宿主范围", "type": "other"}
+{"en": "hrp", "zh": "辣根过氧化物酶", "type": "protein"}
+{"en": "ht-29", "zh": "HT-29细胞", "type": "other"}
+{"en": "htea1", "zh": "HteA1", "type": "protein"}
+{"en": "htra1", "zh": "丝氨酸蛋白酶HtrA1", "type": "protein"}
+{"en": "human breast cancer cell line", "zh": "人乳腺癌细胞系", "type": "other"}
+{"en": "human coronavirus", "zh": "人冠状病毒", "type": "other"}
+{"en": "human coronavirus 229e", "zh": "人冠状病毒229E", "type": "other"}
+{"en": "human coronavirus hku1", "zh": "人冠状病毒HKU1", "type": "other"}
+{"en": "human coronavirus nl63", "zh": "人冠状病毒NL63", "type": "other"}
+{"en": "human coronavirus oc43", "zh": "人冠状病毒OC43", "type": "other"}
+{"en": "human coronaviruses 229e", "zh": "人冠状病毒229E", "type": "other"}
+{"en": "human coronaviruses hku1", "zh": "人冠状病毒HKU1", "type": "other"}
+{"en": "human coronaviruses nl63", "zh": "人冠状病毒NL63", "type": "other"}
+{"en": "human coronaviruses oc43", "zh": "人冠状病毒OC43", "type": "other"}
+{"en": "human fibronectin", "zh": "人纤连蛋白", "type": "protein"}
+{"en": "human hepatitis c virus", "zh": "人丙型肝炎病毒", "type": "other"}
+{"en": "human kidney cell", "zh": "人肾细胞", "type": "anatomy"}
+{"en": "human neutrophil elastase", "zh": "人中性粒细胞弹性蛋白酶", "type": "protein"}
+{"en": "human osteoclastogenesis inhibitory factor", "zh": "人破骨细胞生成抑制因子", "type": "protein"}
+{"en": "human recombinant opg", "zh": "人重组骨保护素", "type": "protein"}
+{"en": "human recombinant soluble ace2", "zh": "人重组可溶性ACE2", "type": "protein"}
+{"en": "human respiratory system", "zh": "人类呼吸系统", "type": "anatomy"}
+{"en": "human respiratory tract", "zh": "人呼吸道", "type": "anatomy"}
+{"en": "human transmission", "zh": "人际传播", "type": "disease"}
+{"en": "human α1-protease inhibitor", "zh": "人α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "human α1pi", "zh": "人α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "human-to-human transmission", "zh": "人际传播", "type": "other"}
+{"en": "humoral immune response", "zh": "体液免疫应答", "type": "other"}
+{"en": "hyaluronic acid", "zh": "透明质酸", "type": "protein"}
+{"en": "hybrid ensemble classification", "zh": "混合集成分类", "type": "other"}
+{"en": "hybrid ensemble classification model", "zh": "混合集成分类模型", "type": "other"}
+{"en": "hybrid ensemble classifier", "zh": "混合集成分类器", "type": "statistical"}
+{"en": "hybrid ensemble method", "zh": "混合集成方法", "type": "other"}
+{"en": "hybrid ensemble model", "zh": "混合集成模型", "type": "statistical"}
+{"en": "hybrid textural feature", "zh": "混合纹理特征", "type": "other"}
+{"en": "hydrogen peroxide", "zh": "过氧化氢", "type": "other"}
+{"en": "hydrolysis", "zh": "水解", "type": "other"}
+{"en": "hydrolytic enzyme", "zh": "水解酶", "type": "protein"}
+{"en": "hydroxychloroquine", "zh": "羟氯喹", "type": "drug"}
+{"en": "hyperactivity", "zh": "多动", "type": "disease"}
+{"en": "hypertension", "zh": "高血压", "type": "disease"}
+{"en": "hypochlorite", "zh": "次氯酸盐", "type": "other"}
+{"en": "ici-118,551", "zh": "ICI-118,551", "type": "drug"}
+{"en": "ics", "zh": "胞内细胞因子染色", "type": "other"}
+{"en": "icu", "zh": "重症监护病房", "type": "anatomy"}
+{"en": "identical twins", "zh": "同卵双胞胎", "type": "other"}
+{"en": "idiopathic generalized epilepsy", "zh": "特发性全面性癫痫", "type": "disease"}
+{"en": "idiopathic thrombocytopenic purpura", "zh": "特发性血小板减少性紫癜", "type": "disease"}
+{"en": "ifn-gamma", "zh": "干扰素-γ", "type": "protein"}
+{"en": "ifn-γ", "zh": "γ-干扰素", "type": "protein"}
+{"en": "ifnγ", "zh": "干扰素γ", "type": "protein"}
+{"en": "iga", "zh": "免疫球蛋白A", "type": "protein"}
+{"en": "igg", "zh": "免疫球蛋白G", "type": "protein"}
+{"en": "igra", "zh": "γ-干扰素释放试验", "type": "other"}
+{"en": "il-1", "zh": "白细胞介素-1", "type": "protein"}
+{"en": "il-10", "zh": "白细胞介素-10", "type": "protein"}
+{"en": "il-17", "zh": "白细胞介素-17", "type": "protein"}
+{"en": "il-17f", "zh": "白细胞介素-17F", "type": "protein"}
+{"en": "il-1beta", "zh": "白细胞介素-1β", "type": "protein"}
+{"en": "il-1β", "zh": "白细胞介素-1β", "type": "protein"}
+{"en": "il-2", "zh": "白细胞介素-2", "type": "protein"}
+{"en": "il-23", "zh": "白细胞介素-23", "type": "protein"}
+{"en": "il-6", "zh": "白细胞介素-6", "type": "protein"}
+{"en": "il-8", "zh": "白细胞介素-8", "type": "protein"}
+{"en": "image classification", "zh": "图像分类", "type": "other"}
+{"en": "image-based cytometer", "zh": "图像细胞计数仪", "type": "other"}
+{"en": "image-based frame gating", "zh": "基于图像的帧门控", "type": "other"}
+{"en": "image-based tissue characterization", "zh": "基于图像的组织表征", "type": "other"}
+{"en": "imaging", "zh": "成像", "type": "other"}
+{"en": "immobilon-p membrane", "zh": "Immobilon-P膜", "type": "other"}
+{"en": "immune activation", "zh": "免疫激活", "type": "other"}
+{"en": "immune cell", "zh": "免疫细胞", "type": "other"}
+{"en": "immune dysregulation", "zh": "免疫失调", "type": "other"}
+{"en": "immune profile", "zh": "免疫特征谱", "type": "other"}
+{"en": "immune response", "zh": "免疫应答", "type": "other"}
+{"en": "immune subsets", "zh": "免疫亚群", "type": "other"}
+{"en": "immune system", "zh": "免疫系统", "type": "anatomy"}
+{"en": "immune thrombocytopenia", "zh": "免疫性血小板减少症", "type": "disease"}
+{"en": "immune thrombocytopenic purpura", "zh": "免疫性血小板减少性紫癜", "type": "disease"}
+{"en": "immune-mediated destruction", "zh": "免疫介导的破坏", "type": "other"}
+{"en": "immunity", "zh": "免疫", "type": "other"}
+{"en": "immunobiology", "zh": "免疫生物学", "type": "other"}
+{"en": "immunoblotting", "zh": "免疫印迹", "type": "other"}
+{"en": "immunocompromised individual", "zh": "免疫功能低下个体", "type": "other"}
+{"en": "immunogenicity", "zh": "免疫原性", "type": "other"}
+{"en": "immunohistochemistry", "zh": "免疫组织化学", "type": "other"}
+{"en": "immunology", "zh": "免疫学", "type": "other"}
+{"en": "immunomodulatory effect", "zh": "免疫调节作用", "type": "other"}
+{"en": "immunostaining", "zh": "免疫染色", "type": "other"}
+{"en": "immunosuppression", "zh": "免疫抑制", "type": "other"}
+{"en": "implantable cardioverter defibrillator", "zh": "植入式心律转复除颤器", "type": "other"}
+{"en": "implantable cardioverter defibrillators", "zh": "植入式心律转复除颤器", "type": "other"}
+{"en": "impulse control", "zh": "冲动控制", "type": "other"}
+{"en": "impulse control network", "zh": "冲动控制网络", "type": "anatomy"}
+{"en": "impulsive action", "zh": "冲动行动", "type": "other"}
+{"en": "impulsive behavior", "zh": "冲动行为", "type": "other"}
+{"en": "impulsive choice", "zh": "冲动选择", "type": "other"}
+{"en": "impulsive petit mal", "zh": "冲动性小发作", "type": "disease"}
+{"en": "impulsivity", "zh": "冲动性", "type": "other"}
+{"en": "in vitro", "zh": "体外", "type": "other"}
+{"en": "in vitro assay", "zh": "体外实验", "type": "other"}
+{"en": "in vitro invasion", "zh": "体外侵袭", "type": "other"}
+{"en": "in vitro validation", "zh": "体外验证", "type": "other"}
+{"en": "in vivo", "zh": "体内", "type": "other"}
+{"en": "in vivo application", "zh": "体内应用", "type": "other"}
+{"en": "in vivo mouse model", "zh": "体内小鼠模型", "type": "other"}
+{"en": "in-center hemodialysis", "zh": "中心血液透析", "type": "other"}
+{"en": "inactivated virus", "zh": "灭活病毒", "type": "other"}
+{"en": "incidence", "zh": "发病率", "type": "statistical"}
+{"en": "inclusion criteria", "zh": "纳入标准", "type": "other"}
+{"en": "incubation period", "zh": "潜伏期", "type": "other"}
+{"en": "incubation time", "zh": "潜伏期", "type": "other"}
+{"en": "independent variable", "zh": "自变量", "type": "statistical"}
+{"en": "infection", "zh": "感染", "type": "disease"}
+{"en": "infection control", "zh": "感染控制", "type": "other"}
+{"en": "infection prevention and control", "zh": "感染预防与控制", "type": "other"}
+{"en": "infection source", "zh": "感染源", "type": "other"}
+{"en": "infectious disease", "zh": "传染病", "type": "disease"}
+{"en": "infectious diseases", "zh": "传染病", "type": "disease"}
+{"en": "infectious secretion", "zh": "感染性分泌物", "type": "anatomy"}
+{"en": "infectivity", "zh": "传染性", "type": "other"}
+{"en": "inflammation", "zh": "炎症", "type": "disease"}
+{"en": "inflammatory bone destruction", "zh": "炎症性骨破坏", "type": "disease"}
+{"en": "inflammatory bone resorption", "zh": "炎性骨吸收", "type": "disease"}
+{"en": "inflammatory cytokine", "zh": "炎性细胞因子", "type": "protein"}
+{"en": "inflammatory cytokines", "zh": "炎性细胞因子", "type": "protein"}
+{"en": "inflammatory disease", "zh": "炎症性疾病", "type": "disease"}
+{"en": "inflammatory gene", "zh": "炎症基因", "type": "gene"}
+{"en": "inflammatory infiltration", "zh": "炎性浸润", "type": "other"}
+{"en": "inflammatory mediator", "zh": "炎症介质", "type": "other"}
+{"en": "inflammatory reaction", "zh": "炎症反应", "type": "other"}
+{"en": "influenza a virus", "zh": "甲型流感病毒", "type": "other"}
+{"en": "informed consent", "zh": "知情同意", "type": "other"}
+{"en": "initial population", "zh": "初始种群", "type": "other"}
+{"en": "innate immune antiviral defense protein", "zh": "先天免疫抗病毒防御蛋白", "type": "protein"}
+{"en": "innate immune system", "zh": "先天免疫系统", "type": "anatomy"}
+{"en": "innate immunity", "zh": "固有免疫", "type": "other"}
+{"en": "input layer", "zh": "输入层", "type": "other"}
+{"en": "insomnia", "zh": "失眠", "type": "disease"}
+{"en": "institutional ethics committee", "zh": "机构伦理委员会", "type": "other"}
+{"en": "institutional review board", "zh": "机构审查委员会", "type": "other"}
+{"en": "insulin", "zh": "胰岛素", "type": "drug"}
+{"en": "insulin autoantibodies", "zh": "胰岛素自身抗体", "type": "protein"}
+{"en": "insulin deficiency", "zh": "胰岛素缺乏", "type": "disease"}
+{"en": "insulin-dependent diabetes mellitus", "zh": "胰岛素依赖型糖尿病", "type": "disease"}
+{"en": "insulitis", "zh": "胰岛炎", "type": "disease"}
+{"en": "integrated palliative care outcome scale –renal", "zh": "综合姑息治疗结局量表-肾脏版", "type": "other"}
+{"en": "intellectual disability", "zh": "智力障碍", "type": "disease"}
+{"en": "intensity", "zh": "强度", "type": "other"}
+{"en": "intensity threshold", "zh": "强度阈值", "type": "statistical"}
+{"en": "intensive care unit", "zh": "重症监护病房", "type": "anatomy"}
+{"en": "inter-quartile range", "zh": "四分位距", "type": "statistical"}
+{"en": "interdisciplinary team", "zh": "跨学科团队", "type": "other"}
+{"en": "interferon gamma release assay", "zh": "γ-干扰素释放试验", "type": "other"}
+{"en": "interferon-gamma", "zh": "干扰素-γ", "type": "protein"}
+{"en": "interictal", "zh": "发作间期", "type": "other"}
+{"en": "interleukin-10", "zh": "白细胞介素-10", "type": "protein"}
+{"en": "interleukin-17", "zh": "白细胞介素-17", "type": "protein"}
+{"en": "interleukin-17a", "zh": "白细胞介素-17A", "type": "protein"}
+{"en": "interleukin-1β", "zh": "白细胞介素-1β", "type": "protein"}
+{"en": "interleukin-2", "zh": "白细胞介素-2", "type": "protein"}
+{"en": "intermediate animal host", "zh": "中间动物宿主", "type": "other"}
+{"en": "intermediate host", "zh": "中间宿主", "type": "other"}
+{"en": "internal medicine", "zh": "内科学", "type": "other"}
+{"en": "international society of nephrology", "zh": "国际肾脏病学会", "type": "other"}
+{"en": "interquartile range", "zh": "四分位距", "type": "statistical"}
+{"en": "interspecies transmission", "zh": "跨物种传播", "type": "disease"}
+{"en": "interventional studies", "zh": "干预性研究", "type": "statistical"}
+{"en": "interventional study", "zh": "干预性研究", "type": "statistical"}
+{"en": "intra-alveolar compartment", "zh": "肺泡内腔", "type": "anatomy"}
+{"en": "intracellular cytokine staining", "zh": "胞内细胞因子染色", "type": "other"}
+{"en": "intracoronary ultrasound", "zh": "冠状动脉内超声", "type": "other"}
+{"en": "intravascular ultrasound", "zh": "血管内超声", "type": "other"}
+{"en": "intravascular ultrasound imaging", "zh": "血管内超声成像", "type": "other"}
+{"en": "intravenous immunoglobulin", "zh": "静脉注射免疫球蛋白", "type": "drug"}
+{"en": "intubation", "zh": "插管术", "type": "other"}
+{"en": "invadopodia", "zh": "侵袭伪足", "type": "anatomy"}
+{"en": "invadopodia analysis server", "zh": "侵袭伪足分析服务器", "type": "other"}
+{"en": "invadopodia assay", "zh": "侵袭伪足实验", "type": "other"}
+{"en": "invadopodium", "zh": "侵袭伪足", "type": "anatomy"}
+{"en": "invasion", "zh": "侵袭", "type": "other"}
+{"en": "invasive mechanical ventilation", "zh": "有创机械通气", "type": "other"}
+{"en": "invasive phenotype", "zh": "侵袭性表型", "type": "other"}
+{"en": "investigational agency", "zh": "研究机构", "type": "other"}
+{"en": "iowa gambling task", "zh": "爱荷华赌博任务", "type": "other"}
+{"en": "ipos-r", "zh": "综合姑息治疗结局量表-肾脏版", "type": "other"}
+{"en": "iron", "zh": "铁", "type": "other"}
+{"en": "iron chelation", "zh": "铁螯合", "type": "other"}
+{"en": "iron deficiency", "zh": "铁缺乏", "type": "disease"}
+{"en": "iron deficiency anemia", "zh": "缺铁性贫血", "type": "disease"}
+{"en": "iron supplementation", "zh": "铁补充剂", "type": "drug"}
+{"en": "iron(iii)", "zh": "三价铁", "type": "other"}
+{"en": "iscript one-step rt-pcr kit", "zh": "iScript一步法RT-PCR试剂盒", "type": "other"}
+{"en": "islet autoimmunity", "zh": "胰岛自身免疫", "type": "disease"}
+{"en": "islet cell autoimmunity", "zh": "胰岛细胞自身免疫", "type": "disease"}
+{"en": "isoflurane", "zh": "异氟烷", "type": "drug"}
+{"en": "isolate", "zh": "分离株", "type": "other"}
+{"en": "isolation", "zh": "隔离", "type": "other"}
+{"en": "isoprenaline", "zh": "异丙肾上腺素", "type": "drug"}
+{"en": "isoproterenol", "zh": "异丙肾上腺素", "type": "drug"}
+{"en": "itp", "zh": "免疫性血小板减少症", "type": "disease"}
+{"en": "ivig", "zh": "静脉注射免疫球蛋白", "type": "drug"}
+{"en": "ivus", "zh": "血管内超声", "type": "other"}
+{"en": "ivus frames", "zh": "血管内超声帧", "type": "other"}
+{"en": "ivus image", "zh": "血管内超声图像", "type": "other"}
+{"en": "ivus pullbacks", "zh": "IVUS回撤", "type": "other"}
+{"en": "j palliat med", "zh": "《姑息医学杂志》", "type": "other"}
+{"en": "japan society for the promotion of science", "zh": "日本学术振兴会", "type": "other"}
+{"en": "jurkat t cells", "zh": "Jurkat T细胞", "type": "anatomy"}
+{"en": "juvenile myoclonic epilepsy", "zh": "青少年肌阵挛癫痫", "type": "disease"}
+{"en": "k-fold cross validation", "zh": "k折交叉验证", "type": "statistical"}
+{"en": "kaplan-meier analysis", "zh": "Kaplan-Meier分析", "type": "statistical"}
+{"en": "kaplan-meier curve", "zh": "Kaplan-Meier曲线", "type": "statistical"}
+{"en": "karyotyping", "zh": "核型分析", "type": "other"}
+{"en": "kcl", "zh": "氯化钾", "type": "other"}
+{"en": "kdigo", "zh": "改善全球肾脏病预后组织", "type": "other"}
+{"en": "kernel function", "zh": "核函数", "type": "statistical"}
+{"en": "kidney", "zh": "肾脏", "type": "anatomy"}
+{"en": "kidney care", "zh": "肾脏护理", "type": "other"}
+{"en": "kidney care team", "zh": "肾脏护理团队", "type": "other"}
+{"en": "kidney disease", "zh": "肾脏疾病", "type": "disease"}
+{"en": "kidney disease: improving global outcomes", "zh": "改善全球肾脏病预后", "type": "other"}
+{"en": "kidney failure", "zh": "肾衰竭", "type": "disease"}
+{"en": "kidney int", "zh": "《国际肾脏》", "type": "other"}
+{"en": "kidney int suppl", "zh": "《国际肾脏增刊》", "type": "other"}
+{"en": "kidney palliative care", "zh": "肾脏姑息治疗", "type": "other"}
+{"en": "kidney replacement therapy", "zh": "肾脏替代治疗", "type": "other"}
+{"en": "kidney services", "zh": "肾脏医疗服务", "type": "other"}
+{"en": "kidney transplantation", "zh": "肾移植", "type": "other"}
+{"en": "knockout mouse", "zh": "敲除小鼠", "type": "other"}
+{"en": "krt", "zh": "肾脏替代治疗", "type": "other"}
+{"en": "kruskal–wallis test", "zh": "克鲁斯卡尔-沃利斯检验", "type": "statistical"}
+{"en": "kurtosis", "zh": "峰度", "type": "statistical"}
+{"en": "l132 cells", "zh": "L132细胞", "type": "other"}
+{"en": "lab sciences", "zh": "实验室科学", "type": "other"}
+{"en": "laboratory medicine", "zh": "检验医学", "type": "other"}
+{"en": "lactation", "zh": "哺乳期", "type": "other"}
+{"en": "lactation period", "zh": "哺乳期", "type": "anatomy"}
+{"en": "laminin", "zh": "层粘连蛋白", "type": "protein"}
+{"en": "lamotrigine", "zh": "拉莫三嗪", "type": "drug"}
+{"en": "late pregnancy", "zh": "妊娠晚期", "type": "other"}
+{"en": "latent tb", "zh": "潜伏性结核", "type": "disease"}
+{"en": "latent tb infection", "zh": "潜伏性结核感染", "type": "disease"}
+{"en": "latent tuberculosis", "zh": "潜伏性结核感染", "type": "disease"}
+{"en": "latent tuberculosis infection", "zh": "潜伏性结核感染", "type": "disease"}
+{"en": "laws", "zh": "Laws纹理能量", "type": "statistical"}
+{"en": "laws energy maps", "zh": "Laws能量图", "type": "other"}
+{"en": "laws feature", "zh": "Laws特征", "type": "other"}
+{"en": "laws features", "zh": "Laws特征", "type": "other"}
+{"en": "laws method", "zh": "Laws方法", "type": "statistical"}
+{"en": "laws operators", "zh": "Laws算子", "type": "other"}
+{"en": "layered network", "zh": "分层网络", "type": "other"}
+{"en": "lbp", "zh": "局部二值模式", "type": "other"}
+{"en": "lbp operator", "zh": "LBP算子", "type": "other"}
+{"en": "left main disease", "zh": "左主干病变", "type": "disease"}
+{"en": "lentiviral vector", "zh": "慢病毒载体", "type": "other"}
+{"en": "leukocyte", "zh": "白细胞", "type": "anatomy"}
+{"en": "leukocytes", "zh": "白细胞", "type": "other"}
+{"en": "levetiracetam", "zh": "左乙拉西坦", "type": "drug"}
+{"en": "life-sustaining treatment", "zh": "维持生命治疗", "type": "other"}
+{"en": "life-threatening covid-19", "zh": "危重2019冠状病毒病", "type": "disease"}
+{"en": "lifestyle modification", "zh": "生活方式干预", "type": "other"}
+{"en": "ligand", "zh": "配体", "type": "protein"}
+{"en": "limbic brain networks", "zh": "边缘系统脑网络", "type": "anatomy"}
+{"en": "limbic networks", "zh": "边缘系统网络", "type": "anatomy"}
+{"en": "linear mixed model", "zh": "线性混合模型", "type": "statistical"}
+{"en": "linear regression", "zh": "线性回归", "type": "statistical"}
+{"en": "lipid component", "zh": "脂质成分", "type": "anatomy"}
+{"en": "lipid pool", "zh": "脂质池", "type": "anatomy"}
+{"en": "lipid-laden atherosclerotic plaque", "zh": "富含脂质动脉粥样硬化斑块", "type": "disease"}
+{"en": "lipopolysaccharide", "zh": "脂多糖", "type": "other"}
+{"en": "live attenuated vaccine", "zh": "减毒活疫苗", "type": "drug"}
+{"en": "live challenge", "zh": "活菌攻击", "type": "other"}
+{"en": "liver biopsy", "zh": "肝活检", "type": "other"}
+{"en": "liver damage", "zh": "肝损伤", "type": "disease"}
+{"en": "liver disease", "zh": "肝病", "type": "disease"}
+{"en": "liver disease severity", "zh": "肝病严重程度", "type": "other"}
+{"en": "liver fibrosis", "zh": "肝纤维化", "type": "disease"}
+{"en": "liver function test", "zh": "肝功能检查", "type": "other"}
+{"en": "liver histology", "zh": "肝组织学", "type": "anatomy"}
+{"en": "liver metastasis", "zh": "肝转移", "type": "disease"}
+{"en": "liver pathologist", "zh": "肝病病理学家", "type": "other"}
+{"en": "liver tissue", "zh": "肝组织", "type": "anatomy"}
+{"en": "lobular inflammation", "zh": "小叶炎症", "type": "disease"}
+{"en": "local binary pattern", "zh": "局部二值模式", "type": "other"}
+{"en": "loci", "zh": "基因座", "type": "gene"}
+{"en": "logarithmic scale", "zh": "对数尺度", "type": "statistical"}
+{"en": "long wd objective", "zh": "长工作距离物镜", "type": "other"}
+{"en": "long-term non-progressor", "zh": "长期不进展者", "type": "other"}
+{"en": "longitudinal data", "zh": "纵向数据", "type": "statistical"}
+{"en": "longitudinal investigation", "zh": "纵向研究", "type": "statistical"}
+{"en": "longitudinal mixed-effect linear models", "zh": "纵向混合效应线性模型", "type": "statistical"}
+{"en": "longitudinal resolution", "zh": "纵向分辨率", "type": "other"}
+{"en": "loss of follow-up", "zh": "失访", "type": "statistical"}
+{"en": "low-fat margarine", "zh": "低脂人造黄油", "type": "other"}
+{"en": "low-molecular-weight heparin", "zh": "低分子肝素", "type": "drug"}
+{"en": "lower airway", "zh": "下气道", "type": "anatomy"}
+{"en": "lower airways", "zh": "下呼吸道", "type": "anatomy"}
+{"en": "lps", "zh": "脂多糖", "type": "other"}
+{"en": "ltnp", "zh": "长期不进展者", "type": "other"}
+{"en": "luciferase signals", "zh": "荧光素酶信号", "type": "other"}
+{"en": "lumen", "zh": "管腔", "type": "anatomy"}
+{"en": "lung", "zh": "肺", "type": "anatomy"}
+{"en": "lung cancer", "zh": "肺癌", "type": "disease"}
+{"en": "lung inflammation", "zh": "肺部炎症", "type": "disease"}
+{"en": "lung injury", "zh": "肺损伤", "type": "disease"}
+{"en": "lung lesion", "zh": "肺部病变", "type": "disease"}
+{"en": "lung pathogenesis", "zh": "肺部发病机制", "type": "other"}
+{"en": "lymph node", "zh": "淋巴结", "type": "anatomy"}
+{"en": "lymph vasculature", "zh": "淋巴管系统", "type": "anatomy"}
+{"en": "lymph vessel", "zh": "淋巴管", "type": "anatomy"}
+{"en": "lymphatic vasculature", "zh": "淋巴管系统", "type": "anatomy"}
+{"en": "lysate", "zh": "裂解液", "type": "other"}
+{"en": "lysine gingipain", "zh": "赖氨酸牙龈蛋白酶", "type": "protein"}
+{"en": "lysine-specific gingipain", "zh": "赖氨酸特异性牙龈蛋白酶", "type": "protein"}
+{"en": "m protein", "zh": "M蛋白", "type": "protein"}
+{"en": "macrophage", "zh": "巨噬细胞", "type": "anatomy"}
+{"en": "macrophage inflammatory protein-1β", "zh": "巨噬细胞炎症蛋白-1β", "type": "protein"}
+{"en": "maintenance dialysis", "zh": "维持性透析", "type": "other"}
+{"en": "maintenance hemodialysis", "zh": "维持性血液透析", "type": "other"}
+{"en": "malayan pangolin", "zh": "马来穿山甲", "type": "other"}
+{"en": "male", "zh": "男性", "type": "other"}
+{"en": "mammary fat pad", "zh": "乳腺脂肪垫", "type": "anatomy"}
+{"en": "mammary tumor", "zh": "乳腺肿瘤", "type": "disease"}
+{"en": "manganese", "zh": "锰", "type": "other"}
+{"en": "mann-whitney two-tailed t test", "zh": "Mann-Whitney双尾t检验", "type": "statistical"}
+{"en": "mann–whitney test", "zh": "曼-惠特尼U检验", "type": "statistical"}
+{"en": "margarine", "zh": "人造黄油", "type": "other"}
+{"en": "masson trichrome staining", "zh": "Masson三色染色", "type": "other"}
+{"en": "maternal dietary component", "zh": "母体膳食成分", "type": "other"}
+{"en": "maternal dietary components", "zh": "母体膳食成分", "type": "other"}
+{"en": "maternal nutrient consumption", "zh": "母体营养素摄入", "type": "other"}
+{"en": "maternal serum", "zh": "母体血清", "type": "anatomy"}
+{"en": "matrigel", "zh": "基质胶", "type": "other"}
+{"en": "matrix metalloproteinase", "zh": "基质金属蛋白酶", "type": "protein"}
+{"en": "matrix metalloproteinase-2", "zh": "基质金属蛋白酶-2", "type": "protein"}
+{"en": "matrix metalloproteinase-9", "zh": "基质金属蛋白酶-9", "type": "protein"}
+{"en": "mature breast milk", "zh": "成熟母乳", "type": "anatomy"}
+{"en": "mcf-7", "zh": "MCF-7细胞", "type": "other"}
+{"en": "mcf-7 cell", "zh": "MCF-7细胞", "type": "other"}
+{"en": "mcf7-wt", "zh": "MCF7-WT细胞", "type": "other"}
+{"en": "mcf7-β2ar", "zh": "MCF7-β2AR细胞", "type": "other"}
+{"en": "mda-mb-231", "zh": "MDA-MB-231细胞", "type": "other"}
+{"en": "mda-mb-231 hm cell", "zh": "MDA-MB-231 HM细胞", "type": "other"}
+{"en": "mda-mb-231 hm cells", "zh": "MDA-MB-231 HM细胞", "type": "other"}
+{"en": "mda-mb-231hm", "zh": "MDA-MB-231HM细胞", "type": "other"}
+{"en": "mda-mb-231hm breast cancer cell", "zh": "MDA-MB-231HM乳腺癌细胞", "type": "other"}
+{"en": "mda-mb-231hm cell", "zh": "MDA-MB-231HM细胞", "type": "other"}
+{"en": "mean", "zh": "均值", "type": "statistical"}
+{"en": "mean ± s.d.", "zh": "均值±标准差", "type": "statistical"}
+{"en": "meat", "zh": "肉类", "type": "other"}
+{"en": "mechanical ventilation", "zh": "机械通气", "type": "other"}
+{"en": "media-adventitia boundaries", "zh": "中膜-外膜边界", "type": "anatomy"}
+{"en": "median", "zh": "中位数", "type": "statistical"}
+{"en": "median age", "zh": "中位年龄", "type": "statistical"}
+{"en": "median time to respond", "zh": "中位起效时间", "type": "statistical"}
+{"en": "median time to response", "zh": "中位缓解时间", "type": "statistical"}
+{"en": "medicaid", "zh": "美国医疗补助", "type": "other"}
+{"en": "medical biotechnology", "zh": "医学生物技术", "type": "other"}
+{"en": "medical devices industry", "zh": "医疗器械产业", "type": "other"}
+{"en": "medical management without dialysis", "zh": "非透析药物治疗", "type": "other"}
+{"en": "medical records", "zh": "病历", "type": "other"}
+{"en": "medical subject heading", "zh": "医学主题词", "type": "other"}
+{"en": "medicare benefit policy manual", "zh": "医疗保险福利政策手册", "type": "other"}
+{"en": "medicare hospice benefit", "zh": "联邦医疗保险临终关怀福利", "type": "other"}
+{"en": "megakaryocyte", "zh": "巨核细胞", "type": "anatomy"}
+{"en": "megakaryocytic suppression", "zh": "巨核细胞抑制", "type": "other"}
+{"en": "melanoma", "zh": "黑色素瘤", "type": "disease"}
+{"en": "mem", "zh": "MEM培养基", "type": "other"}
+{"en": "membrane protein", "zh": "膜蛋白", "type": "protein"}
+{"en": "memory cell", "zh": "记忆细胞", "type": "other"}
+{"en": "memory t cell", "zh": "记忆T细胞", "type": "anatomy"}
+{"en": "mers", "zh": "中东呼吸综合征", "type": "disease"}
+{"en": "mers-cov", "zh": "中东呼吸综合征冠状病毒", "type": "other"}
+{"en": "mesenchymal cell morphology", "zh": "间充质细胞形态", "type": "other"}
+{"en": "mesenchymal morphology", "zh": "间质形态", "type": "other"}
+{"en": "mesenchymal-like cell", "zh": "间质样细胞", "type": "other"}
+{"en": "mesenchymal-like morphology", "zh": "间充质样形态", "type": "other"}
+{"en": "mesh", "zh": "医学主题词", "type": "other"}
+{"en": "meta-analysis", "zh": "荟萃分析", "type": "statistical"}
+{"en": "meta-analytic review", "zh": "荟萃分析综述", "type": "statistical"}
+{"en": "metabolic liver diseases research center", "zh": "代谢性肝病研究中心", "type": "other"}
+{"en": "metabolic syndrome", "zh": "代谢综合征", "type": "disease"}
+{"en": "metalloprotease", "zh": "金属蛋白酶", "type": "protein"}
+{"en": "metastasis", "zh": "转移", "type": "disease"}
+{"en": "metastatic burden", "zh": "转移负荷", "type": "disease"}
+{"en": "metastatic cascade", "zh": "转移级联反应", "type": "disease"}
+{"en": "metastatic dissemination", "zh": "转移播散", "type": "disease"}
+{"en": "metastatic outgrowth", "zh": "转移灶生长", "type": "disease"}
+{"en": "metastatic progression", "zh": "转移进展", "type": "disease"}
+{"en": "methylprednisolone", "zh": "甲泼尼龙", "type": "drug"}
+{"en": "mgso4", "zh": "硫酸镁", "type": "other"}
+{"en": "mice", "zh": "小鼠", "type": "other"}
+{"en": "microbial sciences", "zh": "微生物科学", "type": "other"}
+{"en": "microbiome", "zh": "微生物组", "type": "other"}
+{"en": "microbiota", "zh": "微生物群", "type": "other"}
+{"en": "micrococcal nuclease", "zh": "微球菌核酸酶", "type": "protein"}
+{"en": "microenvironment", "zh": "微环境", "type": "anatomy"}
+{"en": "micronutrient", "zh": "微量营养素", "type": "other"}
+{"en": "microscope", "zh": "显微镜", "type": "other"}
+{"en": "microstructural connectivity", "zh": "微结构连接", "type": "other"}
+{"en": "mild cognitive impairment", "zh": "轻度认知障碍", "type": "disease"}
+{"en": "mild infection", "zh": "轻症感染", "type": "disease"}
+{"en": "mineral supplements", "zh": "矿物质补充剂", "type": "drug"}
+{"en": "mip-1beta", "zh": "巨噬细胞炎症蛋白-1β", "type": "protein"}
+{"en": "mip-1β", "zh": "巨噬细胞炎症蛋白-1β", "type": "protein"}
+{"en": "missing data", "zh": "缺失数据", "type": "statistical"}
+{"en": "mmp2", "zh": "MMP2基因", "type": "gene"}
+{"en": "mmp2 gene expression", "zh": "MMP2基因表达", "type": "gene"}
+{"en": "mobility network", "zh": "流动网络", "type": "other"}
+{"en": "model selection", "zh": "模型选择", "type": "statistical"}
+{"en": "modeling", "zh": "建模", "type": "statistical"}
+{"en": "modelling study", "zh": "模型研究", "type": "statistical"}
+{"en": "moderator", "zh": "调节变量", "type": "statistical"}
+{"en": "modified run-length", "zh": "改进游程长度", "type": "statistical"}
+{"en": "molecular homology", "zh": "分子同源性", "type": "other"}
+{"en": "molecular medicine", "zh": "分子医学", "type": "other"}
+{"en": "molecular weight", "zh": "分子量", "type": "statistical"}
+{"en": "mono-poly resolving medium", "zh": "Mono-Poly分离液", "type": "other"}
+{"en": "monoclonal antibodies", "zh": "单克隆抗体", "type": "protein"}
+{"en": "monocyte/macrophage lineage cell", "zh": "单核/巨噬细胞系细胞", "type": "anatomy"}
+{"en": "mood disorder", "zh": "心境障碍", "type": "disease"}
+{"en": "morbidity", "zh": "发病率", "type": "statistical"}
+{"en": "morning predominance", "zh": "晨起优势", "type": "other"}
+{"en": "mortality", "zh": "死亡率", "type": "statistical"}
+{"en": "mortality rate", "zh": "死亡率", "type": "statistical"}
+{"en": "motor impulsiveness", "zh": "运动冲动性", "type": "other"}
+{"en": "mouse model", "zh": "小鼠模型", "type": "other"}
+{"en": "mr image", "zh": "磁共振图像", "type": "other"}
+{"en": "mrna", "zh": "信使RNA", "type": "gene"}
+{"en": "mrna transcript", "zh": "mRNA转录本", "type": "other"}
+{"en": "mrna vaccine", "zh": "mRNA疫苗", "type": "other"}
+{"en": "mrna vaccines", "zh": "mRNA疫苗", "type": "drug"}
+{"en": "mrna-1273", "zh": "mRNA-1273疫苗", "type": "drug"}
+{"en": "mtb", "zh": "结核分枝杆菌", "type": "other"}
+{"en": "mtb-specific cd4+ t cell", "zh": "结核分枝杆菌特异性CD4+ T细胞", "type": "other"}
+{"en": "mtb-specific response", "zh": "结核分枝杆菌特异性应答", "type": "other"}
+{"en": "mucocutaneous bleeding", "zh": "皮肤黏膜出血", "type": "disease"}
+{"en": "mufa", "zh": "单不饱和脂肪酸", "type": "other"}
+{"en": "multi-center study", "zh": "多中心研究", "type": "statistical"}
+{"en": "multi-organ dysfunction syndrome", "zh": "多器官功能障碍综合征", "type": "disease"}
+{"en": "multi-organ failure", "zh": "多器官衰竭", "type": "disease"}
+{"en": "multi-resolution decomposition", "zh": "多分辨率分解", "type": "statistical"}
+{"en": "multi-svm", "zh": "多支持向量机", "type": "statistical"}
+{"en": "multicentre trial", "zh": "多中心试验", "type": "statistical"}
+{"en": "multilobed nucleus", "zh": "分叶核", "type": "anatomy"}
+{"en": "multinucleated cells", "zh": "多核细胞", "type": "other"}
+{"en": "multinucleated giant cell", "zh": "多核巨细胞", "type": "anatomy"}
+{"en": "multiple comparisons", "zh": "多重比较", "type": "statistical"}
+{"en": "multiple linear regression", "zh": "多元线性回归", "type": "statistical"}
+{"en": "multiple linear regression model", "zh": "多元线性回归模型", "type": "statistical"}
+{"en": "multiplex real-time pcr", "zh": "多重实时荧光定量PCR", "type": "other"}
+{"en": "multivariate analysis", "zh": "多变量分析", "type": "statistical"}
+{"en": "multivitamin", "zh": "复合维生素", "type": "other"}
+{"en": "multivitamins", "zh": "复合维生素", "type": "drug"}
+{"en": "mutant virus", "zh": "突变病毒", "type": "other"}
+{"en": "mutation operator", "zh": "变异算子", "type": "other"}
+{"en": "mutation rate", "zh": "变异率", "type": "statistical"}
+{"en": "myalgia", "zh": "肌痛", "type": "disease"}
+{"en": "mycobacterium tuberculosis", "zh": "结核分枝杆菌", "type": "other"}
+{"en": "mycoplasma", "zh": "支原体", "type": "other"}
+{"en": "myelofibrosis", "zh": "骨髓纤维化", "type": "disease"}
+{"en": "myeloid cell", "zh": "髓系细胞", "type": "other"}
+{"en": "myelopoiesis", "zh": "髓系造血", "type": "other"}
+{"en": "myoclonic seizure", "zh": "肌阵挛发作", "type": "disease"}
+{"en": "myoclonic seizures", "zh": "肌阵挛发作", "type": "disease"}
+{"en": "myoclonus", "zh": "肌阵挛", "type": "disease"}
+{"en": "n engl j med", "zh": "《新英格兰医学杂志》", "type": "other"}
+{"en": "n gene", "zh": "N基因", "type": "gene"}
+{"en": "n protein", "zh": "N蛋白", "type": "protein"}
+{"en": "n terminal peptide of pro-collagen type iii", "zh": "III型前胶原氨基端肽", "type": "protein"}
+{"en": "n-3 fatty acids", "zh": "n-3脂肪酸", "type": "other"}
+{"en": "n-6/n-3 efa ratio", "zh": "n-6/n-3必需脂肪酸比值", "type": "other"}
+{"en": "n-terminal amino acid sequence", "zh": "N端氨基酸序列", "type": "other"}
+{"en": "n-terminal fragment", "zh": "N端片段", "type": "other"}
+{"en": "n-terminal peptide sequencing", "zh": "N端肽测序", "type": "other"}
+{"en": "n-terminal propeptide of procollagen type iii", "zh": "III型前胶原N端前肽", "type": "protein"}
+{"en": "na2hpo4", "zh": "磷酸氢二钠", "type": "other"}
+{"en": "nacl", "zh": "氯化钠", "type": "other"}
+{"en": "nafld", "zh": "非酒精性脂肪性肝病", "type": "disease"}
+{"en": "nafld activity score", "zh": "NAFLD活动度评分", "type": "statistical"}
+{"en": "nagelkerke r-squared", "zh": "Nagelkerke R平方", "type": "statistical"}
+{"en": "naive cd4+ t cell", "zh": "初始CD4+ T细胞", "type": "other"}
+{"en": "nalf", "zh": "非酒精性脂肪肝", "type": "disease"}
+{"en": "nanotechnology", "zh": "纳米技术", "type": "other"}
+{"en": "nasal cavity", "zh": "鼻腔", "type": "anatomy"}
+{"en": "nasal swab", "zh": "鼻拭子", "type": "anatomy"}
+{"en": "nash", "zh": "非酒精性脂肪性肝炎", "type": "disease"}
+{"en": "nash-clinical research network criteria", "zh": "NASH临床研究网络标准", "type": "other"}
+{"en": "nash-crn criteria", "zh": "NASH临床研究网络标准", "type": "other"}
+{"en": "nasopharyngeal carcinoma", "zh": "鼻咽癌", "type": "disease"}
+{"en": "nasopharyngeal swab", "zh": "鼻咽拭子", "type": "anatomy"}
+{"en": "nasopharyngeal viral rna clearance", "zh": "鼻咽病毒RNA清除率", "type": "other"}
+{"en": "national cancer institute common terminology criteria for adverse events", "zh": "美国国家癌症研究所不良事件通用术语标准", "type": "other"}
+{"en": "national cholesterol education program adult treatment plan iii", "zh": "国家胆固醇教育计划成人治疗组第三次指南", "type": "other"}
+{"en": "national coalition for hospice and palliative care", "zh": "全国临终关怀与姑息治疗联盟", "type": "other"}
+{"en": "national committee on quality assurance", "zh": "国家质量保证委员会", "type": "other"}
+{"en": "national consensus project for quality palliative care", "zh": "国家优质姑息治疗共识项目", "type": "other"}
+{"en": "national health service", "zh": "英国国家医疗服务体系", "type": "other"}
+{"en": "national institute of allergy and infectious diseases", "zh": "美国国家过敏和传染病研究所", "type": "other"}
+{"en": "national quality forum", "zh": "国家质量论坛", "type": "other"}
+{"en": "natural history", "zh": "自然史", "type": "other"}
+{"en": "nausea", "zh": "恶心", "type": "disease"}
+{"en": "necroinflammation", "zh": "坏死性炎症", "type": "disease"}
+{"en": "necrosis area", "zh": "坏死区", "type": "anatomy"}
+{"en": "necrotic core", "zh": "坏死核心", "type": "anatomy"}
+{"en": "negative control", "zh": "阴性对照", "type": "other"}
+{"en": "negative predictive value", "zh": "阴性预测值", "type": "statistical"}
+{"en": "neighborhood", "zh": "邻域", "type": "other"}
+{"en": "neighborhood gray-tone difference matrix", "zh": "邻域灰度差矩阵", "type": "statistical"}
+{"en": "neighboring gray-level", "zh": "邻域灰度级", "type": "statistical"}
+{"en": "nem", "zh": "N-乙基马来酰亚胺", "type": "drug"}
+{"en": "nephrologist", "zh": "肾脏病学家", "type": "other"}
+{"en": "nephrology", "zh": "肾脏病学", "type": "other"}
+{"en": "nephrology fellowship", "zh": "肾脏病学专科培训", "type": "other"}
+{"en": "nerve fiber", "zh": "神经纤维", "type": "anatomy"}
+{"en": "net", "zh": "神经内分泌肿瘤", "type": "disease"}
+{"en": "network generalization", "zh": "网络泛化", "type": "statistical"}
+{"en": "network-driven contagion", "zh": "网络驱动传播", "type": "other"}
+{"en": "neurobiology", "zh": "神经生物学", "type": "other"}
+{"en": "neurocognitive consequences", "zh": "神经认知后果", "type": "other"}
+{"en": "neurodevelopmental disorders", "zh": "神经发育障碍", "type": "disease"}
+{"en": "neuroimaging", "zh": "神经影像学", "type": "other"}
+{"en": "neurologic manifestation", "zh": "神经系统表现", "type": "disease"}
+{"en": "neurological diagnoses", "zh": "神经系统诊断", "type": "disease"}
+{"en": "neurological manifestations", "zh": "神经系统表现", "type": "disease"}
+{"en": "neurology", "zh": "神经病学", "type": "other"}
+{"en": "neuron", "zh": "神经元", "type": "anatomy"}
+{"en": "neuropsychiatric", "zh": "神经精神", "type": "other"}
+{"en": "neuropsychiatric adverse event", "zh": "神经精神不良事件", "type": "other"}
+{"en": "neuropsychiatric disorder", "zh": "神经精神障碍", "type": "disease"}
+{"en": "neuropsychiatric sample", "zh": "神经精神疾病样本", "type": "other"}
+{"en": "neuropsychological studies", "zh": "神经心理学研究", "type": "other"}
+{"en": "neurosciences", "zh": "神经科学", "type": "other"}
+{"en": "neurotic disorders", "zh": "神经症性障碍", "type": "disease"}
+{"en": "neurotoxicity", "zh": "神经毒性", "type": "other"}
+{"en": "neutralization", "zh": "中和作用", "type": "other"}
+{"en": "neutrophil", "zh": "中性粒细胞", "type": "anatomy"}
+{"en": "neutrophil elastase", "zh": "中性粒细胞弹性蛋白酶", "type": "protein"}
+{"en": "neutrophil extracellular trap", "zh": "中性粒细胞胞外诱捕网", "type": "other"}
+{"en": "neutrophil extracellular traps", "zh": "中性粒细胞胞外诱捕网", "type": "other"}
+{"en": "neutrophil lysate", "zh": "中性粒细胞裂解液", "type": "other"}
+{"en": "neutrophil migration", "zh": "中性粒细胞迁移", "type": "other"}
+{"en": "neutrophil-derived granule protein", "zh": "中性粒细胞来源颗粒蛋白", "type": "protein"}
+{"en": "neutrophils", "zh": "中性粒细胞", "type": "anatomy"}
+{"en": "new onset epilepsy", "zh": "新发癫痫", "type": "disease"}
+{"en": "nh4h2po4", "zh": "磷酸二氢铵", "type": "other"}
+{"en": "nhp model", "zh": "非人灵长类动物模型", "type": "other"}
+{"en": "nih", "zh": "美国国立卫生研究院", "type": "other"}
+{"en": "nk cell activity", "zh": "NK细胞活性", "type": "other"}
+{"en": "nl63", "zh": "NL63冠状病毒", "type": "other"}
+{"en": "noise reduction", "zh": "降噪", "type": "other"}
+{"en": "non-alcoholic fatty liver", "zh": "非酒精性脂肪肝", "type": "disease"}
+{"en": "non-alcoholic fatty liver disease", "zh": "非酒精性脂肪性肝病", "type": "disease"}
+{"en": "non-alcoholic steatohepatitis", "zh": "非酒精性脂肪性肝炎", "type": "disease"}
+{"en": "non-communicable disease", "zh": "非传染性疾病", "type": "disease"}
+{"en": "non-fat dried skimmed milk powder", "zh": "脱脂奶粉", "type": "other"}
+{"en": "non-gluten cereal grains", "zh": "无麸质谷物", "type": "other"}
+{"en": "non-invasive fibrosis score", "zh": "无创纤维化评分", "type": "other"}
+{"en": "non-invasive imaging", "zh": "无创成像", "type": "other"}
+{"en": "non-invasive scoring system", "zh": "无创评分系统", "type": "other"}
+{"en": "non-parametric test", "zh": "非参数检验", "type": "statistical"}
+{"en": "non-segmented positive-sense rna virus", "zh": "不分节段正链RNA病毒", "type": "other"}
+{"en": "non-selective beta-blocker", "zh": "非选择性β-受体阻滞剂", "type": "drug"}
+{"en": "non-selective β-agonist", "zh": "非选择性β受体激动剂", "type": "drug"}
+{"en": "non-specific binding", "zh": "非特异性结合", "type": "other"}
+{"en": "non-specific response", "zh": "非特异性反应", "type": "other"}
+{"en": "non-structural protein", "zh": "非结构蛋白", "type": "protein"}
+{"en": "nonalcoholic fatty liver disease", "zh": "非酒精性脂肪性肝病", "type": "disease"}
+{"en": "nonalcoholic steatohepatitis", "zh": "非酒精性脂肪性肝炎", "type": "disease"}
+{"en": "nonhuman primate", "zh": "非人灵长类动物", "type": "other"}
+{"en": "noninvasive test", "zh": "无创检测", "type": "other"}
+{"en": "noradrenaline", "zh": "去甲肾上腺素", "type": "drug"}
+{"en": "norepinephrine", "zh": "去甲肾上腺素", "type": "drug"}
+{"en": "nosocomial", "zh": "医院内", "type": "other"}
+{"en": "novel coronavirus", "zh": "新型冠状病毒", "type": "disease"}
+{"en": "novel coronavirus infection", "zh": "新型冠状病毒感染", "type": "disease"}
+{"en": "nowcasting", "zh": "临近预报", "type": "statistical"}
+{"en": "npv", "zh": "阴性预测值", "type": "statistical"}
+{"en": "nuclear factor κb ligand", "zh": "核因子κB配体", "type": "protein"}
+{"en": "nuclease-free water", "zh": "无核酸酶水", "type": "other"}
+{"en": "nucleic acid-based vaccine", "zh": "核酸疫苗", "type": "drug"}
+{"en": "nucleocapsid protein", "zh": "核衣壳蛋白", "type": "protein"}
+{"en": "number of pixels", "zh": "像素数", "type": "statistical"}
+{"en": "nutrient", "zh": "营养素", "type": "other"}
+{"en": "nutrients", "zh": "营养素", "type": "other"}
+{"en": "nutrition", "zh": "营养", "type": "other"}
+{"en": "nutritional factor", "zh": "营养因素", "type": "other"}
+{"en": "nutritional factors", "zh": "营养因素", "type": "other"}
+{"en": "o-phenanthroline", "zh": "邻菲啰啉", "type": "drug"}
+{"en": "obese", "zh": "肥胖", "type": "disease"}
+{"en": "objective", "zh": "物镜", "type": "other"}
+{"en": "observational study", "zh": "观察性研究", "type": "statistical"}
+{"en": "obsessive compulsive disorder", "zh": "强迫症", "type": "disease"}
+{"en": "obsessive-compulsive disorder", "zh": "强迫症", "type": "disease"}
+{"en": "obstetrician", "zh": "产科医师", "type": "other"}
+{"en": "oc43", "zh": "OC43冠状病毒", "type": "other"}
+{"en": "ocd", "zh": "强迫症", "type": "disease"}
+{"en": "ocif", "zh": "破骨细胞生成抑制因子", "type": "protein"}
+{"en": "odds", "zh": "比值", "type": "statistical"}
+{"en": "odds ratio", "zh": "比值比", "type": "statistical"}
+{"en": "offspring", "zh": "子代", "type": "other"}
+{"en": "older adults", "zh": "老年人", "type": "other"}
+{"en": "one-way anova", "zh": "单因素方差分析", "type": "statistical"}
+{"en": "one-way anova repeated measures", "zh": "单因素重复测量方差分析", "type": "statistical"}
+{"en": "onset", "zh": "发病", "type": "other"}
+{"en": "open access", "zh": "开放准入", "type": "other"}
+{"en": "open reading frame", "zh": "开放阅读框", "type": "gene"}
+{"en": "open-label", "zh": "开放标签", "type": "statistical"}
+{"en": "operetta high-content imaging system", "zh": "Operetta高内涵成像系统", "type": "other"}
+{"en": "opg", "zh": "骨保护素", "type": "protein"}
+{"en": "opportunistic pathogen", "zh": "机会性病原体", "type": "other"}
+{"en": "optimal margin", "zh": "最优间隔", "type": "statistical"}
+{"en": "oral cavity", "zh": "口腔", "type": "anatomy"}
+{"en": "oral hypoglycemic drug", "zh": "口服降糖药", "type": "drug"}
+{"en": "oral inflammatory load", "zh": "口腔炎症负荷", "type": "other"}
+{"en": "ordinal variable", "zh": "有序变量", "type": "statistical"}
+{"en": "orientation", "zh": "方向", "type": "statistical"}
+{"en": "orthotopic mammary tumor", "zh": "原位乳腺肿瘤", "type": "disease"}
+{"en": "orthotopic primary tumor", "zh": "原位原发肿瘤", "type": "disease"}
+{"en": "osteoblast", "zh": "成骨细胞", "type": "other"}
+{"en": "osteoblasts", "zh": "成骨细胞", "type": "anatomy"}
+{"en": "osteoclast", "zh": "破骨细胞", "type": "anatomy"}
+{"en": "osteoclast differentiation", "zh": "破骨细胞分化", "type": "other"}
+{"en": "osteoclast differentiation factor", "zh": "破骨细胞分化因子", "type": "protein"}
+{"en": "osteoclast precursor cell", "zh": "破骨细胞前体细胞", "type": "anatomy"}
+{"en": "osteoclast precursor cells", "zh": "破骨细胞前体细胞", "type": "anatomy"}
+{"en": "osteoclastogenesis", "zh": "破骨细胞生成", "type": "other"}
+{"en": "osteoclastogenesis inhibitory factor", "zh": "破骨细胞生成抑制因子", "type": "protein"}
+{"en": "osteoclastogenesis-inhibitory factor", "zh": "破骨细胞生成抑制因子", "type": "protein"}
+{"en": "osteoclasts", "zh": "破骨细胞", "type": "anatomy"}
+{"en": "osteocyte", "zh": "骨细胞", "type": "anatomy"}
+{"en": "osteoprotegerin", "zh": "骨保护素", "type": "protein"}
+{"en": "osteoprotegerin ligand", "zh": "骨保护素配体", "type": "protein"}
+{"en": "out-of-hospital death", "zh": "院外死亡", "type": "statistical"}
+{"en": "outbreak", "zh": "暴发", "type": "disease"}
+{"en": "outcome", "zh": "结局", "type": "statistical"}
+{"en": "outlier", "zh": "离群值", "type": "statistical"}
+{"en": "outpatient", "zh": "门诊患者", "type": "other"}
+{"en": "outpatient clinic", "zh": "门诊诊所", "type": "anatomy"}
+{"en": "outpatient department", "zh": "门诊", "type": "anatomy"}
+{"en": "outpatient dialysis facility", "zh": "门诊透析机构", "type": "anatomy"}
+{"en": "output layer", "zh": "输出层", "type": "other"}
+{"en": "output vector", "zh": "输出向量", "type": "other"}
+{"en": "ovarian cancer", "zh": "卵巢癌", "type": "disease"}
+{"en": "ovarian carcinoma", "zh": "卵巢癌", "type": "disease"}
+{"en": "overall survival", "zh": "总生存期", "type": "statistical"}
+{"en": "overexpression", "zh": "过表达", "type": "other"}
+{"en": "overweight", "zh": "超重", "type": "disease"}
+{"en": "oxidative damage", "zh": "氧化损伤", "type": "disease"}
+{"en": "oxidative stress", "zh": "氧化应激", "type": "other"}
+{"en": "oxygen-carbon dioxide exchange", "zh": "氧-二氧化碳交换", "type": "other"}
+{"en": "p value", "zh": "P值", "type": "statistical"}
+{"en": "p-value", "zh": "P值", "type": "statistical"}
+{"en": "p-values", "zh": "P值", "type": "statistical"}
+{"en": "p. gingivalis", "zh": "牙龈卟啉单胞菌", "type": "other"}
+{"en": "paclitaxel", "zh": "紫杉醇", "type": "drug"}
+{"en": "paediatric neurology", "zh": "小儿神经病学", "type": "other"}
+{"en": "paediatrics", "zh": "儿科学", "type": "other"}
+{"en": "page", "zh": "聚丙烯酰胺凝胶电泳", "type": "other"}
+{"en": "pain assessment", "zh": "疼痛评估", "type": "other"}
+{"en": "pain management", "zh": "疼痛管理", "type": "other"}
+{"en": "pain screening", "zh": "疼痛筛查", "type": "other"}
+{"en": "paired t test", "zh": "配对t检验", "type": "statistical"}
+{"en": "palliative approach", "zh": "姑息治疗方法", "type": "other"}
+{"en": "palliative care", "zh": "姑息治疗", "type": "other"}
+{"en": "palliative dialysis", "zh": "姑息性透析", "type": "other"}
+{"en": "palliative medicine", "zh": "姑息医学", "type": "other"}
+{"en": "palmitic acid", "zh": "棕榈酸", "type": "other"}
+{"en": "pancreatic cancer", "zh": "胰腺癌", "type": "disease"}
+{"en": "pancreatic microenvironment", "zh": "胰腺微环境", "type": "anatomy"}
+{"en": "pandemic", "zh": "大流行", "type": "other"}
+{"en": "pangolin", "zh": "穿山甲", "type": "other"}
+{"en": "para-apoptosis", "zh": "准凋亡", "type": "other"}
+{"en": "paraformaldehyde", "zh": "多聚甲醛", "type": "other"}
+{"en": "parathyroid hormone", "zh": "甲状旁腺激素", "type": "protein"}
+{"en": "parent-of-origin effect", "zh": "亲本来源效应", "type": "other"}
+{"en": "parkinson’s disease", "zh": "帕金森病", "type": "disease"}
+{"en": "partial response", "zh": "部分缓解", "type": "statistical"}
+{"en": "pathobiology", "zh": "病理生物学", "type": "other"}
+{"en": "pathogen", "zh": "病原体", "type": "other"}
+{"en": "pathogenesis", "zh": "发病机制", "type": "other"}
+{"en": "pathophysiological", "zh": "病理生理学的", "type": "other"}
+{"en": "pathophysiology", "zh": "病理生理学", "type": "other"}
+{"en": "patient-centered", "zh": "以患者为中心", "type": "other"}
+{"en": "patient-reported outcomes", "zh": "患者报告结局", "type": "other"}
+{"en": "pattern recognition", "zh": "模式识别", "type": "other"}
+{"en": "pay-for-performance", "zh": "按绩效付费", "type": "other"}
+{"en": "pay-for-performance incentives", "zh": "按绩效付费激励", "type": "other"}
+{"en": "payer-provider partnerships", "zh": "支付方-服务提供方合作伙伴关系", "type": "other"}
+{"en": "payment models", "zh": "支付模式", "type": "other"}
+{"en": "pbmcs", "zh": "外周血单个核细胞", "type": "anatomy"}
+{"en": "pbs", "zh": "磷酸盐缓冲液", "type": "other"}
+{"en": "pc iii", "zh": "III型前胶原", "type": "protein"}
+{"en": "pcr amplification cycle", "zh": "PCR扩增循环", "type": "other"}
+{"en": "pearson’s correlation analysis", "zh": "皮尔逊相关分析", "type": "statistical"}
+{"en": "pediatrics department", "zh": "儿科", "type": "anatomy"}
+{"en": "peer review", "zh": "同行评审", "type": "other"}
+{"en": "pepstatin a", "zh": "胃酶抑素A", "type": "drug"}
+{"en": "percutaneous liver biopsy", "zh": "经皮肝穿刺活检", "type": "other"}
+{"en": "performance measure", "zh": "绩效指标", "type": "statistical"}
+{"en": "periodontal disease", "zh": "牙周病", "type": "disease"}
+{"en": "periodontal diseases", "zh": "牙周病", "type": "disease"}
+{"en": "periodontal health", "zh": "牙周健康", "type": "other"}
+{"en": "periodontal inflammation", "zh": "牙周炎症", "type": "disease"}
+{"en": "periodontal pathogens", "zh": "牙周致病菌", "type": "other"}
+{"en": "periodontal tissue", "zh": "牙周组织", "type": "anatomy"}
+{"en": "periodontitis", "zh": "牙周炎", "type": "disease"}
+{"en": "peripheral blood", "zh": "外周血", "type": "anatomy"}
+{"en": "peripheral circulation", "zh": "外周循环", "type": "anatomy"}
+{"en": "periprosthetic joint infection", "zh": "假体周围关节感染", "type": "disease"}
+{"en": "peritoneal dialysis", "zh": "腹膜透析", "type": "other"}
+{"en": "peritoneal macrophage", "zh": "腹腔巨噬细胞", "type": "anatomy"}
+{"en": "persistent itp", "zh": "持续性免疫性血小板减少症", "type": "disease"}
+{"en": "person-centered treatment", "zh": "以人为本的治疗", "type": "other"}
+{"en": "personal protective equipment", "zh": "个人防护装备", "type": "other"}
+{"en": "personality disorder", "zh": "人格障碍", "type": "disease"}
+{"en": "personality disorders", "zh": "人格障碍", "type": "disease"}
+{"en": "personality trait", "zh": "人格特质", "type": "other"}
+{"en": "pet membrane", "zh": "PET膜", "type": "other"}
+{"en": "pha", "zh": "植物血凝素", "type": "other"}
+{"en": "phagocytosis", "zh": "吞噬作用", "type": "other"}
+{"en": "phalloidin", "zh": "鬼笔环肽", "type": "other"}
+{"en": "pharmaceutical sciences", "zh": "药学", "type": "other"}
+{"en": "pharmacodynamics", "zh": "药效学", "type": "other"}
+{"en": "pharmacokinetics", "zh": "药代动力学", "type": "other"}
+{"en": "pharyngeal swab", "zh": "咽拭子", "type": "anatomy"}
+{"en": "phase i safety trial", "zh": "I期安全性试验", "type": "statistical"}
+{"en": "phase i trial", "zh": "I期临床试验", "type": "statistical"}
+{"en": "phase iii trial", "zh": "III期临床试验", "type": "statistical"}
+{"en": "phased array catheters", "zh": "相控阵导管", "type": "other"}
+{"en": "phenotyping panel", "zh": "表型分析专家组", "type": "other"}
+{"en": "phorbol 12-myristate 13-acetate", "zh": "佛波醇12-肉豆蔻酸酯13-乙酸酯", "type": "drug"}
+{"en": "phorbol myristate acetate", "zh": "佛波醇肉豆蔻酸酯乙酸酯", "type": "drug"}
+{"en": "phylogenetic analysis", "zh": "系统发育分析", "type": "statistical"}
+{"en": "phylogenetic network analysis", "zh": "系统发育网络分析", "type": "statistical"}
+{"en": "phylogenetic tree", "zh": "系统发育树", "type": "statistical"}
+{"en": "phylogeny", "zh": "系统发育", "type": "other"}
+{"en": "physician orders for life-sustaining treatment", "zh": "维持生命治疗医嘱", "type": "other"}
+{"en": "phytohemagglutinin", "zh": "植物血凝素", "type": "drug"}
+{"en": "pixel", "zh": "像素", "type": "other"}
+{"en": "pixel characteristic", "zh": "像素特征", "type": "statistical"}
+{"en": "placebo", "zh": "安慰剂", "type": "other"}
+{"en": "placebo-controlled", "zh": "安慰剂对照", "type": "statistical"}
+{"en": "plaque", "zh": "斑块", "type": "disease"}
+{"en": "plaque composition", "zh": "斑块成分", "type": "other"}
+{"en": "plaque morphology", "zh": "斑块形态学", "type": "disease"}
+{"en": "plaque region", "zh": "斑块区域", "type": "anatomy"}
+{"en": "plaque tissue", "zh": "斑块组织", "type": "anatomy"}
+{"en": "plasma", "zh": "血浆", "type": "anatomy"}
+{"en": "plasma membrane", "zh": "质膜", "type": "anatomy"}
+{"en": "platelet", "zh": "血小板", "type": "anatomy"}
+{"en": "platelet count", "zh": "血小板计数", "type": "statistical"}
+{"en": "platelet function", "zh": "血小板功能", "type": "other"}
+{"en": "platelet production", "zh": "血小板生成", "type": "other"}
+{"en": "platelet transfusion", "zh": "血小板输注", "type": "other"}
+{"en": "platelets", "zh": "血小板", "type": "anatomy"}
+{"en": "pleura", "zh": "胸膜", "type": "anatomy"}
+{"en": "plug-in type software", "zh": "插件式软件", "type": "other"}
+{"en": "pma", "zh": "佛波酯", "type": "drug"}
+{"en": "pmsf", "zh": "苯甲基磺酰氟", "type": "drug"}
+{"en": "pneumonia", "zh": "肺炎", "type": "disease"}
+{"en": "pneumonia of unknown etiology", "zh": "不明原因肺炎", "type": "disease"}
+{"en": "podosome", "zh": "足体", "type": "anatomy"}
+{"en": "polyacrylamide gel electrophoresis", "zh": "聚丙烯酰胺凝胶电泳", "type": "other"}
+{"en": "polyfunctional cd4+ t cell", "zh": "多功能CD4+ T细胞", "type": "anatomy"}
+{"en": "polyfunctional cell", "zh": "多功能细胞", "type": "other"}
+{"en": "polyfunctional response", "zh": "多功能免疫应答", "type": "other"}
+{"en": "polymorphism", "zh": "多态性", "type": "gene"}
+{"en": "polyprotein", "zh": "多聚蛋白", "type": "protein"}
+{"en": "polyspike and waves", "zh": "多棘慢波", "type": "other"}
+{"en": "polyunsaturated fatty acid", "zh": "多不饱和脂肪酸", "type": "other"}
+{"en": "population pharmacokinetics", "zh": "群体药代动力学", "type": "other"}
+{"en": "population size", "zh": "种群大小", "type": "statistical"}
+{"en": "porphyromonas gingivalis", "zh": "牙龈卟啉单胞菌", "type": "other"}
+{"en": "portal space", "zh": "汇管区", "type": "anatomy"}
+{"en": "positive correlation", "zh": "正相关", "type": "statistical"}
+{"en": "positive predictive value", "zh": "阳性预测值", "type": "statistical"}
+{"en": "post hoc tukey’s planned comparison tests", "zh": "事后图基计划比较检验", "type": "statistical"}
+{"en": "post-marketing retrospective study", "zh": "上市后回顾性研究", "type": "other"}
+{"en": "posterior acoustic shadow region", "zh": "后方声影区", "type": "other"}
+{"en": "potato", "zh": "马铃薯", "type": "other"}
+{"en": "poultry", "zh": "禽肉", "type": "other"}
+{"en": "ppv", "zh": "阳性预测值", "type": "statistical"}
+{"en": "pre-amplification pcr", "zh": "预扩增PCR", "type": "other"}
+{"en": "preamplification", "zh": "预扩增", "type": "other"}
+{"en": "precision medicine", "zh": "精准医学", "type": "other"}
+{"en": "preclinical type 1 diabetes", "zh": "临床前1型糖尿病", "type": "disease"}
+{"en": "prediction model", "zh": "预测模型", "type": "statistical"}
+{"en": "predictive inference", "zh": "预测推断", "type": "statistical"}
+{"en": "predictive medicine", "zh": "预测医学", "type": "other"}
+{"en": "prednisolone", "zh": "泼尼松龙", "type": "drug"}
+{"en": "prefrontal", "zh": "前额叶", "type": "anatomy"}
+{"en": "prefrontal networks", "zh": "前额叶网络", "type": "anatomy"}
+{"en": "prenatal period", "zh": "产前时期", "type": "other"}
+{"en": "prevalence", "zh": "患病率", "type": "statistical"}
+{"en": "preventive care", "zh": "预防性照护", "type": "other"}
+{"en": "primary antibody", "zh": "一抗", "type": "protein"}
+{"en": "primary breast cancer", "zh": "原发性乳腺癌", "type": "disease"}
+{"en": "primary chronic immune thrombocytopenia", "zh": "原发性慢性免疫性血小板减少症", "type": "disease"}
+{"en": "primary immune thrombocytopenia", "zh": "原发性免疫性血小板减少症", "type": "disease"}
+{"en": "primary prevention", "zh": "一级预防", "type": "other"}
+{"en": "primary tumor", "zh": "原发肿瘤", "type": "disease"}
+{"en": "primary tumor mass", "zh": "原发肿瘤质量", "type": "other"}
+{"en": "primary tumor volume", "zh": "原发肿瘤体积", "type": "other"}
+{"en": "principal component analysis", "zh": "主成分分析", "type": "statistical"}
+{"en": "prior lines of therapy", "zh": "既往治疗线数", "type": "other"}
+{"en": "prior lines of treatment", "zh": "既往治疗线数", "type": "other"}
+{"en": "pro", "zh": "患者报告结局", "type": "other"}
+{"en": "pro-inflammatory", "zh": "促炎", "type": "other"}
+{"en": "pro-inflammatory cell", "zh": "促炎细胞", "type": "other"}
+{"en": "pro-inflammatory cytokine", "zh": "促炎细胞因子", "type": "protein"}
+{"en": "pro-inflammatory phenotype", "zh": "促炎表型", "type": "other"}
+{"en": "probe", "zh": "探头", "type": "other"}
+{"en": "problem behavior", "zh": "问题行为", "type": "other"}
+{"en": "processed meat", "zh": "加工肉类", "type": "other"}
+{"en": "processed meat product", "zh": "加工肉制品", "type": "other"}
+{"en": "procollagen type iii", "zh": "III型前胶原", "type": "protein"}
+{"en": "prodrug", "zh": "前药", "type": "other"}
+{"en": "prognosis", "zh": "预后", "type": "other"}
+{"en": "prognostic information", "zh": "预后信息", "type": "other"}
+{"en": "prognostic model", "zh": "预后模型", "type": "statistical"}
+{"en": "progressive hiv disease", "zh": "进展期HIV疾病", "type": "disease"}
+{"en": "progressive myoclonus epilepsy", "zh": "进行性肌阵挛癫痫", "type": "disease"}
+{"en": "proinflammatory profile", "zh": "促炎特征", "type": "other"}
+{"en": "proliferation", "zh": "增殖", "type": "other"}
+{"en": "proliferative diabetic retinopathy", "zh": "增殖性糖尿病视网膜病变", "type": "disease"}
+{"en": "prophylaxis", "zh": "预防", "type": "other"}
+{"en": "propranolol", "zh": "普萘洛尔", "type": "drug"}
+{"en": "prospective audits", "zh": "前瞻性审计", "type": "statistical"}
+{"en": "prospective cohort study", "zh": "前瞻性队列研究", "type": "statistical"}
+{"en": "prospective studies", "zh": "前瞻性研究", "type": "statistical"}
+{"en": "prostaglandin", "zh": "前列腺素", "type": "other"}
+{"en": "prostaglandin e2", "zh": "前列腺素E2", "type": "drug"}
+{"en": "prostate cancer", "zh": "前列腺癌", "type": "disease"}
+{"en": "protease", "zh": "蛋白酶", "type": "protein"}
+{"en": "protective effect", "zh": "保护作用", "type": "statistical"}
+{"en": "protective immunity", "zh": "保护性免疫", "type": "other"}
+{"en": "protein", "zh": "蛋白质", "type": "protein"}
+{"en": "proteinase 3", "zh": "蛋白酶3", "type": "protein"}
+{"en": "proteolytic degradation", "zh": "蛋白水解降解", "type": "other"}
+{"en": "proteolytic elimination", "zh": "蛋白水解清除", "type": "other"}
+{"en": "proteolytic enzyme", "zh": "蛋白水解酶", "type": "protein"}
+{"en": "proximal origin", "zh": "近端起源", "type": "other"}
+{"en": "psychiatric adverse events", "zh": "精神类不良事件", "type": "disease"}
+{"en": "psychiatric comorbidity", "zh": "精神共病", "type": "disease"}
+{"en": "psychiatric diagnoses", "zh": "精神科诊断", "type": "disease"}
+{"en": "psychiatric event", "zh": "精神科事件", "type": "other"}
+{"en": "psychiatric feature", "zh": "精神特征", "type": "disease"}
+{"en": "psychiatric inpatient", "zh": "精神科住院患者", "type": "other"}
+{"en": "psychiatric phenotype", "zh": "精神表型", "type": "other"}
+{"en": "psychiatric side effect", "zh": "精神科副作用", "type": "other"}
+{"en": "psychiatric side effects", "zh": "精神类副作用", "type": "disease"}
+{"en": "psychiatric symptom", "zh": "精神症状", "type": "other"}
+{"en": "psychiatry", "zh": "精神病学", "type": "other"}
+{"en": "psycho neuro endocrinology", "zh": "心理神经内分泌学", "type": "other"}
+{"en": "psychologic support", "zh": "心理支持", "type": "other"}
+{"en": "psychological comorbidity", "zh": "心理共病", "type": "disease"}
+{"en": "psychology", "zh": "心理学", "type": "other"}
+{"en": "psychometric characteristics", "zh": "心理测量学特征", "type": "statistical"}
+{"en": "psychopathology", "zh": "精神病理学", "type": "disease"}
+{"en": "psychosocial complications", "zh": "心理社会并发症", "type": "disease"}
+{"en": "psychosocial issues", "zh": "心理社会问题", "type": "other"}
+{"en": "psychosocial outcome", "zh": "心理社会结局", "type": "other"}
+{"en": "psychosocial prognosis", "zh": "心理社会预后", "type": "other"}
+{"en": "psychotropic", "zh": "精神药物", "type": "drug"}
+{"en": "psychotropic effect", "zh": "精神药物效应", "type": "other"}
+{"en": "public health emergency of international concern", "zh": "国际关注的突发公共卫生事件", "type": "other"}
+{"en": "public health measure", "zh": "公共卫生措施", "type": "other"}
+{"en": "public policy", "zh": "公共政策", "type": "other"}
+{"en": "public reporting", "zh": "公开报告", "type": "other"}
+{"en": "pufa", "zh": "多不饱和脂肪酸", "type": "other"}
+{"en": "pullback system", "zh": "回撤系统", "type": "other"}
+{"en": "pulmonary medicine", "zh": "呼吸医学", "type": "other"}
+{"en": "pulmonary support", "zh": "肺支持", "type": "other"}
+{"en": "pulmonary surfactant", "zh": "肺表面活性物质", "type": "other"}
+{"en": "pulmonary tb", "zh": "肺结核", "type": "disease"}
+{"en": "putamen", "zh": "壳核", "type": "anatomy"}
+{"en": "qip", "zh": "质量激励计划", "type": "other"}
+{"en": "qol", "zh": "生活质量", "type": "statistical"}
+{"en": "qt interval prolongation", "zh": "QT间期延长", "type": "disease"}
+{"en": "qualitative data", "zh": "定性数据", "type": "statistical"}
+{"en": "quality improvement", "zh": "质量改进", "type": "other"}
+{"en": "quality incentive program", "zh": "质量激励计划", "type": "other"}
+{"en": "quality measure", "zh": "质量指标", "type": "statistical"}
+{"en": "quality of dying", "zh": "死亡质量", "type": "other"}
+{"en": "quality of life", "zh": "生活质量", "type": "other"}
+{"en": "quantiferon tb gold in-tube interferon gamma release assay", "zh": "QuantiFERON-TB Gold In-Tube γ-干扰素释放试验", "type": "other"}
+{"en": "quantitative morphology", "zh": "定量形态学", "type": "other"}
+{"en": "quarantine", "zh": "检疫", "type": "other"}
+{"en": "quercetin-3-o-glucuronide", "zh": "槲皮素-3-O-葡萄糖醛酸苷", "type": "drug"}
+{"en": "r-wave", "zh": "R波", "type": "other"}
+{"en": "r5 hiv virus", "zh": "R5型HIV病毒", "type": "disease"}
+{"en": "radial basis function", "zh": "径向基函数", "type": "statistical"}
+{"en": "radial basis function kernel", "zh": "径向基函数核", "type": "statistical"}
+{"en": "radio frequency", "zh": "射频", "type": "other"}
+{"en": "radio frequency signal", "zh": "射频信号", "type": "other"}
+{"en": "radiofrequency data analysis", "zh": "射频数据分析", "type": "other"}
+{"en": "radiofrequency intravascular ultrasound signals", "zh": "射频血管内超声信号", "type": "other"}
+{"en": "raise trial", "zh": "RAISE试验", "type": "other"}
+{"en": "random error term", "zh": "随机误差项", "type": "statistical"}
+{"en": "random forest", "zh": "随机森林", "type": "statistical"}
+{"en": "randomised controlled trial", "zh": "随机对照试验", "type": "statistical"}
+{"en": "randomised phase 3 study", "zh": "随机III期研究", "type": "statistical"}
+{"en": "randomized clinical trial", "zh": "随机临床试验", "type": "statistical"}
+{"en": "randomized controlled trial", "zh": "随机对照试验", "type": "statistical"}
+{"en": "rank", "zh": "核因子κB受体活化因子", "type": "protein"}
+{"en": "rank ligand", "zh": "RANK配体", "type": "protein"}
+{"en": "rankl/opg ratio", "zh": "RANKL/OPG比值", "type": "statistical"}
+{"en": "rapid communication", "zh": "快速通讯", "type": "other"}
+{"en": "rapid diagnostic kits", "zh": "快速诊断试剂盒", "type": "other"}
+{"en": "rapid immunoassay", "zh": "快速免疫测定", "type": "other"}
+{"en": "rbd", "zh": "受体结合域", "type": "protein"}
+{"en": "rbf", "zh": "径向基函数", "type": "statistical"}
+{"en": "rbf kernel", "zh": "径向基核函数", "type": "statistical"}
+{"en": "rcn", "zh": "相对拷贝数", "type": "statistical"}
+{"en": "rdrp", "zh": "RNA依赖性RNA聚合酶", "type": "protein"}
+{"en": "reactivation", "zh": "再激活", "type": "disease"}
+{"en": "reactive oxygen species", "zh": "活性氧", "type": "other"}
+{"en": "real-life experience", "zh": "真实世界经验", "type": "statistical"}
+{"en": "real-time reverse transcriptase-polymerase chain reaction", "zh": "实时逆转录聚合酶链反应", "type": "other"}
+{"en": "real-time rt-pcr", "zh": "实时逆转录聚合酶链反应", "type": "other"}
+{"en": "real-world experience", "zh": "真实世界经验", "type": "other"}
+{"en": "recall response", "zh": "回忆反应", "type": "other"}
+{"en": "receiver operating characteristic curve", "zh": "受试者工作特征曲线", "type": "statistical"}
+{"en": "receptor", "zh": "受体", "type": "protein"}
+{"en": "receptor activator of nfκb ligand", "zh": "核因子κB受体活化因子配体", "type": "protein"}
+{"en": "receptor binding", "zh": "受体结合", "type": "other"}
+{"en": "receptor-binding domain", "zh": "受体结合域", "type": "protein"}
+{"en": "reckless driving", "zh": "危险驾驶", "type": "other"}
+{"en": "recombinant human elastase", "zh": "重组人弹性蛋白酶", "type": "protein"}
+{"en": "recombinant human neutrophil elastase", "zh": "重组人中性粒细胞弹性蛋白酶", "type": "protein"}
+{"en": "recombinant human osteoprotegerin", "zh": "重组人骨保护素", "type": "protein"}
+{"en": "recombinant neutrophil elastase", "zh": "重组中性粒细胞弹性蛋白酶", "type": "protein"}
+{"en": "recombinant protein", "zh": "重组蛋白", "type": "protein"}
+{"en": "recreational drug use", "zh": "娱乐性药物使用", "type": "other"}
+{"en": "reducing condition", "zh": "还原条件", "type": "other"}
+{"en": "reference gene", "zh": "参考基因", "type": "gene"}
+{"en": "reflection impulsivity", "zh": "反思冲动性", "type": "other"}
+{"en": "refractory chronic immune thrombocytopenia", "zh": "难治性慢性免疫性血小板减少症", "type": "disease"}
+{"en": "refractory immune thrombocytopenia", "zh": "难治性免疫性血小板减少症", "type": "disease"}
+{"en": "regression analysis", "zh": "回归分析", "type": "statistical"}
+{"en": "regression coefficient", "zh": "回归系数", "type": "statistical"}
+{"en": "regression line", "zh": "回归线", "type": "statistical"}
+{"en": "regulatory cell", "zh": "调节性细胞", "type": "other"}
+{"en": "reimbursement models", "zh": "报销模式", "type": "other"}
+{"en": "relapse", "zh": "复发", "type": "disease"}
+{"en": "relapse rate", "zh": "复发率", "type": "statistical"}
+{"en": "relative copy number", "zh": "相对拷贝数", "type": "statistical"}
+{"en": "relative import risk", "zh": "相对输入风险", "type": "statistical"}
+{"en": "relative operating characteristic curve", "zh": "相对操作特性曲线", "type": "statistical"}
+{"en": "remdesivir", "zh": "瑞德西韦", "type": "drug"}
+{"en": "remission", "zh": "缓解", "type": "disease"}
+{"en": "renal physicians association", "zh": "肾脏医师协会", "type": "other"}
+{"en": "renal replacement therapy", "zh": "肾脏替代治疗", "type": "other"}
+{"en": "renal supply chains", "zh": "肾脏医疗供应链", "type": "other"}
+{"en": "renin-angiotensin-aldosterone system", "zh": "肾素-血管紧张素-醛固酮系统", "type": "other"}
+{"en": "replicase gene", "zh": "复制酶基因", "type": "gene"}
+{"en": "replicase transcriptase complex", "zh": "复制转录复合体", "type": "protein"}
+{"en": "replication", "zh": "复制", "type": "other"}
+{"en": "rescue therapy", "zh": "挽救治疗", "type": "other"}
+{"en": "research ethics board", "zh": "研究伦理审查委员会", "type": "other"}
+{"en": "research ethics committee", "zh": "研究伦理委员会", "type": "other"}
+{"en": "resource constraint settings", "zh": "资源受限环境", "type": "other"}
+{"en": "respiratory failure", "zh": "呼吸衰竭", "type": "disease"}
+{"en": "respiratory microbiome", "zh": "呼吸道微生物组", "type": "other"}
+{"en": "respiratory route of transmission", "zh": "呼吸道传播途径", "type": "other"}
+{"en": "respiratory support", "zh": "呼吸支持", "type": "other"}
+{"en": "respiratory system", "zh": "呼吸系统", "type": "anatomy"}
+{"en": "respiratory virus", "zh": "呼吸道病毒", "type": "other"}
+{"en": "respiratory viruses", "zh": "呼吸道病毒", "type": "other"}
+{"en": "response duration", "zh": "缓解持续时间", "type": "statistical"}
+{"en": "response impulsivity", "zh": "反应冲动性", "type": "other"}
+{"en": "response inhibition", "zh": "反应抑制", "type": "other"}
+{"en": "response rate", "zh": "缓解率", "type": "statistical"}
+{"en": "restraint stress", "zh": "束缚应激", "type": "other"}
+{"en": "retinol", "zh": "视黄醇", "type": "other"}
+{"en": "retrospective epidemiological study", "zh": "回顾性流行病学研究", "type": "statistical"}
+{"en": "retrospective study", "zh": "回顾性研究", "type": "other"}
+{"en": "reverse transcription-polymerase chain reaction", "zh": "逆转录聚合酶链反应", "type": "other"}
+{"en": "rheumatic diseases", "zh": "风湿性疾病", "type": "disease"}
+{"en": "rheumatoid arthritis", "zh": "类风湿关节炎", "type": "disease"}
+{"en": "rhinovirus", "zh": "鼻病毒", "type": "other"}
+{"en": "rhinoviruses", "zh": "鼻病毒", "type": "other"}
+{"en": "risk factor", "zh": "危险因素", "type": "statistical"}
+{"en": "risk stratification algorithm", "zh": "风险分层算法", "type": "statistical"}
+{"en": "risk-taking behavior", "zh": "冒险行为", "type": "other"}
+{"en": "rituximab", "zh": "利妥昔单抗", "type": "drug"}
+{"en": "rna", "zh": "核糖核酸", "type": "other"}
+{"en": "rna interference", "zh": "RNA干扰", "type": "other"}
+{"en": "rna virus", "zh": "RNA病毒", "type": "disease"}
+{"en": "rna-based strategy", "zh": "基于RNA的策略", "type": "other"}
+{"en": "rna-dependent rna polymerase", "zh": "RNA依赖性RNA聚合酶", "type": "protein"}
+{"en": "rneasy mini kit", "zh": "RNeasy Mini试剂盒", "type": "other"}
+{"en": "roc curves", "zh": "ROC曲线", "type": "statistical"}
+{"en": "roi", "zh": "感兴趣区域", "type": "anatomy"}
+{"en": "root vegetables", "zh": "根茎类蔬菜", "type": "other"}
+{"en": "ros", "zh": "活性氧", "type": "other"}
+{"en": "roundness", "zh": "圆度", "type": "statistical"}
+{"en": "route of transmission", "zh": "传播途径", "type": "other"}
+{"en": "routes of infection", "zh": "感染途径", "type": "other"}
+{"en": "rpmi 1640 medium", "zh": "RPMI 1640培养基", "type": "other"}
+{"en": "rpmi1640 medium", "zh": "RPMI1640培养基", "type": "other"}
+{"en": "rt-pcr", "zh": "逆转录聚合酶链反应", "type": "other"}
+{"en": "run-length", "zh": "游程长度", "type": "other"}
+{"en": "rv1733c", "zh": "Rv1733c", "type": "protein"}
+{"en": "rv1737c", "zh": "Rv1737c", "type": "protein"}
+{"en": "rv2029", "zh": "Rv2029", "type": "protein"}
+{"en": "rv2628", "zh": "Rv2628", "type": "protein"}
+{"en": "s protein", "zh": "S蛋白", "type": "protein"}
+{"en": "s-protein", "zh": "S蛋白", "type": "protein"}
+{"en": "s.d.", "zh": "标准差", "type": "statistical"}
+{"en": "s1 subunit", "zh": "S1亚基", "type": "protein"}
+{"en": "safety", "zh": "安全性", "type": "statistical"}
+{"en": "safety profile", "zh": "安全性特征", "type": "other"}
+{"en": "sample size", "zh": "样本量", "type": "statistical"}
+{"en": "sars", "zh": "严重急性呼吸综合征", "type": "disease"}
+{"en": "sars coronavirus", "zh": "SARS冠状病毒", "type": "other"}
+{"en": "sars epidemic", "zh": "SARS流行", "type": "disease"}
+{"en": "sars vaccine", "zh": "SARS疫苗", "type": "drug"}
+{"en": "sars-cov", "zh": "严重急性呼吸综合征冠状病毒", "type": "other"}
+{"en": "sars-cov receptor-binding domain", "zh": "SARS-CoV受体结合域", "type": "protein"}
+{"en": "sars-cov-2 mrna-1273 vaccine", "zh": "SARS-CoV-2 mRNA-1273疫苗", "type": "drug"}
+{"en": "sars-cov-2 protein rp3 np", "zh": "SARS-CoV-2 RP3 NP蛋白", "type": "protein"}
+{"en": "sars-cov-2-related coronavirus", "zh": "SARS-CoV-2相关冠状病毒", "type": "other"}
+{"en": "sb497115", "zh": "SB497115", "type": "drug"}
+{"en": "scaled conjugate gradient back-propagation algorithm", "zh": "缩放共轭梯度反向传播算法", "type": "statistical"}
+{"en": "scattered crossover", "zh": "分散交叉", "type": "other"}
+{"en": "schizophrenia", "zh": "精神分裂症", "type": "disease"}
+{"en": "schizophrenia spectrum disorder", "zh": "精神分裂症谱系障碍", "type": "disease"}
+{"en": "school of public health", "zh": "公共卫生学院", "type": "other"}
+{"en": "scoring system", "zh": "评分系统", "type": "other"}
+{"en": "scramble control", "zh": "乱序对照", "type": "other"}
+{"en": "scramble control sequence", "zh": "乱序对照序列", "type": "other"}
+{"en": "sds", "zh": "十二烷基硫酸钠", "type": "other"}
+{"en": "sds-page", "zh": "十二烷基硫酸钠-聚丙烯酰胺凝胶电泳", "type": "other"}
+{"en": "second generation beta-blocker", "zh": "第二代β-受体阻滞剂", "type": "drug"}
+{"en": "second line therapy", "zh": "二线治疗", "type": "other"}
+{"en": "second order statistics", "zh": "二阶统计量", "type": "statistical"}
+{"en": "second-line therapy", "zh": "二线治疗", "type": "other"}
+{"en": "secondary antibody", "zh": "二抗", "type": "protein"}
+{"en": "seizure", "zh": "癫痫发作", "type": "disease"}
+{"en": "seizure characteristic", "zh": "发作特征", "type": "other"}
+{"en": "seizure control", "zh": "癫痫发作控制", "type": "other"}
+{"en": "seizure frequency", "zh": "发作频率", "type": "other"}
+{"en": "seizure susceptibility", "zh": "癫痫易感性", "type": "disease"}
+{"en": "selection function", "zh": "选择函数", "type": "other"}
+{"en": "selenium", "zh": "硒", "type": "other"}
+{"en": "sen", "zh": "灵敏度", "type": "statistical"}
+{"en": "sensitivity", "zh": "灵敏度", "type": "statistical"}
+{"en": "sequence similarity", "zh": "序列相似性", "type": "statistical"}
+{"en": "serine protease", "zh": "丝氨酸蛋白酶", "type": "protein"}
+{"en": "serine protease htra1", "zh": "丝氨酸蛋白酶HtrA1", "type": "protein"}
+{"en": "serious illness", "zh": "重症", "type": "disease"}
+{"en": "serious illness care", "zh": "重症照护", "type": "other"}
+{"en": "serious illness conversations", "zh": "重症沟通", "type": "other"}
+{"en": "serpin", "zh": "丝氨酸蛋白酶抑制剂", "type": "protein"}
+{"en": "serum", "zh": "血清", "type": "anatomy"}
+{"en": "serum biomarker", "zh": "血清生物标志物", "type": "other"}
+{"en": "serum marker", "zh": "血清标志物", "type": "other"}
+{"en": "serum starvation", "zh": "血清饥饿", "type": "other"}
+{"en": "serum type iv collagen", "zh": "血清IV型胶原", "type": "protein"}
+{"en": "serum-starved", "zh": "血清饥饿", "type": "other"}
+{"en": "severe covid-19", "zh": "重症2019冠状病毒病", "type": "disease"}
+{"en": "sfa", "zh": "饱和脂肪酸", "type": "other"}
+{"en": "shadrb2a", "zh": "shADRB2a", "type": "gene"}
+{"en": "shadrb2b", "zh": "shADRB2b", "type": "gene"}
+{"en": "shared decision making", "zh": "共同决策", "type": "other"}
+{"en": "shared decision-making", "zh": "共同决策", "type": "other"}
+{"en": "shoplifting", "zh": "入店行窃", "type": "other"}
+{"en": "shrna", "zh": "短发夹RNA", "type": "other"}
+{"en": "signal sequence", "zh": "信号序列", "type": "other"}
+{"en": "signaling", "zh": "信号传导", "type": "other"}
+{"en": "significant fibrosis", "zh": "显著纤维化", "type": "disease"}
+{"en": "single cell lysis solution", "zh": "单细胞裂解液", "type": "other"}
+{"en": "single cell stop solution", "zh": "单细胞终止液", "type": "other"}
+{"en": "single cell-to-ct kit", "zh": "Single Cell-to-CT试剂盒", "type": "other"}
+{"en": "single classifier", "zh": "单一分类器", "type": "statistical"}
+{"en": "single-center study", "zh": "单中心研究", "type": "statistical"}
+{"en": "sirna", "zh": "小干扰RNA", "type": "gene"}
+{"en": "skeletal aging", "zh": "骨骼衰老", "type": "other"}
+{"en": "skewness", "zh": "偏度", "type": "statistical"}
+{"en": "skin lesion", "zh": "皮肤病变", "type": "disease"}
+{"en": "skin rash", "zh": "皮疹", "type": "other"}
+{"en": "sleep fragmentation", "zh": "睡眠片段化", "type": "other"}
+{"en": "sleep restriction", "zh": "睡眠限制", "type": "other"}
+{"en": "snail", "zh": "SNAIL蛋白", "type": "protein"}
+{"en": "social adjustment", "zh": "社会适应", "type": "other"}
+{"en": "social distancing", "zh": "社交距离", "type": "other"}
+{"en": "social isolation", "zh": "社会隔离", "type": "other"}
+{"en": "social outcome", "zh": "社会结局", "type": "other"}
+{"en": "social prognosis", "zh": "社会预后", "type": "other"}
+{"en": "social stress", "zh": "社会应激", "type": "other"}
+{"en": "social worker", "zh": "社会工作者", "type": "other"}
+{"en": "sodium valproate", "zh": "丙戊酸钠", "type": "drug"}
+{"en": "soft plaque", "zh": "软斑块", "type": "disease"}
+{"en": "soft tissue", "zh": "软组织", "type": "anatomy"}
+{"en": "solidarity trial", "zh": "团结试验", "type": "statistical"}
+{"en": "soluble human ace2", "zh": "可溶性人血管紧张素转化酶2", "type": "protein"}
+{"en": "somatic adverse effect", "zh": "躯体不良反应", "type": "other"}
+{"en": "somatic adverse event", "zh": "躯体不良事件", "type": "other"}
+{"en": "sonoclot", "zh": "Sonoclot凝血分析仪", "type": "other"}
+{"en": "sonoclot signature", "zh": "Sonoclot凝血特征图", "type": "other"}
+{"en": "sore throat", "zh": "咽痛", "type": "disease"}
+{"en": "source of infection", "zh": "感染源", "type": "disease"}
+{"en": "spe", "zh": "特异度", "type": "statistical"}
+{"en": "speckle noise", "zh": "斑点噪声", "type": "other"}
+{"en": "spectral algorithms", "zh": "频谱算法", "type": "statistical"}
+{"en": "spike glycoprotein", "zh": "刺突糖蛋白", "type": "protein"}
+{"en": "spike protein", "zh": "刺突蛋白", "type": "protein"}
+{"en": "spiritual distress", "zh": "精神痛苦", "type": "other"}
+{"en": "splenectomy", "zh": "脾切除术", "type": "other"}
+{"en": "split function", "zh": "分裂函数", "type": "statistical"}
+{"en": "spontaneous metastasis", "zh": "自发性转移", "type": "disease"}
+{"en": "spss statistics", "zh": "SPSS统计软件", "type": "other"}
+{"en": "squared values", "zh": "平方值", "type": "statistical"}
+{"en": "standard curve", "zh": "标准曲线", "type": "statistical"}
+{"en": "standard deviation", "zh": "标准差", "type": "statistical"}
+{"en": "standard error", "zh": "标准误", "type": "statistical"}
+{"en": "statin", "zh": "他汀类药物", "type": "drug"}
+{"en": "statistical analysis", "zh": "统计分析", "type": "statistical"}
+{"en": "statistical computing", "zh": "统计计算", "type": "statistical"}
+{"en": "statistical modeling", "zh": "统计建模", "type": "statistical"}
+{"en": "statistical significance", "zh": "统计学显著性", "type": "statistical"}
+{"en": "statistically significant difference", "zh": "统计学显著差异", "type": "statistical"}
+{"en": "steatosis", "zh": "脂肪变性", "type": "disease"}
+{"en": "stem cell transplant", "zh": "干细胞移植", "type": "other"}
+{"en": "sterile granuloma", "zh": "无菌性肉芽肿", "type": "anatomy"}
+{"en": "steroid", "zh": "类固醇", "type": "drug"}
+{"en": "steroid resistance", "zh": "类固醇抵抗", "type": "other"}
+{"en": "steroid-resistant itp", "zh": "激素耐药型免疫性血小板减少症", "type": "disease"}
+{"en": "steroids", "zh": "类固醇", "type": "drug"}
+{"en": "stimulation buffer", "zh": "刺激缓冲液", "type": "other"}
+{"en": "stochastic uniform", "zh": "随机均匀选择", "type": "other"}
+{"en": "stool sample", "zh": "粪便样本", "type": "anatomy"}
+{"en": "strain", "zh": "毒株", "type": "other"}
+{"en": "strand separation", "zh": "链分离", "type": "other"}
+{"en": "stress", "zh": "应激", "type": "other"}
+{"en": "stress hormone", "zh": "应激激素", "type": "other"}
+{"en": "stress responsive signaling", "zh": "应激反应信号通路", "type": "other"}
+{"en": "striatal", "zh": "纹状体", "type": "anatomy"}
+{"en": "striatal networks", "zh": "纹状体网络", "type": "anatomy"}
+{"en": "striato-cortical inhibition", "zh": "纹状体-皮层抑制", "type": "anatomy"}
+{"en": "stroke", "zh": "卒中", "type": "disease"}
+{"en": "stroma cell", "zh": "基质细胞", "type": "anatomy"}
+{"en": "stromal cell", "zh": "基质细胞", "type": "anatomy"}
+{"en": "structural domains", "zh": "结构域", "type": "other"}
+{"en": "structural protein", "zh": "结构蛋白", "type": "protein"}
+{"en": "student’s t-test", "zh": "学生t检验", "type": "statistical"}
+{"en": "sub-bands", "zh": "子带", "type": "other"}
+{"en": "sub-genomic rna", "zh": "亚基因组RNA", "type": "other"}
+{"en": "substance abuse", "zh": "药物滥用", "type": "disease"}
+{"en": "substance use disorder", "zh": "物质使用障碍", "type": "disease"}
+{"en": "subunit vaccine", "zh": "亚单位疫苗", "type": "drug"}
+{"en": "succinyl-l-alanyl-l-alanyl-l-alanine p-nitroanilide", "zh": "琥珀酰-L-丙氨酰-L-丙氨酰-L-丙氨酸对硝基苯胺", "type": "other"}
+{"en": "sucrose", "zh": "蔗糖", "type": "other"}
+{"en": "sudden cardiac death", "zh": "心源性猝死", "type": "disease"}
+{"en": "sudden coronary death", "zh": "冠状动脉性猝死", "type": "disease"}
+{"en": "sum of absolute value", "zh": "绝对值之和", "type": "statistical"}
+{"en": "sunitinib", "zh": "舒尼替尼", "type": "drug"}
+{"en": "supernatant", "zh": "上清液", "type": "other"}
+{"en": "superoxide radical", "zh": "超氧自由基", "type": "other"}
+{"en": "supplemental oxygen", "zh": "补充氧气", "type": "other"}
+{"en": "support vector machine", "zh": "支持向量机", "type": "statistical"}
+{"en": "support vector machine with rbf kernel", "zh": "径向基核支持向量机", "type": "statistical"}
+{"en": "support-vector network", "zh": "支持向量网络", "type": "statistical"}
+{"en": "supportive measures", "zh": "支持性措施", "type": "other"}
+{"en": "supportive periodontal therapy", "zh": "牙周支持治疗", "type": "other"}
+{"en": "surface receptor", "zh": "表面受体", "type": "protein"}
+{"en": "surfactant", "zh": "表面活性物质", "type": "other"}
+{"en": "surfactant protein d", "zh": "肺表面活性蛋白D", "type": "protein"}
+{"en": "surprise question", "zh": "意外问题", "type": "other"}
+{"en": "survival data", "zh": "生存数据", "type": "statistical"}
+{"en": "sustained response", "zh": "持续缓解", "type": "other"}
+{"en": "svm", "zh": "支持向量机", "type": "statistical"}
+{"en": "sympathetic nerve", "zh": "交感神经", "type": "anatomy"}
+{"en": "sympathetic nervous system", "zh": "交感神经系统", "type": "anatomy"}
+{"en": "symptom assessment tools", "zh": "症状评估工具", "type": "other"}
+{"en": "symptom management", "zh": "症状管理", "type": "other"}
+{"en": "symptomatic myoclonus epilepsy", "zh": "症状性肌阵挛癫痫", "type": "disease"}
+{"en": "synergistic effect", "zh": "协同效应", "type": "other"}
+{"en": "synthetic substrate", "zh": "合成底物", "type": "other"}
+{"en": "systematic review", "zh": "系统评价", "type": "statistical"}
+{"en": "systemic circulation", "zh": "体循环", "type": "anatomy"}
+{"en": "systemic lupus erythematosus", "zh": "系统性红斑狼疮", "type": "disease"}
+{"en": "t cell", "zh": "T细胞", "type": "anatomy"}
+{"en": "t cell homeostasis", "zh": "T细胞稳态", "type": "other"}
+{"en": "t cells", "zh": "T细胞", "type": "anatomy"}
+{"en": "t helper 17 cell", "zh": "辅助性T细胞17", "type": "other"}
+{"en": "t-cell mediated immune response", "zh": "T细胞介导的免疫应答", "type": "other"}
+{"en": "t1dm", "zh": "1型糖尿病", "type": "disease"}
+{"en": "t2dm", "zh": "2型糖尿病", "type": "disease"}
+{"en": "tail vein", "zh": "尾静脉", "type": "anatomy"}
+{"en": "taqman gene expression master mix", "zh": "TaqMan基因表达预混液", "type": "other"}
+{"en": "taqman probe", "zh": "TaqMan探针", "type": "other"}
+{"en": "taqman probes", "zh": "TaqMan探针", "type": "other"}
+{"en": "tartrate-resistant acid phosphatase", "zh": "抗酒石酸酸性磷酸酶", "type": "protein"}
+{"en": "tb disease progression", "zh": "结核病进展", "type": "disease"}
+{"en": "tea", "zh": "茶", "type": "other"}
+{"en": "temperament and character inventory", "zh": "气质与性格量表", "type": "other"}
+{"en": "template dna", "zh": "模板DNA", "type": "other"}
+{"en": "temporal lobe epilepsy", "zh": "颞叶癫痫", "type": "disease"}
+{"en": "ten-fold cross validation", "zh": "十折交叉验证", "type": "statistical"}
+{"en": "terminal peptide of procollagen iii", "zh": "III型前胶原末端肽", "type": "protein"}
+{"en": "terminally ill", "zh": "终末期", "type": "other"}
+{"en": "tertiary care hospital", "zh": "三级医院", "type": "other"}
+{"en": "tertiary care institute", "zh": "三级医疗机构", "type": "other"}
+{"en": "test performance evaluation", "zh": "检测性能评估", "type": "statistical"}
+{"en": "test-retest reliability", "zh": "重测信度", "type": "statistical"}
+{"en": "textural feature", "zh": "纹理特征", "type": "other"}
+{"en": "textural features", "zh": "纹理特征", "type": "statistical"}
+{"en": "texture analysis", "zh": "纹理分析", "type": "statistical"}
+{"en": "texture feature", "zh": "纹理特征", "type": "statistical"}
+{"en": "texture image segmentation", "zh": "纹理图像分割", "type": "other"}
+{"en": "texture information", "zh": "纹理信息", "type": "other"}
+{"en": "texture spectrum method", "zh": "纹理谱方法", "type": "statistical"}
+{"en": "tgfb", "zh": "转化生长因子β", "type": "protein"}
+{"en": "th1 cell", "zh": "Th1细胞", "type": "other"}
+{"en": "th1 clone", "zh": "Th1克隆", "type": "other"}
+{"en": "th17 cell", "zh": "Th17细胞", "type": "other"}
+{"en": "th17 response", "zh": "Th17免疫应答", "type": "other"}
+{"en": "th2 clone", "zh": "Th2克隆", "type": "other"}
+{"en": "thalamocortical connectivity", "zh": "丘脑皮层连接", "type": "anatomy"}
+{"en": "thalamocortical drive", "zh": "丘脑皮层驱动", "type": "anatomy"}
+{"en": "thalamocortical oscillator", "zh": "丘脑皮层振荡器", "type": "anatomy"}
+{"en": "thalamocortical structures", "zh": "丘脑皮层结构", "type": "anatomy"}
+{"en": "therapeutic", "zh": "治疗药物", "type": "drug"}
+{"en": "therapeutic target", "zh": "治疗靶点", "type": "other"}
+{"en": "therapeutics", "zh": "治疗药物", "type": "drug"}
+{"en": "therapy", "zh": "治疗", "type": "other"}
+{"en": "therapy induced iron deficiency", "zh": "治疗诱导的缺铁", "type": "disease"}
+{"en": "threshold value", "zh": "阈值", "type": "statistical"}
+{"en": "thrombocytopenia", "zh": "血小板减少症", "type": "disease"}
+{"en": "thrombopoietin receptor", "zh": "血小板生成素受体", "type": "protein"}
+{"en": "thrombopoietin receptor agonist", "zh": "血小板生成素受体激动剂", "type": "drug"}
+{"en": "thrombopoietin-receptor agonists", "zh": "血小板生成素受体激动剂", "type": "drug"}
+{"en": "thrombosis", "zh": "血栓形成", "type": "disease"}
+{"en": "thrombotic complication", "zh": "血栓性并发症", "type": "disease"}
+{"en": "thrombotic complications", "zh": "血栓并发症", "type": "disease"}
+{"en": "thrombotic lesion", "zh": "血栓性病变", "type": "disease"}
+{"en": "thrombus formation", "zh": "血栓形成", "type": "disease"}
+{"en": "tibia", "zh": "胫骨", "type": "anatomy"}
+{"en": "time domain", "zh": "时域", "type": "other"}
+{"en": "time to clinical improvement", "zh": "临床改善时间", "type": "statistical"}
+{"en": "time varying covariate", "zh": "时变协变量", "type": "statistical"}
+{"en": "tissue", "zh": "组织", "type": "anatomy"}
+{"en": "tissue characterization", "zh": "组织表征", "type": "other"}
+{"en": "tissue destruction", "zh": "组织破坏", "type": "other"}
+{"en": "tissue fluid", "zh": "组织液", "type": "anatomy"}
+{"en": "tissue metalloproteinase inhibitor-1", "zh": "组织金属蛋白酶抑制剂-1", "type": "protein"}
+{"en": "tissue plasticity", "zh": "组织可塑性", "type": "other"}
+{"en": "tnf", "zh": "肿瘤坏死因子", "type": "protein"}
+{"en": "tnf α", "zh": "肿瘤坏死因子α", "type": "protein"}
+{"en": "tnf-α", "zh": "肿瘤坏死因子-α", "type": "protein"}
+{"en": "tolerance", "zh": "容差", "type": "statistical"}
+{"en": "tooth loss", "zh": "牙齿缺失", "type": "disease"}
+{"en": "topiramate", "zh": "托吡酯", "type": "drug"}
+{"en": "topology", "zh": "拓扑结构", "type": "statistical"}
+{"en": "total rna", "zh": "总RNA", "type": "other"}
+{"en": "tpo-ra", "zh": "血小板生成素受体激动剂", "type": "drug"}
+{"en": "trace element", "zh": "微量元素", "type": "other"}
+{"en": "trait impulsivity", "zh": "特质冲动性", "type": "other"}
+{"en": "trance", "zh": "TRANCE", "type": "protein"}
+{"en": "transcript level", "zh": "转录水平", "type": "other"}
+{"en": "transcriptional change", "zh": "转录变化", "type": "other"}
+{"en": "transcriptome", "zh": "转录组", "type": "other"}
+{"en": "transient elastography", "zh": "瞬时弹性成像", "type": "other"}
+{"en": "translational medicine", "zh": "转化医学", "type": "other"}
+{"en": "translational study", "zh": "转化研究", "type": "other"}
+{"en": "transmembrane protein", "zh": "跨膜蛋白", "type": "protein"}
+{"en": "transmission", "zh": "传播", "type": "other"}
+{"en": "transmission dynamics", "zh": "传播动力学", "type": "statistical"}
+{"en": "transwell chamber", "zh": "Transwell小室", "type": "other"}
+{"en": "trap", "zh": "抗酒石酸酸性磷酸酶", "type": "protein"}
+{"en": "trap activity staining", "zh": "TRAP活性染色", "type": "other"}
+{"en": "treatment adherence", "zh": "治疗依从性", "type": "other"}
+{"en": "treatment outcome", "zh": "治疗结局", "type": "other"}
+{"en": "treatment practices", "zh": "治疗实践", "type": "other"}
+{"en": "triaging system", "zh": "分诊系统", "type": "other"}
+{"en": "triple negative breast cancer", "zh": "三阴性乳腺癌", "type": "disease"}
+{"en": "tris-hcl", "zh": "三羟甲基氨基甲烷盐酸盐", "type": "other"}
+{"en": "tris-hcl buffer", "zh": "Tris-HCl缓冲液", "type": "other"}
+{"en": "true negative", "zh": "真阴性", "type": "statistical"}
+{"en": "true positive", "zh": "真阳性", "type": "statistical"}
+{"en": "tuberculosis", "zh": "结核病", "type": "disease"}
+{"en": "tumor architecture", "zh": "肿瘤结构", "type": "other"}
+{"en": "tumor burden", "zh": "肿瘤负荷", "type": "disease"}
+{"en": "tumor cell", "zh": "肿瘤细胞", "type": "other"}
+{"en": "tumor cell invasion", "zh": "肿瘤细胞侵袭", "type": "other"}
+{"en": "tumor cell invasion assay", "zh": "肿瘤细胞侵袭实验", "type": "other"}
+{"en": "tumor cell migration", "zh": "肿瘤细胞迁移", "type": "other"}
+{"en": "tumor cell proliferation", "zh": "肿瘤细胞增殖", "type": "other"}
+{"en": "tumor cell spread", "zh": "肿瘤细胞播散", "type": "other"}
+{"en": "tumor growth", "zh": "肿瘤生长", "type": "other"}
+{"en": "tumor microenvironment", "zh": "肿瘤微环境", "type": "anatomy"}
+{"en": "tumor necrosis factor alpha", "zh": "肿瘤坏死因子α", "type": "protein"}
+{"en": "tumor necrosis factor receptor", "zh": "肿瘤坏死因子受体", "type": "protein"}
+{"en": "tumor necrosis factor α", "zh": "肿瘤坏死因子α", "type": "protein"}
+{"en": "tumor necrosis factor-alpha", "zh": "肿瘤坏死因子-α", "type": "protein"}
+{"en": "tumor necrosis factor-α", "zh": "肿瘤坏死因子-α", "type": "protein"}
+{"en": "tumor stem cell", "zh": "肿瘤干细胞", "type": "other"}
+{"en": "tumor stroma", "zh": "肿瘤基质", "type": "anatomy"}
+{"en": "tumor β2ar knockdown", "zh": "肿瘤β2肾上腺素受体敲低", "type": "other"}
+{"en": "tumour cell dissemination", "zh": "肿瘤细胞播散", "type": "disease"}
+{"en": "tween 20", "zh": "吐温20", "type": "other"}
+{"en": "twist1", "zh": "TWIST1蛋白", "type": "protein"}
+{"en": "two-level dwt", "zh": "二级离散小波变换", "type": "statistical"}
+{"en": "two-tailed p value", "zh": "双尾P值", "type": "statistical"}
+{"en": "two-way anova", "zh": "双因素方差分析", "type": "statistical"}
+{"en": "type 1 diabetes", "zh": "1型糖尿病", "type": "disease"}
+{"en": "type 1 diabetes mellitus", "zh": "1型糖尿病", "type": "disease"}
+{"en": "type 2 diabetes", "zh": "2型糖尿病", "type": "disease"}
+{"en": "type 2 diabetes mellitus", "zh": "2型糖尿病", "type": "disease"}
+{"en": "type 4 collagen", "zh": "IV型胶原", "type": "protein"}
+{"en": "type ii pneumocyte hyperplasia", "zh": "II型肺泡细胞增生", "type": "disease"}
+{"en": "type iv collagen 7s", "zh": "IV型胶原7S", "type": "protein"}
+{"en": "ubiquitin-c promoter", "zh": "泛素C启动子", "type": "gene"}
+{"en": "ultrasonication", "zh": "超声处理", "type": "other"}
+{"en": "ultrasound signal", "zh": "超声信号", "type": "other"}
+{"en": "uniform lbp", "zh": "统一局部二值模式", "type": "other"}
+{"en": "unit distance", "zh": "单位距离", "type": "statistical"}
+{"en": "univariate testing", "zh": "单变量检验", "type": "statistical"}
+{"en": "univariate tests", "zh": "单变量检验", "type": "statistical"}
+{"en": "universal health coverage", "zh": "全民健康覆盖", "type": "other"}
+{"en": "unpaired mann–whitney test", "zh": "非配对曼-惠特尼检验", "type": "statistical"}
+{"en": "unpaired t-tests", "zh": "非配对t检验", "type": "statistical"}
+{"en": "unstable angina", "zh": "不稳定型心绞痛", "type": "disease"}
+{"en": "upper extremities", "zh": "上肢", "type": "anatomy"}
+{"en": "upper-respiratory tract illness", "zh": "上呼吸道疾病", "type": "disease"}
+{"en": "us department of health and human services", "zh": "美国卫生与公众服务部", "type": "other"}
+{"en": "us department of veterans affairs", "zh": "美国退伍军人事务部", "type": "other"}
+{"en": "us renal data system", "zh": "美国肾脏数据系统", "type": "other"}
+{"en": "uv light", "zh": "紫外线", "type": "other"}
+{"en": "uv-inactivated sars coronavirus virion", "zh": "紫外线灭活SARS冠状病毒病毒粒子", "type": "other"}
+{"en": "vaccination", "zh": "疫苗接种", "type": "other"}
+{"en": "vaccine", "zh": "疫苗", "type": "drug"}
+{"en": "vaccine antigen", "zh": "疫苗抗原", "type": "other"}
+{"en": "vaccine candidate", "zh": "候选疫苗", "type": "drug"}
+{"en": "vaccine development", "zh": "疫苗研发", "type": "other"}
+{"en": "vaccine trial", "zh": "疫苗临床试验", "type": "statistical"}
+{"en": "vaccines", "zh": "疫苗", "type": "drug"}
+{"en": "validation", "zh": "验证", "type": "statistical"}
+{"en": "validation study", "zh": "验证研究", "type": "statistical"}
+{"en": "valproate", "zh": "丙戊酸盐", "type": "drug"}
+{"en": "value-based purchasing", "zh": "基于价值的采购", "type": "other"}
+{"en": "variance", "zh": "方差", "type": "statistical"}
+{"en": "variance inflation factor", "zh": "方差膨胀因子", "type": "statistical"}
+{"en": "variant", "zh": "变异株", "type": "disease"}
+{"en": "vascular endothelial growth factor", "zh": "血管内皮生长因子", "type": "protein"}
+{"en": "vascular endothelium", "zh": "血管内皮", "type": "anatomy"}
+{"en": "vascular remodeling", "zh": "血管重塑", "type": "other"}
+{"en": "vascularization", "zh": "血管化", "type": "other"}
+{"en": "vasodilation", "zh": "血管舒张", "type": "other"}
+{"en": "vasodilator peptide", "zh": "血管舒张肽", "type": "protein"}
+{"en": "vdbp", "zh": "维生素D结合蛋白", "type": "protein"}
+{"en": "vdr", "zh": "维生素D受体", "type": "protein"}
+{"en": "vegetable intake", "zh": "蔬菜摄入量", "type": "other"}
+{"en": "vegetables", "zh": "蔬菜", "type": "other"}
+{"en": "vehicle", "zh": "溶剂对照", "type": "other"}
+{"en": "vero cell", "zh": "Vero细胞", "type": "other"}
+{"en": "vertical", "zh": "垂直分量", "type": "other"}
+{"en": "vesicle", "zh": "囊泡", "type": "anatomy"}
+{"en": "vessel lumen", "zh": "血管管腔", "type": "anatomy"}
+{"en": "vessel segmentation", "zh": "血管分割", "type": "other"}
+{"en": "vessel wall", "zh": "血管壁", "type": "anatomy"}
+{"en": "vh images", "zh": "虚拟组织学图像", "type": "other"}
+{"en": "vh-ivus", "zh": "虚拟组织学血管内超声", "type": "other"}
+{"en": "vh-ivus console", "zh": "虚拟组织学血管内超声控制台", "type": "other"}
+{"en": "vimentin", "zh": "波形蛋白", "type": "protein"}
+{"en": "violence", "zh": "暴力行为", "type": "other"}
+{"en": "viral assembly", "zh": "病毒组装", "type": "other"}
+{"en": "viral attachment", "zh": "病毒附着", "type": "other"}
+{"en": "viral burden", "zh": "病毒载量", "type": "statistical"}
+{"en": "viral hepatitis", "zh": "病毒性肝炎", "type": "disease"}
+{"en": "viral load", "zh": "病毒载量", "type": "statistical"}
+{"en": "viral mutation", "zh": "病毒突变", "type": "other"}
+{"en": "viral replication", "zh": "病毒复制", "type": "other"}
+{"en": "viral replication cycle", "zh": "病毒复制周期", "type": "other"}
+{"en": "viral ribonucleic acid", "zh": "病毒核糖核酸", "type": "other"}
+{"en": "viral rna", "zh": "病毒RNA", "type": "other"}
+{"en": "viral rna polymerase", "zh": "病毒RNA聚合酶", "type": "protein"}
+{"en": "viral sequence", "zh": "病毒序列", "type": "other"}
+{"en": "viral structure", "zh": "病毒结构", "type": "other"}
+{"en": "viral vaccine", "zh": "病毒疫苗", "type": "drug"}
+{"en": "viremia", "zh": "病毒血症", "type": "disease"}
+{"en": "virion", "zh": "病毒粒子", "type": "other"}
+{"en": "virtual histology", "zh": "虚拟组织学", "type": "other"}
+{"en": "virtual histology image", "zh": "虚拟组织学图像", "type": "other"}
+{"en": "virtual touch", "zh": "Virtual Touch", "type": "other"}
+{"en": "virulence", "zh": "毒力", "type": "other"}
+{"en": "virus", "zh": "病毒", "type": "other"}
+{"en": "virus shedding", "zh": "病毒排放", "type": "other"}
+{"en": "vision change", "zh": "视力改变", "type": "disease"}
+{"en": "vitamin", "zh": "维生素", "type": "other"}
+{"en": "vitamin c", "zh": "维生素C", "type": "other"}
+{"en": "vitamin d", "zh": "维生素D", "type": "drug"}
+{"en": "vitamin d 25-hydroxylase", "zh": "维生素D 25-羟化酶", "type": "protein"}
+{"en": "vitamin d binding protein", "zh": "维生素D结合蛋白", "type": "protein"}
+{"en": "vitamin d metabolic pathway", "zh": "维生素D代谢通路", "type": "other"}
+{"en": "vitamin d receptor", "zh": "维生素D受体", "type": "protein"}
+{"en": "vitamin e", "zh": "维生素E", "type": "other"}
+{"en": "volumetric abnormality", "zh": "体积异常", "type": "other"}
+{"en": "volumetric virtual histology intravascular ultrasound", "zh": "容积虚拟组织学血管内超声", "type": "other"}
+{"en": "voluntary payment models", "zh": "自愿支付模式", "type": "other"}
+{"en": "vomiting", "zh": "呕吐", "type": "disease"}
+{"en": "vulnerable atherosclerotic plaque", "zh": "易损动脉粥样硬化斑块", "type": "disease"}
+{"en": "vulnerable plaque", "zh": "易损斑块", "type": "disease"}
+{"en": "wavelet analysis", "zh": "小波分析", "type": "statistical"}
+{"en": "wavelet features", "zh": "小波特征", "type": "statistical"}
+{"en": "wavelet transform", "zh": "小波变换", "type": "statistical"}
+{"en": "wbc", "zh": "白细胞", "type": "other"}
+{"en": "weight gain", "zh": "体重增加", "type": "other"}
+{"en": "weight loss", "zh": "体重减轻", "type": "other"}
+{"en": "welch’s analysis of variance", "zh": "韦尔奇方差分析", "type": "statistical"}
+{"en": "western blot", "zh": "蛋白质印迹法", "type": "other"}
+{"en": "wet purpura", "zh": "湿性紫癜", "type": "disease"}
+{"en": "who bleeding scale", "zh": "WHO出血分级", "type": "other"}
+{"en": "who grade", "zh": "WHO分级", "type": "statistical"}
+{"en": "wilcoxon matched-pairs signed rank test", "zh": "威尔科克森配对符号秩检验", "type": "statistical"}
+{"en": "wilson’s disease", "zh": "威尔逊病", "type": "disease"}
+{"en": "window size", "zh": "窗口大小", "type": "statistical"}
+{"en": "world health organisation bleeding scale", "zh": "世界卫生组织出血量表", "type": "statistical"}
+{"en": "worldwide air transportation network", "zh": "全球航空运输网络", "type": "other"}
+{"en": "x4 hiv virus", "zh": "X4型HIV病毒", "type": "disease"}
+{"en": "xamoterol", "zh": "扎莫特罗", "type": "drug"}
+{"en": "zinc", "zh": "锌", "type": "other"}
+{"en": "zoonotic transmission", "zh": "人畜共患传播", "type": "other"}
+{"en": "α-mem", "zh": "α-MEM培养基", "type": "other"}
+{"en": "α1-protease inhibitor", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "α1-proteinase inhibitor", "zh": "α1-蛋白酶抑制剂", "type": "protein"}
+{"en": "β-adrenergic receptor signaling", "zh": "β-肾上腺素能受体信号通路", "type": "protein"}
+{"en": "β-adrenergic receptor subtype", "zh": "β肾上腺素受体亚型", "type": "protein"}
+{"en": "β2-adrenergic receptor", "zh": "β2-肾上腺素能受体", "type": "protein"}
+{"en": "β2-adrenergic receptor selective antagonist", "zh": "β2肾上腺素受体选择性拮抗剂", "type": "drug"}
+{"en": "β2-adrenoceptor", "zh": "β2-肾上腺素受体", "type": "protein"}
+{"en": "β2ar", "zh": "β2肾上腺素受体", "type": "protein"}
+{"en": "β2ar-gfp construct", "zh": "β2肾上腺素受体-绿色荧光蛋白构建体", "type": "protein"}
+{"en": "βar agonist", "zh": "β肾上腺素受体激动剂", "type": "drug"}
